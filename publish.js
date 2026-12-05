@@ -219,7 +219,7 @@ Rules:
 Respond with ONLY a raw JSON object (no markdown fences, no preamble) with keys: title, category, tags (array of 3 short strings), emoji (single emoji), amazonQuery, products (array of ids).`
       }]
     });
-    const raw = message.content[0].text.replace(/```json|```/g, "").trim();
+    const raw = (message.content.find(b => b.type === "text") || {}).text.replace(/```json|```/g, "").trim();
     const t = JSON.parse(raw);
     if (!t || !t.title || !t.category) return null;
     if (existingSlugs.includes(slugify(t.title))) return null;
@@ -306,7 +306,7 @@ Rules:
 
 Respond with ONLY raw JSON with keys: title, tags (array of 3 short strings), emoji, pexelsQuery, amazonQuery.` }]
     });
-    const t = JSON.parse(message.content[0].text.replace(/```json|```/g, "").trim());
+    const t = JSON.parse((message.content.find(b => b.type === "text") || {}).text.replace(/```json|```/g, "").trim());
     if (!t || !t.title || existingSlugs.includes(slugify(t.title))) return null;
     t.category = "Hollywood Glam";
     if (!Array.isArray(t.tags)) t.tags = ["Hollywood Style"];
@@ -353,7 +353,7 @@ Rules:
 
 Respond with ONLY raw JSON with keys: title, category, tags (array of 3 short strings), emoji, pexelsQuery, amazonQuery.` }]
     });
-    const t = JSON.parse(message.content[0].text.replace(/```json|```/g, "").trim());
+    const t = JSON.parse((message.content.find(b => b.type === "text") || {}).text.replace(/```json|```/g, "").trim());
     if (!t || !t.title || existingSlugs.includes(slugify(t.title))) return null;
     if (!CATEGORY_PRODUCTS[t.category]) t.category = "Fashion";
     if (!Array.isArray(t.tags)) t.tags = [t.category];
@@ -392,7 +392,7 @@ Return ONLY raw JSON (no markdown fences) with this shape:
 }
 The number of items must match the number in the title. Every price must sit under the title's budget. Do not invent ratings, reviews or brand names. If the title names a celebrity, film or event, describe each pick as inspired by that look: never claim the star wore, owns or endorses the product.` }]
   });
-  return JSON.parse(message.content[0].text.replace(/```json|```/g, "").trim());
+  return JSON.parse((message.content.find(b => b.type === "text") || {}).text.replace(/```json|```/g, "").trim());
 }
 
 function renderBuyingGuide(guide, market) {
@@ -713,7 +713,7 @@ The article should:
 Return ONLY the article text, no preamble.`
     }]
   });
-  return message.content[0].text;
+  return (message.content.find(b => b.type === "text") || {}).text;
 }
 
 // Replace [[product-id|anchor text]] markers with tagged affiliate links;
