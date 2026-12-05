@@ -201,7 +201,7 @@ async function generateNewTopic(existingSlugs) {
   const productIds = Object.keys(PRODUCTS);
   try {
     const message = await client.messages.create({
-      model: "claude-sonnet-4-5",
+      model: "claude-haiku-5-5",
       max_tokens: 400,
       messages: [{
         role: "user",
@@ -291,7 +291,7 @@ Live headlines:
 ${headlines.map(h => "  • " + h).join("\n")}` : "";
   try {
     const message = await client.messages.create({
-      model: "claude-sonnet-4-5",
+      model: "claude-haiku-5-5",
       max_tokens: 400,
       messages: [{ role: "user", content: `Today is ${today}. Invent ONE buying-guide article title for a Hollywood and international celebrity style shopping site for US shoppers (mostly women 25-45, also gift buyers) shopping on Amazon.com.
 
@@ -336,7 +336,7 @@ ${headlines.map(h => "  • " + h).join("\n")}` : "";
   const categories = Object.keys(CATEGORY_PRODUCTS);
   try {
     const message = await client.messages.create({
-      model: "claude-sonnet-4-5",
+      model: "claude-haiku-5-5",
       max_tokens: 400,
       messages: [{ role: "user", content: `Today is ${today}. Invent ONE buying-guide article title for an Indian premium fashion and beauty shopping site for WOMEN (readers: women 25-45 with money to spend, shopping on Amazon India). Focus decided 20-Oct-2026: premium picks for women only, no men's topics.
 
@@ -371,7 +371,7 @@ Respond with ONLY raw JSON with keys: title, category, tags (array of 3 short st
 async function generateBuyingGuide(topic) {
   console.log(`\n📝 Generating buying guide: ${topic.title}...`);
   const message = await client.messages.create({
-    model: "claude-sonnet-4-5",
+    model: "claude-haiku-5-5",
     max_tokens: 3500,
     messages: [{ role: "user", content: `Write a shopping buying guide for ${topic.market === "us" ? "US" : "Indian"} readers titled "${topic.title}".
 
@@ -693,7 +693,7 @@ async function generateArticle(topic, products = []) {
     ? `\n\nWeave the following specific products into the article naturally — mention each of them at least once where it fits the style advice. The FIRST time you mention each product, write the mention EXACTLY in this marker format: [[product-id|natural phrase you'd use in the sentence]]. Example: "pair it with [[${products[0].id}|a structured tote bag]]". Use each marker exactly once; write about the product normally after that.\nProducts:\n${products.map(p => `- id: ${p.id} — ${p.name} (price range ${p.price})`).join("\n")}`
     : "";
   const message = await client.messages.create({
-    model: "claude-sonnet-4-5",
+    model: "claude-haiku-5-5",
     max_tokens: 3000,
     messages: [{
       role: "user",
