@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entertainment News in Shorts – Bollywood, Hollywood, OTT & Music | BollywoodEdge</title>
+<meta name="description" content="Swipe through today's entertainment news in short cards: Bollywood, Hollywood, OTT releases, music and box office. Each card links to the original story.">
+<link rel="canonical" href="https://imraankhan.in/news.html">
+<meta property="og:title" content="Entertainment News in Shorts | BollywoodEdge">
+<meta property="og:description" content="Bollywood, Hollywood, OTT, music and box office news as quick swipe cards.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://imraankhan.in/news.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--pink:#E91E8C;--dark:#1A0010;--text:#2D0020;--muted:#8B4570;--h:64px}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:#FFF5FA;color:var(--text)}
+header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0;z-index:100}
+.header-inner{max-width:1200px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:space-between;height:var(--h)}
+.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:var(--pink);text-decoration:none;letter-spacing:-.5px}
+.logo span{color:var(--dark)}
+.header-nav{display:flex;gap:16px;align-items:center}
+.header-nav a{color:var(--muted);font-size:13px;font-weight:600;text-decoration:none}
+.header-nav a.on{color:var(--pink)}
+.tabs{background:#fff;border-bottom:1px solid #F0D0E8;padding:10px 16px;overflow-x:auto;position:sticky;top:var(--h);z-index:90;-webkit-overflow-scrolling:touch}
+.tabs-inner{display:flex;gap:8px;max-width:1200px;margin:0 auto;min-width:max-content}
+.tab{padding:7px 14px;border-radius:24px;border:1.5px solid var(--pink);background:#fff;color:var(--pink);font:600 13px 'DM Sans',sans-serif;cursor:pointer;white-space:nowrap}
+.tab.on{background:var(--pink);color:#fff}
+.intro{max-width:1200px;margin:0 auto;padding:20px 16px 4px}
+.intro h1{font-family:'Playfair Display',serif;font-size:28px;color:var(--dark)}
+.intro p{font-size:14px;color:var(--muted);margin-top:4px}
+.feed{max-width:1200px;margin:0 auto;padding:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.card{border-radius:20px;overflow:hidden;color:#fff;background:linear-gradient(150deg,var(--a),var(--b));display:flex}
+.card.hide{display:none}
+.card-inner{padding:26px 22px;display:flex;flex-direction:column;gap:14px;width:100%}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:12px}
+.chip{background:rgba(255,255,255,.18);padding:4px 12px;border-radius:14px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;font-size:11px}
+.ago{opacity:.8}
+.card h2{font-family:'Playfair Display',serif;font-size:24px;line-height:1.25}
+.card p{font-size:16px;line-height:1.55;opacity:.95}
+.actions{display:flex;flex-direction:column;gap:10px;margin-top:auto}
+.orig{color:#fff;font-weight:700;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.share{border:0;background:#fff;color:var(--pink);font:700 15px 'DM Sans',sans-serif;padding:13px;border-radius:30px;cursor:pointer;width:100%}
+.src{font-size:11px;opacity:.7}
+.foot{max-width:1200px;margin:0 auto;padding:10px 16px 40px;font-size:12px;color:var(--muted)}
+.foot a{color:var(--pink)}
+.empty{padding:60px 16px;text-align:center;color:var(--muted)}
+@media(max-width:700px){
+  html{scroll-snap-type:y mandatory}
+  .intro,.foot{display:none}
+  .feed{display:block;padding:0}
+  .card{border-radius:0;min-height:calc(100dvh - var(--h) - 56px);scroll-snap-align:start;scroll-margin-top:calc(var(--h) + 56px);opacity:0;transform:translateY(40px);transition:opacity .45s ease,transform .45s ease}
+  .card.in{opacity:1;transform:none}
+  .card-inner{padding:30px 22px 34px;justify-content:center}
+  .card h2{font-size:28px}
+  .card p{font-size:18px}
+}
+</style>
+</head>
+<body>
+<header><div class="header-inner">
+  <a href="/" class="logo">Bollywood<span>Edge</span></a>
+  <div class="header-nav"><a href="/news.html" class="on">News</a><a href="/articles.html">Style Guides</a></div>
+</div></header>
+<div class="tabs"><div class="tabs-inner">
+  <button class="tab on" data-cat="all">All</button>
+
+</div></div>
+<div class="intro"><h1>Entertainment in Shorts</h1><p>Bollywood, Hollywood, OTT, music and box office. Updated 9 Dec, 5:00 pm IST.</p></div>
+<main class="feed" id="feed">
+<div class="empty">New stories are on the way. Check back soon.</div>
+</main>
+<div class="foot">Summaries are written by BollywoodEdge from publicly available headlines. All credit to the original publishers; every card links to the full story. <a href="/privacy.html">Privacy</a></div>
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.card'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.25});
+    cards.forEach(function(c){io.observe(c)});
+  }else{cards.forEach(function(c){c.classList.add('in')})}
+  [].forEach.call(document.querySelectorAll('.tab'),function(t){
+    t.addEventListener('click',function(){
+      [].forEach.call(document.querySelectorAll('.tab'),function(x){x.classList.remove('on')});
+      t.classList.add('on');
+      var cat=t.getAttribute('data-cat');
+      cards.forEach(function(c){c.classList.toggle('hide',cat!=='all'&&c.getAttribute('data-cat')!==cat)});
+      window.scrollTo(0,0);
+    });
+  });
+  [].forEach.call(document.querySelectorAll('.share'),function(b){
+    b.addEventListener('click',function(){
+      var url=location.origin+'/news.html#'+b.getAttribute('data-id');
+      var title=b.getAttribute('data-title');
+      if(navigator.share){navigator.share({title:title,text:title,url:url}).catch(function(){})}
+      else if(navigator.clipboard){navigator.clipboard.writeText(url);b.textContent='Link copied';setTimeout(function(){b.textContent='Share this story'},1800)}
+      else{prompt('Copy this link',url)}
+    });
+  });
+})();
+</script>
+</body>
+</html>
