@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:29:54.181Z",
+ "updated": "2026-12-10T00:31:21.562Z",
  "items": [
   {
    "id": "n1hyc1ar",
@@ -132,6 +132,16 @@
    "ts": 1796855161000
   },
   {
+   "id": "nozqngh",
+   "headline": "John Leguizamo responds to Elon Musk over The Odyssey casting",
+   "summary": "John Leguizamo criticized Elon Musk's comments on The Odyssey casting, calling him unlearned. The actor continues promoting the film, which has earned him major awards nominations.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/news/john-leguizamo-elon-musk-the-odyssey-casting-attacks-1236970577/",
+   "srcTitle": "John Leguizamo Slams Elon Musk as an 'Unlearned Man' for Attacking 'The Odyssey' Casting: That He 'Comments on Art Is Pretty Crazy'",
+   "ts": 1796854271000
+  },
+  {
    "id": "nhoecze",
    "headline": "Sonic 4 movie trailer reveals multiple Easter eggs",
    "summary": "The first trailer for Sonic 4 has been released, containing numerous Easter eggs that have excited fans of the video game franchise.",
@@ -202,6 +212,16 @@
    "ts": 1796853419000
   },
   {
+   "id": "neeicel",
+   "headline": "Robert Pattinson to play James Bond, confirms major 2026 lineup",
+   "summary": "Robert Pattinson will be the next James Bond following roles in multiple major films this year. The actor expressed surprise at the scale of his current Hollywood opportunities.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/news/robert-pattinson-james-bond-casting-1236970704/",
+   "srcTitle": "Robert Pattinson Says James Bond Casting After ‘Dune 3,’ ‘The Odyssey’ and More Is ‘Beyond My Imagination’: ‘I Don’t Understand What’s Happening to Me This Year’",
+   "ts": 1796852715000
+  },
+  {
    "id": "n1tjp7td",
    "headline": "Mariana Di Girolamo Enters English-Language Cinema in Wild Horse Nine",
    "summary": "Chilean actress Mariana Di Girolamo makes her English-language film debut in Wild Horse Nine alongside John Malkovich and Sam Rockwell. She previously appeared in Pablo Larraín's Ema.",
@@ -260,6 +280,26 @@
    "link": "https://www.ign.com/articles/avengers-doomsday-debuts-new-battle-footage-in-a-real-housewives-crossover",
    "srcTitle": "Avengers: Doomsday Debuts New Battle Footage in a Real Housewives Crossover",
    "ts": 1796849435000
+  },
+  {
+   "id": "n11ff53d",
+   "headline": "Florian Zeller's Bunker pairs Penélope Cruz and Javier Bardem",
+   "summary": "Florian Zeller wrote and directed Bunker, a psychological drama starring Penélope Cruz and Javier Bardem. The film premiered in competition at Venice Film Festival.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/bunker-script-read-the-screenplay-florian-zeller-1237245279/",
+   "srcTitle": "'Bunker': Read The Screenplay For Florian Zeller's Marriage Drama Written For Penélope Cruz And Javier Bardem",
+   "ts": 1796848200000
+  },
+  {
+   "id": "n7ih1za",
+   "headline": "Shirley Chen and Miku Martineau star in college thriller Admission",
+   "summary": "Shirley Chen and Miku Martineau will lead Admission, a thriller inspired by college impostor stories. Dan Chen directs the film written by Ivan Tsang.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/shirley-chen-miku-martineau-admission-1237245916/",
+   "srcTitle": "Shirley Chen And Miku Martineau To Star In Ivy League Thriller 'Admission'",
+   "ts": 1796847284000
   },
   {
    "id": "nwzzpuu",
@@ -332,6 +372,16 @@
    "ts": 1796842500000
   },
   {
+   "id": "n1vy3v5m",
+   "headline": "Ebon Moss-Bachrach joins Meryl Streep in Netflix's The Corrections",
+   "summary": "Ebon Moss-Bachrach has joined the cast of Netflix limited series The Corrections alongside Meryl Streep and Kevin Kline. The drama adapts Jonathan Franzen's bestselling novel.",
+   "category": "Streaming & TV",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/ebon-moss-bachrach-meryl-streep-the-corrections-1237245386/",
+   "srcTitle": "Ebon Moss-Bachrach Joins Meryl Streep Netflix Series 'The Corrections'",
+   "ts": 1796841095000
+  },
+  {
    "id": "ntfd6n0",
    "headline": "Fred again.. performs additional show in Mumbai",
    "summary": "Following his initial Mumbai performance, electronic artist Fred again.. held an additional show in the city with rapper Bamboy as a guest performer.",
@@ -390,6 +440,46 @@
    "link": "https://www.hindustantimes.com/entertainment/bollywood/eetha-box-office-collection-day-6-shraddha-kapoor-film-shows-dip-midweek-but-stays-ahead-of-maatrubhumi-crosses-47-crore-101796831238390.html",
    "srcTitle": "Eetha box office collection day 6: Shraddha Kapoor film shows dip midweek but stays ahead of Maatrubhumi, crosses ₹47 crore",
    "ts": 1796834441000
+  },
+  {
+   "id": "n8yfs36",
+   "headline": "Salman Khan's Maatrubhumi crosses ₹28 crore by day 6",
+   "summary": "Salman Khan's Maatrubhumi continues a slow box office run, collecting nearly one-third of Shraddha Kapoor's Eetha. The film faces strong competition from other releases.",
+   "category": "Box Office",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-box-office-collection-day-6-salman-khans-film-collects-almost-one-third-of-shraddha-kapoors-eetha-crawls-past-rs-28-crore-101796819520348.html",
+   "srcTitle": "Maatrubhumi box office collection day 6: Salman Khan's film collects almost one-third of Shraddha Kapoor's Eetha, crawls past ₹28 crore",
+   "ts": 1796834325000
+  },
+  {
+   "id": "nv6z9b4",
+   "headline": "Wizkid, Ms. Lauryn Hill lead Detty December Fest 2026 Lagos",
+   "summary": "Wizkid, Ms. Lauryn Hill, Summer Walker and Young Thug will headline the second edition of Detty December Fest in Lagos. The festival celebrates December homecomings in the city.",
+   "category": "Music",
+   "source": "BellaNaija",
+   "link": "https://www.bellanaija.com/2026/12/detty-december-fest-2026/",
+   "srcTitle": "Wizkid, Ms Lauryn Hill, Summer Walker and Young Thug to Headline Detty December Fest 2026 in Lagos",
+   "ts": 1796831089000
+  },
+  {
+   "id": "nrn62cu",
+   "headline": "Dhanush sings for Chiranjeevi's film Kaaka",
+   "summary": "Dhanush will perform a song for actor Chiranjeevi's upcoming film Kaaka. The actor called it an honour to contribute to the project.",
+   "category": "Music",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/telugu-cinema/dhanush-calls-it-an-absolute-honour-to-sing-the-fomo-song-for-chiranjeevi-upcoming-film-kaaka-101796821848064.html",
+   "srcTitle": "Dhanush calls it an ‘absolute honour’ to sing the FOMO song for Chiranjeevi's upcoming film Kaaka",
+   "ts": 1796830855000
+  },
+  {
+   "id": "nuzz9xz",
+   "headline": "Pabbar: Dheeren Ramkumar thriller impresses with understated style",
+   "summary": "Pabbar is an atmospheric thriller with layered storytelling that showcases director Dheeren Ramkumar's expanded scope. The film employs subtle storytelling though it loses momentum by the end.",
+   "category": "Regional Cinema",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/pabbar-movie-review-dheeren-ramkumar-sandeep-sunkad-geetha-pictures-amrutha-prem-thriller/article71795189.ece",
+   "srcTitle": "‘Pabbar’ movie review: Sandeep Sunkad expands his canvas with an understated, atmospheric thriller",
+   "ts": 1796825297000
   },
   {
    "id": "n23jj7l",
