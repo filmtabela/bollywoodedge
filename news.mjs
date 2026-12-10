@@ -259,8 +259,8 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
 .ago{opacity:.8}
 .card h2{font-family:'Playfair Display',serif;font-size:24px;line-height:1.25}
 .card p{font-size:16px;line-height:1.55;opacity:.95}
-.actions{display:flex;flex-direction:column;gap:10px;margin-top:auto}
-.orig{color:#fff;font-weight:700;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.actions{display:flex;flex-direction:column;gap:22px;margin-top:auto}
+.orig{display:block;color:#fff;font-weight:700;font-size:16px;text-decoration:underline;text-underline-offset:4px;padding:14px 0;min-height:48px}
 .share{border:0;background:#fff;color:var(--pink);font:700 15px 'DM Sans',sans-serif;padding:13px;border-radius:30px;cursor:pointer;width:100%}
 .src{font-size:11px;opacity:.7}
 .foot{max-width:1200px;margin:0 auto;padding:10px 16px 40px;font-size:12px;color:var(--muted)}
