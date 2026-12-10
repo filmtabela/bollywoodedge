@@ -881,6 +881,7 @@ footer strong{color:#fff;}
   <p style="margin-top:16px;font-size:12px;">As an Amazon Associate, BollywoodEdge earns from qualifying purchases.<br>Associate ID: <strong>${TAG}</strong></p>
   <p style="margin-top:12px;font-size:12px;">Copyright ${new Date().getFullYear()} BollywoodEdge</p>
 </footer>
+<script src="/newsletter.js" defer></script>
 </body>
 </html>`;
 }
@@ -1039,6 +1040,7 @@ footer strong{color:#fff;}
   <p style="margin-top:16px;font-size:12px;">As an Amazon Associate, BollywoodEdge earns from qualifying purchases.</p>
   <p style="margin-top:12px;font-size:12px;">Copyright ${new Date().getFullYear()} BollywoodEdge</p>
 </footer>
+<script src="/newsletter.js" defer></script>
 </body>
 </html>`;
 }
@@ -1351,6 +1353,7 @@ const observer = new IntersectionObserver((entries) => {
 }, {threshold:0.3});
 sections.forEach(s => observer.observe(s));
 </script>
+<script src="/newsletter.js" defer></script>
 </body>
 </html>`;
 }
