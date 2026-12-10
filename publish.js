@@ -882,6 +882,7 @@ footer strong{color:#fff;}
   <p style="margin-top:12px;font-size:12px;">Copyright ${new Date().getFullYear()} BollywoodEdge</p>
 </footer>
 <script src="/newsletter.js" defer></script>
+<script src="/totop.js" defer></script>
 </body>
 </html>`;
 }
@@ -1041,8 +1042,21 @@ footer strong{color:#fff;}
   <p style="margin-top:12px;font-size:12px;">Copyright ${new Date().getFullYear()} BollywoodEdge</p>
 </footer>
 <script src="/newsletter.js" defer></script>
+<script src="/totop.js" defer></script>
 </body>
 </html>`;
+}
+
+// Keep the "Entertainment in Shorts" strip (written by news.mjs) when the homepage is rebuilt.
+function keepNewsStrip(html) {
+  try {
+    const old = fs.readFileSync(path.join(SITE_DIR, "index.html"), "utf8");
+    const m = old.match(/<!--NEWS_START-->[\s\S]*?<!--NEWS_END-->/);
+    if (m && html.includes('<div class="disclosure">') && !html.includes("<!--NEWS_START-->")) {
+      return html.replace('<div class="disclosure">', m[0] + '\n<div class="disclosure">');
+    }
+  } catch (e) {}
+  return html;
 }
 
 function buildHomepageHTML(articles) {
@@ -1263,6 +1277,7 @@ footer strong{color:#fff;}
     <div class="card"><div class="card-img">👗</div><div class="card-body"><div class="card-cat">Celebrity Style</div><div class="card-title">Bollywood-Inspired Anarkali Suit</div><div class="card-desc">Elegant floral embroidery — as seen on your favourite stars at film premieres</div><div class="card-price">From ₹1,299</div><a href="https://www.amazon.in/s?k=anarkali+suit+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
     <div class="card"><div class="card-img">👘</div><div class="card-body"><div class="card-cat">Alia Bhatt Inspired</div><div class="card-title">Printed Kurta Set</div><div class="card-desc">Contemporary Indian casual — perfect for brunch, events and everyday elegance</div><div class="card-price">From ₹899</div><a href="https://www.amazon.in/s?k=printed+kurta+set+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
     <div class="card"><div class="card-img">🥻</div><div class="card-body"><div class="card-cat">Red Carpet Look</div><div class="card-title">Designer Saree Collection</div><div class="card-desc">Georgette, silk and chiffon sarees inspired by Bollywood award nights</div><div class="card-price">From ₹1,999</div><a href="https://www.amazon.in/s?k=designer+saree+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">🧥</div><div class="card-body"><div class="card-cat">Airport Style</div><div class="card-title">Co-ord Set for Women</div><div class="card-desc">The relaxed, put-together look stars wear for airport and brunch outings</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=co+ord+set+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
   </div>
 </div>
 
@@ -1273,6 +1288,7 @@ footer strong{color:#fff;}
     <div class="card"><div class="card-img">💄</div><div class="card-body"><div class="card-cat">Katrina Kaif Picks</div><div class="card-title">Long-Wear Liquid Lipstick Set</div><div class="card-desc">Smudge-proof, transfer-resistant formula in 12 Bollywood-favourite shades</div><div class="card-price">From ₹499</div><a href="https://www.amazon.in/s?k=long+wear+liquid+lipstick+set&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
     <div class="card"><div class="card-img">👁️</div><div class="card-body"><div class="card-cat">Glam Makeup</div><div class="card-title">Smoky Eye Palette</div><div class="card-desc">12 richly pigmented shades for the classic Bollywood smoky eye look</div><div class="card-price">From ₹699</div><a href="https://www.amazon.in/s?k=smoky+eye+palette&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
     <div class="card"><div class="card-img">✨</div><div class="card-body"><div class="card-cat">Glow Essentials</div><div class="card-title">Highlighter & Blush Duo</div><div class="card-desc">Achieve the dewy Bollywood glow — perfect for photography and events</div><div class="card-price">From ₹399</div><a href="https://www.amazon.in/s?k=highlighter+blush+makeup&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">👁️</div><div class="card-body"><div class="card-cat">Eye Makeup</div><div class="card-title">Kajal & Eyeliner Combo</div><div class="card-desc">Smudge-proof definition for the bold, wide-eyed screen look</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=kajal+eyeliner+combo+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
   </div>
   </div>
 </div>
@@ -1283,6 +1299,7 @@ footer strong{color:#fff;}
     <div class="card"><div class="card-img">💍</div><div class="card-body"><div class="card-cat">Priyanka Chopra Style</div><div class="card-title">Statement Oxidised Jewellery Set</div><div class="card-desc">Necklace, earrings and maang tikka — complete the ethnic look</div><div class="card-price">From ₹799</div><a href="https://www.amazon.in/s?k=oxidised+jewellery+set+ethnic&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
     <div class="card"><div class="card-img">👜</div><div class="card-body"><div class="card-cat">Street Style</div><div class="card-title">Embroidered Potli Bag</div><div class="card-desc">Bollywood wedding season essential — zari work, multiple colour options</div><div class="card-price">From ₹599</div><a href="https://www.amazon.in/s?k=embroidered+potli+bag&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
     <div class="card"><div class="card-img">🕶️</div><div class="card-body"><div class="card-cat">Star-Spotted</div><div class="card-title">Oversized Cat-Eye Sunglasses</div><div class="card-desc">Airport look approved — UV400 protection, seen on leading Bollywood actresses</div><div class="card-price">From ₹449</div><a href="https://www.amazon.in/s?k=cat+eye+sunglasses+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">👂</div><div class="card-body"><div class="card-cat">Festive Style</div><div class="card-title">Kundan Earrings Set</div><div class="card-desc">Statement earrings that lift any saree or kurta for weddings and festivals</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=kundan+earrings+set+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
   </div>
 </div>
 
@@ -1292,6 +1309,8 @@ footer strong{color:#fff;}
   <div class="grid">
     <div class="card"><div class="card-img">🌿</div><div class="card-body"><div class="card-cat">Glass Skin</div><div class="card-title">Vitamin C Brightening Serum</div><div class="card-desc">The glow secret behind Bollywood's flawless complexions — dermatologist-tested</div><div class="card-price">From ₹599</div><a href="https://www.amazon.in/s?k=vitamin+c+brightening+serum&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
     <div class="card"><div class="card-img">☀️</div><div class="card-body"><div class="card-cat">Daily Essential</div><div class="card-title">SPF 50 Tinted Sunscreen</div><div class="card-desc">Lightweight, non-greasy formula — all skin types, no white cast</div><div class="card-price">From ₹349</div><a href="https://www.amazon.in/s?k=spf+50+tinted+sunscreen+india&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">💧</div><div class="card-body"><div class="card-cat">Hydration</div><div class="card-title">Hyaluronic Acid Moisturiser</div><div class="card-desc">Plump, dewy skin as part of a simple daily routine</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=hyaluronic+acid+moisturiser&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">🌙</div><div class="card-body"><div class="card-cat">Night Care</div><div class="card-title">Night Repair Cream</div><div class="card-desc">A nightly cream for the soft, rested look stars are known for</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=night+cream+women+skincare&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
   </div>
   </div>
 </div>
@@ -1301,6 +1320,8 @@ footer strong{color:#fff;}
   <div class="grid">
     <div class="card"><div class="card-img">🌸</div><div class="card-body"><div class="card-cat">For Her</div><div class="card-title">Floral Oriental Eau de Parfum</div><div class="card-desc">Inspired by the signature scents of Bollywood's leading ladies — long-lasting, elegant</div><div class="card-price">From ₹899</div><a href="https://www.amazon.in/s?k=floral+oriental+perfume+women+india&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
     <div class="card"><div class="card-img">🫙</div><div class="card-body"><div class="card-cat">For Him</div><div class="card-title">Oud & Woody Cologne</div><div class="card-desc">Bold, masculine and distinctly desi — the scent of Bollywood's leading men</div><div class="card-price">From ₹799</div><a href="https://www.amazon.in/s?k=oud+woody+cologne+men+india&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">🎀</div><div class="card-body"><div class="card-cat">Gift Ready</div><div class="card-title">Perfume Gift Set for Her</div><div class="card-desc">A boxed set of long-lasting fragrances, ready to gift</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=perfume+gift+set+for+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">💨</div><div class="card-body"><div class="card-cat">Everyday</div><div class="card-title">Body Mist Combo</div><div class="card-desc">Light, fresh mists for daytime wear</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=body+mist+combo+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
   </div>
 </div>
 
@@ -1310,6 +1331,8 @@ footer strong{color:#fff;}
   <div class="grid">
     <div class="card"><div class="card-img">🪷</div><div class="card-body"><div class="card-cat">Wedding Collection</div><div class="card-title">Banarasi Silk Lehenga</div><div class="card-desc">Bridal-quality weaves at accessible prices — available in 20+ colour combinations</div><div class="card-price">From ₹2,499</div><a href="https://www.amazon.in/s?k=banarasi+silk+lehenga&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
     <div class="card"><div class="card-img">🎋</div><div class="card-body"><div class="card-cat">Festive Ready</div><div class="card-title">Embroidered Salwar Kameez</div><div class="card-desc">Eid, Diwali and wedding season staple — mirror work, thread embroidery options</div><div class="card-price">From ₹1,199</div><a href="https://www.amazon.in/s?k=embroidered+salwar+kameez+festive&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">👗</div><div class="card-body"><div class="card-cat">Festive Ready</div><div class="card-title">Sharara Set for Women</div><div class="card-desc">Flowing, festive and made for Eid, Diwali and sangeet nights</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=sharara+set+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">🧵</div><div class="card-body"><div class="card-cat">Everyday Elegance</div><div class="card-title">Chanderi Kurta Set</div><div class="card-desc">Light, graceful sets for work, festivals and family functions</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=chanderi+kurta+set+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
   </div>
   </div>
 </div>
@@ -1319,6 +1342,8 @@ footer strong{color:#fff;}
   <div class="grid">
     <div class="card"><div class="card-img">🏋️</div><div class="card-body"><div class="card-cat">Gym Wear</div><div class="card-title">High-Waist Yoga Leggings</div><div class="card-desc">As worn by Bollywood's fittest actresses — squat-proof, moisture-wicking fabric</div><div class="card-price">From ₹699</div><a href="https://www.amazon.in/s?k=high+waist+yoga+leggings+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
     <div class="card"><div class="card-img">🧘</div><div class="card-body"><div class="card-cat">Wellness</div><div class="card-title">Premium Yoga Mat</div><div class="card-desc">Non-slip, eco-friendly — the workout essential for Bollywood's wellness routines</div><div class="card-price">From ₹999</div><a href="https://www.amazon.in/s?k=premium+yoga+mat+non+slip&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">💪</div><div class="card-body"><div class="card-cat">Nutrition</div><div class="card-title">Whey Protein Powder</div><div class="card-desc">A staple of the star workout routine for recovery and strength</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=whey+protein+powder&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">🎽</div><div class="card-body"><div class="card-cat">Home Workout</div><div class="card-title">Resistance Band Set</div><div class="card-desc">Compact bands for full-body workouts at home</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=resistance+bands+set&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
   </div>
 </div>
 
@@ -1328,6 +1353,8 @@ footer strong{color:#fff;}
   <div class="grid">
     <div class="card"><div class="card-img">🎁</div><div class="card-body"><div class="card-cat">Gift Sets</div><div class="card-title">Luxury Beauty Gift Hamper</div><div class="card-desc">Curated skincare and makeup gifts — perfect for birthdays, anniversaries, Eid & Diwali</div><div class="card-price">From ₹1,499</div><a href="https://www.amazon.in/s?k=luxury+beauty+gift+hamper+india&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
     <div class="card"><div class="card-img">💝</div><div class="card-body"><div class="card-cat">For Her</div><div class="card-title">Bollywood-Style Jewellery Gift Box</div><div class="card-desc">Layered necklace, earrings and bracelet set — elegant packaging, ready to gift</div><div class="card-price">From ₹999</div><a href="https://www.amazon.in/s?k=jewellery+gift+set+women+india&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">🕯️</div><div class="card-body"><div class="card-cat">Home & Gifting</div><div class="card-title">Scented Candle Gift Set</div><div class="card-desc">A warm, elegant gift for any occasion</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=scented+candle+gift+set&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
+    <div class="card"><div class="card-img">📿</div><div class="card-body"><div class="card-cat">For Her</div><div class="card-title">Personalised Jewellery Box</div><div class="card-desc">A keepsake box for her favourite pieces</div><div class="card-price">Top-rated picks</div><a href="https://www.amazon.in/s?k=jewellery+box+for+women&tag=bollywooded0f-21" class="card-btn" target="_blank" rel="nofollow sponsored noopener">Shop on Amazon →</a></div></div>
   </div>
   </div>
 </div>
@@ -1354,6 +1381,7 @@ const observer = new IntersectionObserver((entries) => {
 sections.forEach(s => observer.observe(s));
 </script>
 <script src="/newsletter.js" defer></script>
+<script src="/totop.js" defer></script>
 </body>
 </html>`;
 }
@@ -1427,7 +1455,7 @@ async function main() {
     if (!n) { console.log("Nothing to backfill."); return; }
     const all = getArticleMetadata(articlesDir, getExistingSlugs(articlesDir));
     fs.writeFileSync(path.join(SITE_DIR, "articles.html"), buildArticlesIndexHTML(all));
-    fs.writeFileSync(path.join(SITE_DIR, "index.html"), buildHomepageHTML(all));
+    fs.writeFileSync(path.join(SITE_DIR, "index.html"), keepNewsStrip(buildHomepageHTML(all)));
     console.log(`✅ Indexes rebuilt with thumbnails (${all.length} articles)`);
     gitPush(`backfill hero images on ${n} articles`);
     return;
@@ -1485,7 +1513,7 @@ async function main() {
 
     const homepageHTML = buildHomepageHTML(allArticles);
     const homepagePath = path.join(SITE_DIR, "index.html");
-    fs.writeFileSync(homepagePath, homepageHTML);
+    fs.writeFileSync(homepagePath, keepNewsStrip(homepageHTML));
     console.log(`✅ Homepage updated with ${allArticles.length} articles`);
 
     const pending = gitPush(slug);

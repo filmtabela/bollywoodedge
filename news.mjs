@@ -342,7 +342,7 @@ ${top.map((it) => `    <a href="/news.html#${it.id}" style="display:block;backgr
   if (html.includes("<!--NEWS_START-->")) {
     html = html.replace(/<!--NEWS_START-->[\s\S]*?<!--NEWS_END-->/, strip);
   } else {
-    html = html.replace('<div id="articles" class="articles-section">', strip + '\n\n<div id="articles" class="articles-section">');
+    html = html.replace('<div class="disclosure">', strip + '\n\n<div class="disclosure">');
   }
   fs.writeFileSync(file, html);
 }
