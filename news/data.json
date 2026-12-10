@@ -1,6 +1,216 @@
 {
- "updated": "2026-12-09T11:54:51.603Z",
+ "updated": "2026-12-10T00:21:36.722Z",
  "items": [
+  {
+   "id": "nnoqk7y",
+   "headline": "Park Jinyoung donates to descendants of independence activists",
+   "summary": "Following the conclusion of his drama 100 Days of Deception, GOT7 member Park Jinyoung has made a donation to support descendants of independence activists through an NGO.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1895829wpp/100-days-of-deception-star-park-jinyoung-donates-to-independence-activists-descendants",
+   "srcTitle": "\"100 Days Of Deception\" Star Park Jinyoung Donates To Independence Activists' Descendants",
+   "ts": 1796861222000
+  },
+  {
+   "id": "n1nuvnii",
+   "headline": "Venom gets new armored form debuting in 2027",
+   "summary": "Marvel has unveiled an official armored design for Venom set to debut in 2027, featuring a new look and symbol for the character.",
+   "category": "Upcoming Films",
+   "source": "Screen Rant",
+   "link": "https://screenrant.com/venom-new-design-armored/",
+   "srcTitle": "Marvel Unveils Design For Venom's Official Armored Form",
+   "ts": 1796860818000
+  },
+  {
+   "id": "nswxm7k",
+   "headline": "The Hunting Wives becomes streaming success on Netflix",
+   "summary": "Both seasons of Netflix's The Hunting Wives have generated combined viewing of 80.5 million hours, establishing the crime thriller as a major streaming hit.",
+   "category": "Streaming & TV",
+   "source": "Collider",
+   "link": "https://collider.com/the-hunting-wives-season-2-streaming-viewership-netflix-december-2026/",
+   "srcTitle": "Netflix’s Taylor Sheridan-Like Crime Thriller Is Officially a Streaming Goliath",
+   "ts": 1796860812000
+  },
+  {
+   "id": "n14unzz1",
+   "headline": "Florian Zeller on directing Javier Bardem in Bunker",
+   "summary": "Oscar-winning director Florian Zeller discusses finding new dimensions in Javier Bardem's performance for his film Bunker, which premiered at Venice Film Festival.",
+   "category": "Upcoming Films",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/awards/florian-zeller-bunker-javier-bardem-anthony-hopkins-cat-1236969349/",
+   "srcTitle": "Florian Zeller on Finding a ‘Delicate, Almost Feminine’ Side of Javier Bardem for ‘Bunker’ and the Cat With Anthony Hopkins’ Eyes",
+   "ts": 1796859000000
+  },
+  {
+   "id": "n5wzw7a",
+   "headline": "Being Heumann screenplay explores disability rights activism",
+   "summary": "Oscar-winning director Siân Heder has co-written Being Heumann, an Apple Original Films project based on Judith Heumann's memoir about disability rights activism.",
+   "category": "Upcoming Films",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/being-heumann-script-sian-heder-rebekah-taussig-1237245282/",
+   "srcTitle": "‘Being Heumann’: Read The Screenplay About The Activists Who Changed The Course Of Disability Rights",
+   "ts": 1796859000000
+  },
+  {
+   "id": "n1jtp544",
+   "headline": "Nine to Six maintains strong ratings in fifth episode",
+   "summary": "SBS's office romance drama Nine to Six held its personal best nationwide rating of 3.6 percent in its latest episode.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1895823wpp/nine-to-six-maintains-personal-best-in-ratings",
+   "srcTitle": "\"Nine To Six\" Maintains Personal Best In Ratings",
+   "ts": 1796858660000
+  },
+  {
+   "id": "n55jymo",
+   "headline": "Billy Strings and Julie Andrews docs set for Sundance",
+   "summary": "Documentaries about Billy Strings and Julie Andrews are among the films set to premiere at Sundance Film Festival, alongside projects inspired by Bruce Springsteen and R.E.M.",
+   "category": "Upcoming Films",
+   "source": "Rolling Stone",
+   "link": "https://www.rollingstone.com/music/music-news/sundance-music-docs-bruce-julie-billy-strings-film-1235673200/",
+   "srcTitle": "Billy Strings, Julie Andrews Documentaries Set to Premiere at Sundance Film Festival",
+   "ts": 1796856927000
+  },
+  {
+   "id": "n1ujcm40",
+   "headline": "BET to premiere holiday comedy Naughty or Nice on Christmas Eve",
+   "summary": "BET will premiere the independently produced holiday comedy Naughty or Nice on December 24, directed by emerging filmmakers Kayla Walker and Justin Carmouche.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/tv/news/king-moore-naughty-nice-kayla-walker-justin-carmouche-bet-1236970566/",
+   "srcTitle": "BET to Premiere Micro-Budget Holiday Comedy ‘Naughty or Nice’ Starring 11-Year-Old King Moore",
+   "ts": 1796856861000
+  },
+  {
+   "id": "n1fmczke",
+   "headline": "Zendaya uses method dressing for Dune: Part Three promotions",
+   "summary": "Zendaya has employed method dressing across multiple premieres and promotional events for the three Dune films, channeling futuristic and character-inspired looks.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/gallery/zendaya-dune-part-three-premiere-photos/",
+   "srcTitle": "Photos Of Zendaya's Method Dressing For 'Dune: Part Three'",
+   "ts": 1796855439000
+  },
+  {
+   "id": "nhoecze",
+   "headline": "Sonic 4 movie trailer reveals multiple Easter eggs",
+   "summary": "The first trailer for Sonic 4 has been released, containing numerous Easter eggs that have excited fans of the video game franchise.",
+   "category": "Upcoming Films",
+   "source": "IGN Movies & TV",
+   "link": "https://www.ign.com/articles/every-easter-egg-we-found-in-the-sonic-4-movie-trailer",
+   "srcTitle": "Every Easter Egg We Found in the Sonic 4 Movie Trailer",
+   "ts": 1796853679000
+  },
+  {
+   "id": "nh8h1tw",
+   "headline": "Dune: Part Three completes Denis Villeneuve's trilogy",
+   "summary": "Denis Villeneuve's final Dune film delivers visual spectacle and strong performances in the trilogy conclusion, fulfilling the director's longtime ambition to adapt Frank Herbert's novel.",
+   "category": "Box Office",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/",
+   "srcTitle": "'Dune: Part Three' Review: A Spectacular Visual Feast And Strong Cast Makes Denis Villeneuve's Dark Trilogy Finale Worth The Journey",
+   "ts": 1796853604000
+  },
+  {
+   "id": "n1yoplf6",
+   "headline": "Oscar-qualifying short Godpower explores life and togetherness",
+   "summary": "Filmmaker Geoff Browne discusses creating the Oscar-qualifying short Godpower, inspired by a surf instructor in Lagos and exploring themes of life's struggles.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/godpower-short-film-interview-geoff-browne-diana-zollicoffer-1237246090/",
+   "srcTitle": "Oscar-qualifying Short ‘Godpower’ Filmmaker Geoff Browne & Producer Diana C. Zollicoffer On Capturing The Waves Of Life Struggles And Togetherness",
+   "ts": 1796853600000
+  },
+  {
+   "id": "n25lu42",
+   "headline": "Dune: Part 3 offers grand sci-fi finale with flaws",
+   "summary": "Dune: Part 3 concludes Villeneuve's trilogy with strong science fiction mythology and production design, though its conspiracy plot becomes unwieldy.",
+   "category": "Box Office",
+   "source": "IGN Movies & TV",
+   "link": "https://www.ign.com/articles/dune-part-3-review",
+   "srcTitle": "Dune: Part 3 Review",
+   "ts": 1796853600000
+  },
+  {
+   "id": "nbwc6v6",
+   "headline": "Heated Rivalry wraps filming on seasons 2 and 3",
+   "summary": "HBO's hockey drama Heated Rivalry has completed filming on seasons 2 and 3, with cast and crew celebrating at a beachside location.",
+   "category": "Streaming & TV",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/heated-rivalry-officially-wraps-beach-behind-scenes-video-1237246085/",
+   "srcTitle": "'Heated Rivalry' Officially Wraps With Beachside Behind-The-Scenes Video: \"That's A Wrap!\"",
+   "ts": 1796853419000
+  },
+  {
+   "id": "n1itu9km",
+   "headline": "Adele Lim to direct Apple rom-com Unbridaled",
+   "summary": "Apple Original Films is developing the rom-com Unbridaled, an English-language remake of the 2017 French film Jour J, with Adele Lim set to direct.",
+   "category": "Upcoming Films",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/adele-lim-direct-unbridaled-film-apple-1237244441/",
+   "srcTitle": "Adele Lim Tapped To Direct New Rom-Com 'Unbridaled' In Development At Apple",
+   "ts": 1796851800000
+  },
+  {
+   "id": "n1u777d6",
+   "headline": "Fisher Stevens convinced Justin Timberlake to make documentary",
+   "summary": "Oscar-winning director Fisher Stevens, who worked with Justin Timberlake on Palmer, encouraged the artist to tell his story in the new Apple TV docuseries Timberlake.",
+   "category": "Streaming & TV",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/fisher-stevens-convinced-justin-timberlake-doc-after-palmer-1237246050/",
+   "srcTitle": "Fisher Stevens Convinced Justin Timberlake To Make Doc After Directing Him In 'Palmer': \"You Need To Tell Your Story\"",
+   "ts": 1796851781000
+  },
+  {
+   "id": "nmrl50m",
+   "headline": "Avengers: Doomsday featured in Real Housewives crossover",
+   "summary": "Avengers: Doomsday debuted new battle footage through an unexpected crossover with Real Housewives of Salt Lake City and New Jersey.",
+   "category": "Upcoming Films",
+   "source": "IGN Movies & TV",
+   "link": "https://www.ign.com/articles/avengers-doomsday-debuts-new-battle-footage-in-a-real-housewives-crossover",
+   "srcTitle": "Avengers: Doomsday Debuts New Battle Footage in a Real Housewives Crossover",
+   "ts": 1796849435000
+  },
+  {
+   "id": "nwzzpuu",
+   "headline": "Jesse Eisenberg stars in community theater comedy The Debut",
+   "summary": "Jesse Eisenberg delivers a delightful performance in The Debut, a comic film centered around community theater.",
+   "category": "Box Office",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/hollywood/movie-review-in-jesse-eisenberg-s-delightful-the-debut-a-comic-community-theater-fairy-tale-101796847008524.html",
+   "srcTitle": "Movie Review: In Jesse Eisenberg’s delightful ‘The Debut,’ a comic community theater fairy tale",
+   "ts": 1796847007000
+  },
+  {
+   "id": "n1eve95y",
+   "headline": "December drama brand reputation rankings released",
+   "summary": "Korean Business Research Institute has announced this month's brand reputation rankings for dramas based on viewership and consumer engagement metrics.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1895801wpp/december-drama-brand-reputation-rankings-announced-3",
+   "srcTitle": "December Drama Brand Reputation Rankings Announced",
+   "ts": 1796844960000
+  },
+  {
+   "id": "n6r59sa",
+   "headline": "Avengers: Doomsday cleared by CBFC with zero cuts",
+   "summary": "Avengers: Doomsday has received a U/A 13+ certification from India's CBFC without any cuts, running slightly longer than Avengers: Infinity War.",
+   "category": "Bollywood",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/breaking-avengers-doomsday-passed-by-cbfc-with-zero-cuts-longer-than-avengers-infinity-war-by-just-37-seconds-after-salman-khans-maatrubhumi-cbfc-chairman-himself-signs-the-censor-certi/",
+   "srcTitle": "BREAKING: Avengers: Doomsday passed by CBFC with ZERO cuts; longer than Avengers: Infinity War by JUST 37 seconds; after Salman Khan’s Maatrubhumi, CBFC chairman himself signs the censor certificate",
+   "ts": 1796842880000
+  },
+  {
+   "id": "ntfd6n0",
+   "headline": "Fred again.. performs additional show in Mumbai",
+   "summary": "Following his initial Mumbai performance, electronic artist Fred again.. held an additional show in the city with rapper Bamboy as a guest performer.",
+   "category": "Music",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/htcity/cinema/fred-again-treats-mumbai-with-one-more-show-brings-rapper-bamboy-on-stage-101796838005402.html",
+   "srcTitle": "Fred again.. treats Mumbai with one more show; brings rapper Bamboy on stage",
+   "ts": 1796840067000
+  },
   {
    "id": "n23jj7l",
    "headline": "Remembering Prem Nath: A Versatile Hindi Cinema Actor",
