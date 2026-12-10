@@ -199,7 +199,7 @@ function buildPage(items, updated) {
     const [a, b] = CAT_STYLE[it.category] || CAT_STYLE["Celebrity"];
     return `<article class="card" id="${it.id}" data-cat="${esc(it.category)}" style="--a:${a};--b:${b}">
   <div class="card-inner">
-    <div class="meta"><span class="chip">${esc(it.category)}</span><span class="ago">${timeAgo(it.ts, now)}</span></div>
+    <div class="meta"><span class="chip">${esc(it.category)}</span><span class="ago" data-ts="${it.ts}">${timeAgo(it.ts, now)}</span></div>
     <h2>${esc(it.headline)}</h2>
     <p>${esc(it.summary)}</p>
     <div class="actions">
@@ -270,7 +270,7 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
   html{scroll-snap-type:y mandatory}
   .intro,.foot{display:none}
   .feed{display:block;padding:0}
-  .card{border-radius:0;min-height:calc(100dvh - var(--h) - 56px);scroll-snap-align:start;scroll-margin-top:calc(var(--h) + 56px);opacity:0;transform:translateY(40px);transition:opacity .45s ease,transform .45s ease}
+  .card{border-radius:0;min-height:calc(100dvh - var(--h) - 80px);scroll-snap-align:start;scroll-margin-top:calc(var(--h) + 80px);opacity:0;transform:translateY(40px);transition:opacity .45s ease,transform .45s ease}
   .card.in{opacity:1;transform:none}
   .card-inner{padding:30px 22px 34px;justify-content:center}
   .card h2{font-size:28px}
@@ -307,6 +307,10 @@ ${cards || '<div class="empty">New stories are on the way. Check back soon.</div
       cards.forEach(function(c){c.classList.toggle('hide',cat!=='all'&&c.getAttribute('data-cat')!==cat)});
       window.scrollTo(0,0);
     });
+  });
+  [].forEach.call(document.querySelectorAll('.ago'),function(el){
+    var h=Math.max(0,Math.round((Date.now()-Number(el.getAttribute('data-ts')))/3600000));
+    el.textContent=h<1?'Just now':h<24?h+'h ago':Math.round(h/24)+'d ago';
   });
   [].forEach.call(document.querySelectorAll('.share'),function(b){
     b.addEventListener('click',function(){
