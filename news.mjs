@@ -43,23 +43,20 @@ const FEEDS = [
   { name: "Hindustan Times", url: "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml", hint: "Bollywood" },
   { name: "The Hindu Cinema", url: "https://www.thehindu.com/entertainment/movies/feeder/default.rss", hint: "Regional Cinema" },
   { name: "Cinema Express", url: "https://www.cinemaexpress.com/rss", hint: "Regional Cinema" },
-  // Box office
-  { name: "Koimoi Box Office", url: "https://www.koimoi.com/category/box-office/feed/", hint: "Box Office" },
-  { name: "Deadline Box Office", url: "https://deadline.com/tag/box-office/feed/", hint: "Box Office" },
-  { name: "Variety Box Office", url: "https://variety.com/t/box-office/feed/", hint: "Box Office" },
-  { name: "Bollywood Hungama Box Office", url: "https://www.bollywoodhungama.com/rss/box-office.xml", hint: "Box Office" },
+  // Box office (dedicated box-office feeds are blocked or dead; these carry daily collection reports and the rewrite step files them under Box Office)
+  { name: "Filmibeat Bollywood", url: "https://www.filmibeat.com/rss/feeds/bollywood-fb.xml", hint: "Box Office" },
+  { name: "Filmibeat Telugu", url: "https://www.filmibeat.com/rss/feeds/telugu-fb.xml", hint: "Box Office" },
+  { name: "Filmibeat Tamil", url: "https://www.filmibeat.com/rss/feeds/tamil-fb.xml", hint: "Box Office" },
   // Trade and announcements (new films, registrations, casting, upcoming releases)
   { name: "Deadline Film", url: "https://deadline.com/v/film/feed/", hint: "Upcoming" },
-  { name: "Screen Daily", url: "https://www.screendaily.com/XmlServers/navsectionRSS.aspx?navsectioncode=1", hint: "Upcoming" },
   { name: "Variety Film", url: "https://variety.com/v/film/feed/", hint: "Upcoming" },
   // World cinema: Africa and Nollywood, Korea, Japan, China, Middle East
-  { name: "OkayAfrica", url: "https://www.okayafrica.com/feed/", hint: "World Cinema" },
-  { name: "The Native", url: "https://thenativemag.com/feed/", hint: "World Cinema" },
-  { name: "BellaNaija", url: "https://www.bellanaija.com/feed/", hint: "World Cinema" },
-  { name: "Pulse Nigeria", url: "https://www.pulse.ng/rss", hint: "World Cinema" },
+  { name: "BellaNaija Nollywood", url: "https://www.bellanaija.com/nollywood/feed/", hint: "World Cinema" },
+  { name: "Bizcommunity Film", url: "https://www.bizcommunity.com/rss/196/482.html", hint: "World Cinema" },
+  { name: "SCMP Asian Film", url: "https://www.scmp.com/rss/320716/feed", hint: "World Cinema" },
+  { name: "SCMP Japanese Film", url: "https://www.scmp.com/rss/325523/feed", hint: "World Cinema" },
+  { name: "Filmibeat Korean", url: "https://www.filmibeat.com/rss/feeds/korean-fb.xml", hint: "World Cinema" },
   { name: "Soompi", url: "https://www.soompi.com/feed", hint: "World Cinema" },
-  { name: "Asian Movie Pulse", url: "https://asianmoviepulse.com/feed/", hint: "World Cinema" },
-  { name: "Arab News Entertainment", url: "https://www.arabnews.com/rss.xml", hint: "World Cinema" },
   // Streaming, TV, music
   { name: "IGN Movies & TV", url: "https://feeds.feedburner.com/ign/movies-articles", hint: "Streaming & TV" },
   { name: "Deadline TV", url: "https://deadline.com/v/tv/feed/", hint: "Streaming & TV" },
