@@ -1,6 +1,256 @@
 {
- "updated": "2026-12-11T05:50:44.476Z",
+ "updated": "2026-12-11T18:32:50.477Z",
  "items": [
+  {
+   "id": "nim5dl6",
+   "headline": "Timothée Chalamet and Luca Guadagnino reunite for period detective film",
+   "summary": "Timothée Chalamet will star in Five Decembers, a period detective story directed by Luca Guadagnino. Universal is in talks to acquire the project.",
+   "category": "Upcoming Films",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/timothee-chalamet-luca-guadagnino-five-decembers-1236773257/",
+   "srcTitle": "Timothée Chalamet Reuniting With Luca Guadagnino for Period Detective Story 'Five Decembers'",
+   "ts": 1797013645000
+  },
+  {
+   "id": "n197stkq",
+   "headline": "Angry Birds Movie 3 targets franchise milestone at North American box office",
+   "summary": "The Angry Birds Movie 3 faces competition from other releases as it aims to push the animated franchise past a major box office milestone in North America.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/the-angry-birds-movie-3-north-america-box-office-how-much-does-it-need-to-push-the-franchise-past-200-million/",
+   "srcTitle": "The Angry Birds Movie 3 North America Box Office: How Much Does It Need To Push The Franchise Past $200 Million?",
+   "ts": 1797013144000
+  },
+  {
+   "id": "nnggja4",
+   "headline": "Rudy Mancuso to direct ToeJam & Earl film adaptation for Amazon",
+   "summary": "Amazon MGM Studios has tapped filmmaker and actor Rudy Mancuso to write and direct an adaptation of Sega's ToeJam & Earl video game franchise. Story Kitchen and Stephen Curry's Unanimous Media are producing.",
+   "category": "Upcoming Films",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/news/toejam-and-earl-movie-rudy-mancuso-direct-amazon-1236972621/",
+   "srcTitle": "‘ToeJam & Earl’ Movie: Rudy Mancuso to Direct Video Game Adaptation From Amazon, Stephen Curry and Story Kitchen (EXCLUSIVE)",
+   "ts": 1797012900000
+  },
+  {
+   "id": "nk8bokp",
+   "headline": "From concludes filming for fifth and final season on MGM+",
+   "summary": "The science fiction horror series From has wrapped production on its fifth and final season. The MGM+ show will conclude after five seasons.",
+   "category": "Streaming & TV",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/from-season-5-filming-ends-1237248366/",
+   "srcTitle": "'From' Wraps Filming For Fifth & Final Season",
+   "ts": 1797012390000
+  },
+  {
+   "id": "nmcs75b",
+   "headline": "Universal in talks for Five Decembers with Chalamet and Guadagnino",
+   "summary": "Universal is in discussions to acquire Five Decembers, with Timothée Chalamet attached to star and Luca Guadagnino set to direct the period piece.",
+   "category": "Upcoming Films",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/",
+   "srcTitle": "Universal In Talks For Hot Package 'Five Decembers' Reuniting Timothée Chalamet And Luca Guadagnino",
+   "ts": 1797012250000
+  },
+  {
+   "id": "n1dm48cq",
+   "headline": "Zero A.D.: The Birth of Christ opens with strong presales ahead of weekend",
+   "summary": "Angel Studios' Zero A.D.: The Birth of Christ has generated nearly $10 million in presales ahead of its weekend release. The film competes with Sunrise on the Reaping for the top spot.",
+   "category": "Box Office",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/",
+   "srcTitle": "'Sunrise On The Reaping' & 'Zero A.D.: The Birth Of Christ' Battle For No. 1; Angel Pic Has Near $10M In Presales",
+   "ts": 1797012106000
+  },
+  {
+   "id": "n3dce92",
+   "headline": "Bad Monkey season 3 adapts Hiaasen's Razor Girl for Apple TV",
+   "summary": "Apple TV has renewed Bad Monkey for season 3, which will adapt Carl Hiaasen's novel Razor Girl. Vince Vaughn returns in the crime comedy series.",
+   "category": "Streaming & TV",
+   "source": "Collider",
+   "link": "https://collider.com/bad-monkey-season-3-razor-girl-book-adaptation/",
+   "srcTitle": "Apple TV’s Officially Renewed Crime Series Adaptation Confirms Major Season 3 Course Correction",
+   "ts": 1797012012000
+  },
+  {
+   "id": "n1saf4k3",
+   "headline": "PGA Awards reveals nominees in sports, kids and shortform categories",
+   "summary": "The Producers Guild of America announced nominees for its 38th annual awards across sports, children's and short-form program categories, with titles including Percy Jackson and Camp Snoopy.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/producers-guild-awards-2027-nominations-list-1237244266/",
+   "srcTitle": "Producers Guild Reveals 2027 PGA Awards Nominations For Sports, Kids & Shortform Programs",
+   "ts": 1797012000000
+  },
+  {
+   "id": "n9jpguv",
+   "headline": "Himesh Patel joins Ari Aster's Scapegoat at A24",
+   "summary": "Emmy-nominated actor Himesh Patel has joined the cast of Scapegoat, Ari Aster's film for his Square Peg banner and A24. Patel took over a role due to scheduling changes.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/himesh-patel-joins-scapegoat-a24-1237247461/",
+   "srcTitle": "Himesh Patel Joins Ari Aster's 'Scapegoat' At A24",
+   "ts": 1797012000000
+  },
+  {
+   "id": "n5ha66c",
+   "headline": "Netflix closing in on FIFA World Cup rights deal for 2030 and 2034",
+   "summary": "Netflix is nearing a deal to secure broadcasting rights to the 2030 and 2034 FIFA World Cup tournaments. The agreement would be worth nearly $4 billion.",
+   "category": "Streaming & TV",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/netflix-world-cup-rights-fox-sports-1237248219/",
+   "srcTitle": "Netflix Closes In On U.S. World Cup Rights Deal Worth Almost $4B",
+   "ts": 1797011212000
+  },
+  {
+   "id": "npsrw37",
+   "headline": "Artificial premieres in Los Angeles with star-studded cast attendance",
+   "summary": "Luca Guadagnino's Artificial held its Los Angeles premiere at the TCL Chinese Theatre with Andrew Garfield, Billie Lourd and other cast members in attendance.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/gallery/artificial-los-angeles-premiere-red-carpet-photos/",
+   "srcTitle": "'Artificial' LA Premiere Photos: Andrew Garfield, Yura Borisov, Billie Lourd & More",
+   "ts": 1797011107000
+  },
+  {
+   "id": "newz5yz",
+   "headline": "Avengers: Doomsday soundtrack released with 15-minute Doctor Doom track",
+   "summary": "The Avengers: Doomsday soundtrack has dropped on streaming platforms, featuring Alan Silvestri's score including a 15-minute Doctor Doom track and end credits music.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/news/avengers-doomsday-soundtrack-doctor-doom-song-1236972550/",
+   "srcTitle": "‘Avengers: Doomsday’ Score Drops Online, Including 15-Minute ‘Doctor Doom’ Track and ‘End Credits’ Music",
+   "ts": 1797010663000
+  },
+  {
+   "id": "n1gqmk3h",
+   "headline": "Stephan James to star in Molepeople horror film from Paramount and Blumhouse",
+   "summary": "Stephan James has signed on to star in Molepeople, a horror-thriller from Paramount Primal and Blumhouse Atomic. The film stars James opposite Emmy winner Ben Mendelsohn.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/news/stephan-james-molepeople-ben-mendelsohn-1236958161/",
+   "srcTitle": "Stephan James to Star in 'Molepeople' From Paramount Primal, Blumhouse Atomic (EXCLUSIVE)",
+   "ts": 1797010200000
+  },
+  {
+   "id": "n1ettw04",
+   "headline": "The Land of Nod horror film from Skinamarink director set for Sundance",
+   "summary": "Kyle Edward Ball's The Land of Nod, an A24 horror film, will premiere at the 2027 Sundance Film Festival. The teaser reveals a town experiencing shared nightmares.",
+   "category": "World Cinema",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/the-land-of-nod-trailer-skinamarink-director-kyle-edward-ball-unleashes-a-shared-nightmare-on-an-arctic-town/article71805475.ece",
+   "srcTitle": "‘The Land of Nod’ teaser: ‘Skinamarink’ director Kyle Edward Ball unleashes a shared nightmare on an Arctic town",
+   "ts": 1797009820000
+  },
+  {
+   "id": "n1vuygwu",
+   "headline": "Maatrubhumi registers lowest single day collection with ₹80 lakh on second Friday",
+   "summary": "Salman Khan's Maatrubhumi has struggled at the box office, collecting only ₹80 lakh on its second Friday. The film directed by Apoorva Lakhia has faced challenges since release.",
+   "category": "Box Office",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-box-office-collection-day-8-salman-khan-film-registers-its-lowest-single-day-haul-yet-brings-in-only-80-lakh-on-2nd-friday-101796990233797.html",
+   "srcTitle": "Maatrubhumi box office collection day 8: Salman Khan film registers its lowest single day haul yet, brings in only ₹80 lakh on 2nd Friday",
+   "ts": 1797008670000
+  },
+  {
+   "id": "n1v7rzxt",
+   "headline": "Eetha reaches ₹60 crore mark, outperforms Maatrubhumi at box office",
+   "summary": "Shraddha Kapoor's Eetha has crossed ₹60 crore and emerged victorious over Salman Khan's Maatrubhumi in their box office clash. The film has shown strong performance.",
+   "category": "Box Office",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/bollywood/eetha-box-office-collection-day-8-shraddha-kapoor-film-shows-no-sign-of-slowing-down-reaches-60-crore-mark-101797005950218.html",
+   "srcTitle": "Eetha box office collection day 8: Shraddha Kapoor film shows no sign of slowing down, reaches ₹60 crore mark",
+   "ts": 1797008513000
+  },
+  {
+   "id": "n4rp0bq",
+   "headline": "Jackie Shroff and Meenakshi Seshadri reunite for 50 years celebration of Hero",
+   "summary": "Jackie Shroff and Meenakshi Seshadri reunited to sing to each other as director Subhash Ghai celebrated 50 years in films. Hero, released December 16, 1983, launched Shroff's lead career.",
+   "category": "Bollywood",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/bollywood/hero-stars-jackie-shroff-meenakshi-seshadri-reunite-sing-to-each-other-as-subhash-ghai-celebrates-50-years-in-films-101797005232804.html",
+   "srcTitle": "Hero stars Jackie Shroff, Meenakshi Seshadri reunite, sing to each other as Subhash Ghai celebrates 50 years in films",
+   "ts": 1797007467000
+  },
+  {
+   "id": "n7mhhxa",
+   "headline": "Jonnie W. releases comedy special Right Where You Belong on YouTube",
+   "summary": "Comedian Jonnie W. will release his new hour-long special Right Where You Belong on YouTube on December 17. The special was filmed at the Bijou Theatre in Knoxville, Tennessee.",
+   "category": "Streaming & TV",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/jonnie-w-comedy-special-youtube-premiere-date-1237247580/",
+   "srcTitle": "Comedian Jonnie W. Sets December Release For Honest Fox Special 'Right Where You Belong'",
+   "ts": 1797006718000
+  },
+  {
+   "id": "nw6kvuz",
+   "headline": "Secret Level season 2 to feature episodes on Halo, Warcraft and Pong",
+   "summary": "Prime Video's animated anthology series Secret Level has announced its season 2 slate, including episodes dedicated to Halo, Warcraft and the 1972 game Pong.",
+   "category": "Streaming & TV",
+   "source": "Rolling Stone",
+   "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/secret-level-season-2-pong-episode-1235674398/",
+   "srcTitle": "‘Secret Level’ Dedicating Season 2 Episode to ‘Pong’",
+   "ts": 1797006205000
+  },
+  {
+   "id": "njck2rx",
+   "headline": "How to Train Your Dragon 2 live-action trailer features Cate Blanchett",
+   "summary": "The first trailer for How to Train Your Dragon 2 live-action film introduces Cate Blanchett as Hiccup's mother Valka. The film shows new threats to human-dragon peace.",
+   "category": "Hollywood",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/how-to-train-your-dragon-2-trailer-cate-blanchett-returns-as-hiccups-mother-valka-in-live-action-sequel/article71805392.ece",
+   "srcTitle": "‘How to Train Your Dragon 2’ trailer: Cate Blanchett returns as Hiccup’s mother Valka in live-action sequel",
+   "ts": 1797005620000
+  },
+  {
+   "id": "n1atlmmv",
+   "headline": "Slayground trailer reveals A24 thriller about Halloween night massacre",
+   "summary": "Jeremy Saulnier's A24 thriller Slayground features Cory Michael Smith as a scare actor surrounded by bodies after a Halloween night massacre. The trailer teases the dark premise.",
+   "category": "Hollywood",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/slayground-trailer-cory-michael-smith-leads-jeremy-saulniers-a24-thriller-about-a-halloween-night-massacre/article71805380.ece",
+   "srcTitle": "‘Slayground’ trailer: Cory Michael Smith leads Jeremy Saulnier’s A24 thriller about a Halloween-night massacre",
+   "ts": 1797004914000
+  },
+  {
+   "id": "n5vrjom",
+   "headline": "NouerA announces comeback with mini album TOAST releasing January 6",
+   "summary": "K-pop group NouerA has announced their comeback with the mini album TOAST, set to release on January 6 at 6 p.m. KST. A teaser was unveiled on December 12.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1896483wpp/nouera-announces-comeback-date-with-toast-teaser",
+   "srcTitle": "NouerA Announces Comeback Date With \"TOAST\" Teaser",
+   "ts": 1797004885000
+  },
+  {
+   "id": "n6r8wkt",
+   "headline": "Yashvardhan Ahuja makes acting debut in Sajid Khan's Hero Ki Horrorine",
+   "summary": "Govinda's son Yashvardhan makes his acting debut in Hero Ki Horrorine directed by Sajid Khan. The film blends comedy, romance and horror, releasing February 5, 2027.",
+   "category": "Bollywood",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/",
+   "srcTitle": "First look of Yashvardhan Ahuja from Sajid Khan's Hero Ki Horrorine out, film to release on February 5, 2027",
+   "ts": 1797000566000
+  },
+  {
+   "id": "n1xmdtpa",
+   "headline": "Kabhi Khushi Kabhie Gham re-release sees houseful shows, demand continues",
+   "summary": "Shah Rukh Khan's Kabhi Khushi Kabhie Gham re-release is drawing houseful audiences as the film celebrates 25 years, sparking demand for additional screenings.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/bollywood-news/kabhi-khushi-kabhie-gham-re-release-houseful-shows-spark-demand-for-more-screenings/",
+   "srcTitle": "Kabhi Khushi Kabhie Gham Re-Release: Houseful Shows Spark Demand For More Screenings",
+   "ts": 1797000000000
+  },
+  {
+   "id": "nsnnrxk",
+   "headline": "Bhogi now streaming on Amazon Prime Video with Sharwanand and Anupama",
+   "summary": "Bhogi, starring Sharwanand, Anupama Parameswaran and Dimple Hayathi, is now available on Amazon Prime Video for streaming.",
+   "category": "Streaming & TV",
+   "source": "Filmibeat Telugu",
+   "link": "https://www.filmibeat.com/telugu/news/2026/bhogi-now-streaming-on-ott-where-to-watch-sharwanand-anupama-parameswaran-film-online-540947.html",
+   "srcTitle": "Bhogi Now Streaming On OTT: Where To Watch Sharwanand And Anupama Parameswaran's Film Online",
+   "ts": 1796994998000
+  },
   {
    "id": "n1uxb13z",
    "headline": "Dhanda Nyoliwala partners with Warner Music India for global expansion",
