@@ -11,6 +11,7 @@ const PEXELS_API_KEY = process.env.PEXELS_API_KEY;
 const SITE_DIR = process.cwd();
 
 // REDESIGN 2026-12-13: off-white page, black text, pink only on buttons, serif headlines, one Menu button, no ticker.
+const PWA_HEAD = `<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#111111"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BollywoodEdge">`;
 const MENU_HTML = `<details class="menu"><summary>Menu</summary><nav><a href="/">Home</a><a href="/articles.html">Style Guides</a><a href="/news.html">News</a><a href="/#fashion">Shop</a></nav></details>`;
 const REDESIGN_CSS = `
 /* redesign 2026-12-13 */
@@ -840,6 +841,7 @@ function buildArticleHTML(topic, articleText, pexelsImage = null, products = [],
 <meta charset="UTF-8">
 <meta name="published-ts" content="${Date.now()}">
 ${US ? '<meta name="market" content="us">\n' : ''}<meta name="viewport" content="width=device-width, initial-scale=1.0">
+${PWA_HEAD}
 <title>${topic.title} - BollywoodEdge</title>
 <meta name="description" content="${topic.title} - shop every piece on Amazon. ${US ? "Hollywood" : "Bollywood"} style decoded.">
 ${pexelsImage ? `<meta property="og:image" content="${pexelsImage.url}">
@@ -971,6 +973,7 @@ function buildArticlesIndexHTML(articles) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+${PWA_HEAD}
 <title>All Style Guides - BollywoodEdge</title>
 <meta name="description" content="Bollywood celebrity style guides with Amazon picks. Shop every look.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1141,6 +1144,7 @@ function buildHomepageHTML(articles) {
 <meta charset="UTF-8">
 <meta name="p:domain_verify" content="589a5045a6c8621d9cd37b5db66ca208"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+${PWA_HEAD}
 <title>BollywoodEdge – Bollywood Fashion, Beauty & Style</title>
 <meta name="description" content="Shop Bollywood-inspired fashion, beauty, and accessories. Celebrity style picks, trending looks, and curated product recommendations from India's favourite film world.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
