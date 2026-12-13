@@ -79,7 +79,7 @@
     a.addEventListener('click', function (e) {
       e.preventDefault();
       if (deferred) { deferred.prompt(); deferred.userChoice.finally(function () { deferred = null; a.remove(); }); }
-      else if (isIOS) alert('To install: tap the Share button in Safari, then "Add to Home Screen".');
+      else if (isIOS) alert('To install: tap the Share button in your browser, then "Add to Home Screen".');
       else alert('To install: open your browser menu and choose "Install app" or "Add to Home screen".');
     });
     nav.appendChild(a);

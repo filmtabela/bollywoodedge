@@ -69,7 +69,10 @@ footer a{color:#ddd;}
 #news a[href="/news.html"]{color:#111!important;border-color:#111!important;}
 #news a[href^="/news.html#"]{border-color:#ECE7DF!important;color:#111!important;}
 #news a[href^="/news.html#"] span{color:#8A857D!important;}
-@media(max-width:700px){.tagline{display:none;}.logo{font-size:24px;}.hero{padding:56px 20px 48px;}}
+#news a[href="/news.html"]{white-space:nowrap;flex:0 0 auto;margin-left:12px;}
+#news h2{line-height:1.2!important;}
+footer{padding-bottom:96px;}
+@media(max-width:700px){#news h2{font-size:26px!important;}.tagline{display:none;}.logo{font-size:24px;}.hero{padding:56px 20px 48px;}}
 `;
 // FIX 2026-07-12: article CTAs previously pointed at Amazon.com with the US
 // tag — Indian traffic was being sent to the wrong marketplace. Primary
