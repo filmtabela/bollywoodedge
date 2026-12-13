@@ -320,6 +320,9 @@ ${cards || '<div class="empty">New stories are on the way. Check back soon.</div
   });
 })();
 </script>
+<footer style="background:#111;color:#bbb;text-align:center;padding:32px 16px;font-size:13px;line-height:1.8;scroll-snap-align:end"><p style="font-family:'Playfair Display',serif;font-size:18px;color:#fff;margin-bottom:6px">BollywoodEdge</p><p><a href="/" style="color:#ddd">Home</a> &middot; <a href="/articles.html" style="color:#ddd">Style Guides</a> &middot; <a href="/privacy.html" style="color:#ddd">Privacy</a></p></footer>
+<script src="/newsletter.js" defer></script>
+<script src="/totop.js" defer></script>
 </body>
 </html>
 `;

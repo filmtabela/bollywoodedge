@@ -12,7 +12,7 @@ const SITE_DIR = process.cwd();
 
 // REDESIGN 2026-12-13: off-white page, black text, pink only on buttons, serif headlines, one Menu button, no ticker.
 const PWA_HEAD = `<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#111111"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BollywoodEdge">`;
-const MENU_HTML = `<details class="menu"><summary>Menu</summary><nav><a href="/">Home</a><a href="/articles.html">Style Guides</a><a href="/news.html">News</a><a href="/#fashion">Shop</a></nav></details>`;
+const MENU_HTML = `<details class="menu"><summary>Menu</summary><nav><a href="/">Home</a><a href="/articles.html">Style Guides</a><a href="/news.html">News</a><a href="/#be-newsletter">Newsletter</a><a href="/#fashion">Shop</a></nav></details>`;
 const REDESIGN_CSS = `
 /* redesign 2026-12-13 */
 :root{--light:#F3EFE8;--muted:#6F6A63;--text:#111;--dark:#111;}

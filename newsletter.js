@@ -19,4 +19,5 @@
     '</form>' +
     '<p style="font-size:12px;color:#8A857D;margin:10px 0 0">No spam. Unsubscribe any time. <a href="/privacy.html" style="color:inherit">Privacy</a></p>';
   footer.parentNode.insertBefore(box, footer);
+  if (location.hash === '#be-newsletter') setTimeout(function () { box.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 150);
 })();
