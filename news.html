@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#111111"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BollywoodEdge">
 <title>Entertainment News in Shorts – Bollywood, Hollywood, OTT & Music | BollywoodEdge</title>
 <meta name="description" content="Swipe through today's entertainment news in short cards: Bollywood, Hollywood, OTT releases, music and box office. Each card links to the original story.">
 <link rel="canonical" href="https://imraankhan.in/news.html">
@@ -17,10 +18,12 @@
 :root{--pink:#E91E8C;--dark:#1A0010;--text:#2D0020;--muted:#8B4570;--h:64px}
 html{scroll-behavior:smooth}
 body{font-family:'DM Sans',sans-serif;background:#FFF5FA;color:var(--text)}
-header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0;z-index:100}
+header{background:#FAF8F5;border-bottom:1px solid #E7E2DA;position:sticky;top:0;z-index:100}
+.menu{position:relative}.menu summary{list-style:none;cursor:pointer;background:var(--pink);color:#fff;font-size:13px;font-weight:600;padding:8px 18px;border-radius:24px}.menu summary::-webkit-details-marker{display:none}.menu nav{position:absolute;right:0;top:44px;background:#fff;border:1px solid #E7E2DA;border-radius:12px;min-width:170px;padding:8px 0;box-shadow:0 12px 32px rgba(0,0,0,.08);z-index:200}.menu nav a{display:block;padding:10px 20px;color:#111;text-decoration:none;font-size:14px;font-weight:500}.menu nav a:hover{background:#F3EFE8}
+
 .header-inner{max-width:1200px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:space-between;height:var(--h)}
-.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:var(--pink);text-decoration:none;letter-spacing:-.5px}
-.logo span{color:var(--dark)}
+.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:#111;text-decoration:none;letter-spacing:-.5px}
+.logo span{color:#111;font-style:italic}
 .header-nav{display:flex;gap:16px;align-items:center}
 .header-nav a{color:var(--muted);font-size:13px;font-weight:600;text-decoration:none}
 .header-nav a.on{color:var(--pink)}
@@ -62,7 +65,7 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
 <body>
 <header><div class="header-inner">
   <a href="/" class="logo">Bollywood<span>Edge</span></a>
-  <div class="header-nav"><a href="/news.html" class="on">News</a><a href="/articles.html">Style Guides</a></div>
+  <details class="menu"><summary>Menu</summary><nav><a href="/">Home</a><a href="/articles.html">Style Guides</a><a href="/news.html">News</a><a href="/#be-newsletter">Newsletter</a><a href="/#fashion">Shop</a></nav></details>
 </div></header>
 <div class="tabs"><div class="tabs-inner">
   <button class="tab on" data-cat="all">All</button>
@@ -105,7 +108,7 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
 </article>
 <article class="card" id="n1hu3kxg" data-cat="World Cinema" style="--a:#B8860B;--b:#3A2A00">
   <div class="card-inner">
-    <div class="meta"><span class="chip">World Cinema</span><span class="ago" data-ts="1797127912000">2h ago</span></div>
+    <div class="meta"><span class="chip">World Cinema</span><span class="ago" data-ts="1797127912000">3h ago</span></div>
     <h2>Korean Drama 'Good Partner 2' Hits Highest Ratings in First Half</h2>
     <p>SBS's 'Good Partner 2' wrapped its first half with an average nationwide rating of 16.0 percent. The latest episode became the most-watched show of the day.</p>
     <div class="actions">
@@ -153,7 +156,7 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
 </article>
 <article class="card" id="n1gnuvfz" data-cat="Upcoming Films" style="--a:#0E8F9E;--b:#06323A">
   <div class="card-inner">
-    <div class="meta"><span class="chip">Upcoming Films</span><span class="ago" data-ts="1797113445000">6h ago</span></div>
+    <div class="meta"><span class="chip">Upcoming Films</span><span class="ago" data-ts="1797113445000">7h ago</span></div>
     <h2>Joe Carnahan Pens Bad Boys 5 Script with AI Assistance</h2>
     <p>Director Joe Carnahan wrote the Bad Boys 5 script in three weeks using AI as a research assistant. He discussed the technology's role in facilitating his work process.</p>
     <div class="actions">
@@ -213,7 +216,7 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
 </article>
 <article class="card" id="n1ltdrm9" data-cat="Streaming &amp; TV" style="--a:#7B2FF7;--b:#2A0A5E">
   <div class="card-inner">
-    <div class="meta"><span class="chip">Streaming &amp; TV</span><span class="ago" data-ts="1797095144000">11h ago</span></div>
+    <div class="meta"><span class="chip">Streaming &amp; TV</span><span class="ago" data-ts="1797095144000">12h ago</span></div>
     <h2>Scott Patterson Confirmed for Gilmore Girls Documentary on HBO Max</h2>
     <p>The actor who plays Luke Danes is set to appear in an upcoming Gilmore Girls documentary for HBO Max. He also recently reprised his role during an expanded fan event at Warner Bros. Studio Tour Hollywood.</p>
     <div class="actions">
@@ -405,7 +408,7 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
 </article>
 <article class="card" id="ns654qz" data-cat="World Cinema" style="--a:#B8860B;--b:#3A2A00">
   <div class="card-inner">
-    <div class="meta"><span class="chip">World Cinema</span><span class="ago" data-ts="1797070151000">18h ago</span></div>
+    <div class="meta"><span class="chip">World Cinema</span><span class="ago" data-ts="1797070151000">19h ago</span></div>
     <h2>Gift K-Drama Episode 3 Releases Today With India Premiere Time</h2>
     <p>Gift Episode 3 is premiering today with a specified India release time. The Korean drama series continues its broadcast schedule.</p>
     <div class="actions">
@@ -597,7 +600,7 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
 </article>
 <article class="card" id="n1vuygwu" data-cat="Box Office" style="--a:#C0392B;--b:#3B0A05">
   <div class="card-inner">
-    <div class="meta"><span class="chip">Box Office</span><span class="ago" data-ts="1797008670000">1d ago</span></div>
+    <div class="meta"><span class="chip">Box Office</span><span class="ago" data-ts="1797008670000">2d ago</span></div>
     <h2>Maatrubhumi registers lowest single day collection with ₹80 lakh on second Friday</h2>
     <p>Salman Khan's Maatrubhumi has struggled at the box office, collecting only ₹80 lakh on its second Friday. The film directed by Apoorva Lakhia has faced challenges since release.</p>
     <div class="actions">
@@ -1017,7 +1020,7 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
 </article>
 <article class="card" id="n1ffkmuy" data-cat="Streaming &amp; TV" style="--a:#7B2FF7;--b:#2A0A5E">
   <div class="card-inner">
-    <div class="meta"><span class="chip">Streaming &amp; TV</span><span class="ago" data-ts="1796922320000">2d ago</span></div>
+    <div class="meta"><span class="chip">Streaming &amp; TV</span><span class="ago" data-ts="1796922320000">3d ago</span></div>
     <h2>Prime Video Releases Trailer for Historical Series Bloodaxe</h2>
     <p>Prime Video has unveiled a new trailer for its historical series Bloodaxe. The show promises an epic story centered on Norse Viking themes.</p>
     <div class="actions">
@@ -1029,7 +1032,7 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
 </article>
 <article class="card" id="n1yw9vf4" data-cat="Music" style="--a:#12A37F;--b:#05342A">
   <div class="card-inner">
-    <div class="meta"><span class="chip">Music</span><span class="ago" data-ts="1796922315000">2d ago</span></div>
+    <div class="meta"><span class="chip">Music</span><span class="ago" data-ts="1796922315000">3d ago</span></div>
     <h2>Nogizaka46 Claims 34th Japan Hot 100 Number One With 'Kimi Loss'</h2>
     <p>Nogizaka46 achieved their 34th chart-topper on the Japan Hot 100 with the song 'Kimi Loss'. Super Tozanbu made their first chart appearance at number two.</p>
     <div class="actions">
@@ -1965,7 +1968,7 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
 </article>
 <article class="card" id="nd69f5u" data-cat="Regional Cinema" style="--a:#E67E22;--b:#6A2C00">
   <div class="card-inner">
-    <div class="meta"><span class="chip">Regional Cinema</span><span class="ago" data-ts="1796835957000">3d ago</span></div>
+    <div class="meta"><span class="chip">Regional Cinema</span><span class="ago" data-ts="1796835957000">4d ago</span></div>
     <h2>Makkal Kaavalan Gets Character Name Restored After CBFC Agreement</h2>
     <p>The cop drama Makkal Kaavalan, starring Manikandan, will have its protagonist's name restored following an agreement with India's film censor board. The name had been muted in the initial release.</p>
     <div class="actions">
@@ -2440,10 +2443,8 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
   });
 })();
 </script>
-<footer style="background:#111;color:#bbb;text-align:center;padding:32px 16px;font-size:13px;line-height:1.8;scroll-snap-align:end"><p style="font-family:'Playfair Display',serif;font-size:18px;color:#fff;margin-bottom:6px">BollywoodEdge</p><p><a href="/" style="color:#ddd">Home</a> &middot; <a href="/articles.html" style="color:#ddd">Style Guides</a> &middot; <a href="/privacy.html" style="color:#ddd">Privacy</a></p><p style="margin-top:8px;font-size:12px;">Designed &amp; developed by <a href="https://ftech.co.in" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Fortune Tech</a></p>
-</footer>
+<footer style="background:#111;color:#bbb;text-align:center;padding:32px 16px;font-size:13px;line-height:1.8;scroll-snap-align:end"><p style="font-family:'Playfair Display',serif;font-size:18px;color:#fff;margin-bottom:6px">BollywoodEdge</p><p><a href="/" style="color:#ddd">Home</a> &middot; <a href="/articles.html" style="color:#ddd">Style Guides</a> &middot; <a href="/privacy.html" style="color:#ddd">Privacy</a></p></footer>
 <script src="/newsletter.js" defer></script>
 <script src="/totop.js" defer></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ec5f74b874a14742abd8512d72289e70"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

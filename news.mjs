@@ -219,6 +219,7 @@ function buildPage(items, updated) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#111111"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BollywoodEdge">
 <title>Entertainment News in Shorts – Bollywood, Hollywood, OTT & Music | BollywoodEdge</title>
 <meta name="description" content="Swipe through today's entertainment news in short cards: Bollywood, Hollywood, OTT releases, music and box office. Each card links to the original story.">
 <link rel="canonical" href="${SITE}/news.html">
@@ -233,10 +234,12 @@ ${FONTS}
 :root{--pink:#E91E8C;--dark:#1A0010;--text:#2D0020;--muted:#8B4570;--h:64px}
 html{scroll-behavior:smooth}
 body{font-family:'DM Sans',sans-serif;background:#FFF5FA;color:var(--text)}
-header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0;z-index:100}
+header{background:#FAF8F5;border-bottom:1px solid #E7E2DA;position:sticky;top:0;z-index:100}
+.menu{position:relative}.menu summary{list-style:none;cursor:pointer;background:var(--pink);color:#fff;font-size:13px;font-weight:600;padding:8px 18px;border-radius:24px}.menu summary::-webkit-details-marker{display:none}.menu nav{position:absolute;right:0;top:44px;background:#fff;border:1px solid #E7E2DA;border-radius:12px;min-width:170px;padding:8px 0;box-shadow:0 12px 32px rgba(0,0,0,.08);z-index:200}.menu nav a{display:block;padding:10px 20px;color:#111;text-decoration:none;font-size:14px;font-weight:500}.menu nav a:hover{background:#F3EFE8}
+
 .header-inner{max-width:1200px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:space-between;height:var(--h)}
-.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:var(--pink);text-decoration:none;letter-spacing:-.5px}
-.logo span{color:var(--dark)}
+.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:#111;text-decoration:none;letter-spacing:-.5px}
+.logo span{color:#111;font-style:italic}
 .header-nav{display:flex;gap:16px;align-items:center}
 .header-nav a{color:var(--muted);font-size:13px;font-weight:600;text-decoration:none}
 .header-nav a.on{color:var(--pink)}
@@ -278,7 +281,7 @@ header{background:#fff;border-bottom:3px solid var(--pink);position:sticky;top:0
 <body>
 <header><div class="header-inner">
   <a href="/" class="logo">Bollywood<span>Edge</span></a>
-  <div class="header-nav"><a href="/news.html" class="on">News</a><a href="/articles.html">Style Guides</a></div>
+  <details class="menu"><summary>Menu</summary><nav><a href="/">Home</a><a href="/articles.html">Style Guides</a><a href="/news.html">News</a><a href="/#be-newsletter">Newsletter</a><a href="/#fashion">Shop</a></nav></details>
 </div></header>
 <div class="tabs"><div class="tabs-inner">
   <button class="tab on" data-cat="all">All</button>
