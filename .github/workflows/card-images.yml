@@ -1,0 +1,42 @@
+name: Product card photos
+
+# Zero Claude tokens: fetches one free Pexels photo per homepage product card
+# (cached in card-images.json) and applies them to the homepage. Runs when this
+# file is pushed, and can be re-run from the Actions tab.
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/card-images.yml', 'card-images.mjs']
+  workflow_dispatch:
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GH_PAT }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install
+      - name: Fetch photos
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: node card-images.mjs
+      - name: Apply to homepage and push
+        env:
+          ANTHROPIC_API_KEY: unused
+        run: |
+          node publish.js --apply-cards
+          git config user.name "BollywoodEdge Bot"
+          git config user.email "bot@imraankhan.in"
+          git add card-images.json index.html
+          git diff --cached --quiet && echo "No changes" || (git commit -m "Product card photos (Pexels)" && git pull --rebase origin main && git push)

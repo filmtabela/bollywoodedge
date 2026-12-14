@@ -1096,7 +1096,25 @@ ${REDESIGN_CSS}
 }
 
 // Keep the "Entertainment in Shorts" strip (written by news.mjs) when the homepage is rebuilt.
+function applyCardImages(html) {
+  let map = {};
+  try { map = JSON.parse(fs.readFileSync(path.join(SITE_DIR, "card-images.json"), "utf8")); } catch (e) { return html; }
+  const esc = t => t.replace(/&/g, "&amp;");
+  for (const [title, d] of Object.entries(map)) {
+    if (!d || !d.src) continue;
+    const t = title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/&/g, "(?:&amp;|&)");
+    const re = new RegExp('<div class="card-img">[^<]*</div>(<div class="card-body"><div class="card-cat">[^<]*</div><div class="card-title">)' + t + '(</div>[\\s\\S]*?)</div></div>', "");
+    html = html.replace(re, (m, a, b) =>
+      `<div class="card-img" style="padding:0"><img src="${d.src}" alt="${esc(d.label)}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>${a}${esc(d.label)}${b}<div style="font-size:11px;color:#8A857D;margin-top:8px">📷 <a href="${d.page}" target="_blank" rel="nofollow noopener" style="color:inherit">${esc(d.photographer)}</a> / Pexels</div></div></div>`);
+  }
+  return html;
+}
+
 function keepNewsStrip(html) {
+  return applyCardImages(keepNewsStripOnly(html));
+}
+
+function keepNewsStripOnly(html) {
   try {
     const old = fs.readFileSync(path.join(SITE_DIR, "index.html"), "utf8");
     const m = old.match(/<!--NEWS_START-->[\s\S]*?<!--NEWS_END-->/);
@@ -1490,6 +1508,14 @@ async function main() {
   }
 
   collectUsedPhotoIds(articlesDir);
+
+  // Apply cached product-card photos to the static homepage: `node publish.js --apply-cards`
+  if (process.argv.includes("--apply-cards")) {
+    const p = path.join(SITE_DIR, "index.html");
+    fs.writeFileSync(p, applyCardImages(fs.readFileSync(p, "utf8")));
+    console.log("Card photos applied to index.html");
+    return;
+  }
 
   // Image-only run: `node publish.js --backfill-images` (no article, no Claude tokens)
   if (process.argv.includes("--backfill-images")) {
