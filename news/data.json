@@ -1,6 +1,326 @@
 {
- "updated": "2026-12-14T17:52:33.274Z",
+ "updated": "2026-12-15T21:59:39.745Z",
  "items": [
+  {
+   "id": "n1131jrc",
+   "headline": "Marvel Introduces Mysterious New X-Men Character With Major Implications",
+   "summary": "Marvel has introduced a new X-Men recruit with a potentially transformative revelation for established mutant heroes Rogue and Gambit. The character's mysterious background could significantly impact these two key members.",
+   "category": "Upcoming Films",
+   "source": "Screen Rant",
+   "link": "https://screenrant.com/marvel-new-xmen-character-rogue-gambit-baby/",
+   "srcTitle": "Marvel Teases New X-Men Character Who Could Change Rogue And Gambit Forever",
+   "ts": 1797371296000
+  },
+  {
+   "id": "n1q5cks9",
+   "headline": "Seth MacFarlane's Ted Series Maintains Franchise's Core Rule",
+   "summary": "The upcoming Ted series from Seth MacFarlane will preserve a key element from the original film franchise despite changing formats. Showrunners confirmed the main rule will carry over to the new series.",
+   "category": "Upcoming Films",
+   "source": "Screen Rant",
+   "link": "https://screenrant.com/seth-macfarlane-ted-animated-series-franchise-rule-maintained/",
+   "srcTitle": "Seth MacFarlane's New Ted Series Maintains 1 Major Rule From The $773M Franchise",
+   "ts": 1797371106000
+  },
+  {
+   "id": "nlirlvb",
+   "headline": "Broadway's 'Galileo' Musical Closing After Five-Week Run",
+   "summary": "The rock musical Galileo will close on Broadway on January 10 after a brief run that began in November. The show will complete 26 previews and 41 regular performances at the Shubert Theater.",
+   "category": "Streaming & TV",
+   "source": "Variety",
+   "link": "https://variety.com/2026/legit/news/broadways-galileo-musical-closing-five-weeks-1236975845/",
+   "srcTitle": "'Galileo' Musical to Close After Five Weeks on Broadway",
+   "ts": 1797370488000
+  },
+  {
+   "id": "nt1042o",
+   "headline": "Disney+ Sci-Fi Series Adaptation Casts Star from 'IT: Welcome to Derry'",
+   "summary": "Disney+ has cast two new actors in its science fiction series based on a classic theme park attraction. The ensemble includes a lead from the recent horror series IT: Welcome to Derry.",
+   "category": "Upcoming Films",
+   "source": "Screen Rant",
+   "link": "https://screenrant.com/disney-spaceship-earth-alixandra-fuchs-robert-buckley-cast/",
+   "srcTitle": "Disney’s New Sci-Fi Series Adaptation Of Classic Theme Park Ride Casts IT: Welcome To Derry Star",
+   "ts": 1797370278000
+  },
+  {
+   "id": "nuwwhpz",
+   "headline": "New 'Highlander' Release Features Previously Deleted Scene from 1986 Film",
+   "summary": "A new Highlander release includes cover art for a deleted scene from the original 1986 fantasy classic. The scene has been brought to life four decades after the film's initial theatrical release.",
+   "category": "Upcoming Films",
+   "source": "Collider",
+   "link": "https://collider.com/highlander-the-original-screenplay-comic-4-cover/",
+   "srcTitle": "40 Years Later, New ‘Highlander’ Release Brings a Deleted Scene to Life",
+   "ts": 1797369603000
+  },
+  {
+   "id": "nbpr20x",
+   "headline": "Broadway's 'Galileo' Musical Closing as Major Financial Flop",
+   "summary": "The Galileo musical is closing in January after poor reviews and disappointing performance. The production, capitalized at $23 million, stars Raúl Esparza in the title role.",
+   "category": "Streaming & TV",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/galileo-musical-broadway-closing-1237251144/",
+   "srcTitle": "Broadway's $23 Million 'Galileo' Musical To Close As Major Flop",
+   "ts": 1797369588000
+  },
+  {
+   "id": "n1r4diwy",
+   "headline": "Hulu Documentary Director Tackles Unexpected Story Development Post-Production",
+   "summary": "Director Dani Sloane handled an unusual situation while wrapping the Hulu documentary Overkill: What Happened to Todd Stermer? The production had to address additional developments after filming concluded.",
+   "category": "Streaming & TV",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/tv/tv-features/overkill-what-happened-to-todd-stermer-epilogue-director-interview-1236776027/",
+   "srcTitle": "Hulu's 'Overkill: What Happened to Todd Stermer?' Director on Shocking Epilogue: \"This Was a First\"",
+   "ts": 1797369331000
+  },
+  {
+   "id": "nna9bqn",
+   "headline": "Broadway's 'Galileo' Musical to Close January 10",
+   "summary": "The musical about astronomer Galileo will end its Broadway run on January 10. The show closes approximately one month after its official opening.",
+   "category": "Streaming & TV",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/business/business-news/galileo-musical-closing-broadway-one-month-opening-1236777600/",
+   "srcTitle": "'Galileo' Musical Closing on Broadway One Month After Opening",
+   "ts": 1797369327000
+  },
+  {
+   "id": "n1ncw7nj",
+   "headline": "John Travolta Receives Prince Rainier III Award from Princess Grace Foundation",
+   "summary": "The Princess Grace Foundation-USA will honor John Travolta with the Prince Rainier III Award for his contributions to the arts. Travolta's career spans more than five decades in film and entertainment.",
+   "category": "Celebrity",
+   "source": "Variety",
+   "link": "https://variety.com/2026/awards/news/film-news-in-brief-dec-14-2026-1236973926/",
+   "srcTitle": "John Travolta to Be Honored by Princess Grace Foundation (EXCLUSIVE) — Film News in Brief",
+   "ts": 1797369300000
+  },
+  {
+   "id": "nuprqk7",
+   "headline": "Disney+ 'Spaceship Earth' Pilot Casts Alixandra Fuchs and Robert Buckley",
+   "summary": "Alixandra Fuchs and Robert Buckley have joined the cast of the Disney+ pilot Spaceship Earth, inspired by the EPCOT theme park attraction. The series comes from the creative team behind IT and Loki.",
+   "category": "Upcoming Films",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/spaceship-earth-pilot-cast-alixandra-fuchs-robert-buckley-1237251094/",
+   "srcTitle": "'Spaceship Earth' Pilot Casts Alixandra Fuchs & Robert Buckley",
+   "ts": 1797369174000
+  },
+  {
+   "id": "no7c1s",
+   "headline": "Oscar Shortlists Include 'Digger,' 'Dune: Part Three,' and 'The Odyssey'",
+   "summary": "The Oscar shortlists have been released, featuring films including Digger, Dune: Part Three, and The Odyssey. Taylor Swift and The Odyssey also appear prominently across multiple categories.",
+   "category": "Upcoming Films",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/hollywood/oscar-shortlists-feature-digger-dune-part-three-taylor-swift-and-a-lot-of-the-odyssey-101797368540163.html",
+   "srcTitle": "Oscar shortlists feature 'Digger,' 'Dune: Part Three,' Taylor Swift and a lot of 'The Odyssey'",
+   "ts": 1797368539000
+  },
+  {
+   "id": "ncgigg7",
+   "headline": "Martin McDonagh's 'Wild Horse Nine' Pairs John Malkovich and Sam Rockwell",
+   "summary": "Martin McDonagh's dark comedy Wild Horse Nine follows two CIA agents played by John Malkovich and Sam Rockwell traveling to Easter Island before the 1973 Chilean coup. The film blends humor with emotional depth.",
+   "category": "Upcoming Films",
+   "source": "Variety",
+   "link": "https://variety.com/2026/artisans/news/wild-horse-nine-martin-mcdonagh-mikkel-nielsen-editing-end-1236975426/",
+   "srcTitle": "‘Wild Horse Nine’: Martin McDonagh and Mikkel Nielsen on Editing Film’s Climactic Ending",
+   "ts": 1797368460000
+  },
+  {
+   "id": "n1vpc0fc",
+   "headline": "Brandon Rogers Makes Feature Directorial Debut with 'Weird Party'",
+   "summary": "Brandon Rogers directs his feature film debut Weird Party, starring Giancarlo Esposito and Jinkx Monsoon. The actor-director trades his animated role in Helluva Boss for live-action filmmaking.",
+   "category": "Upcoming Films",
+   "source": "Collider",
+   "link": "https://collider.com/weird-party-brandon-rogers-giancarlo-esposito-first-look/",
+   "srcTitle": "‘Helluva Boss’ Star Trades Hell for a Different Kind of Nightmare in Debut Look at New Movie",
+   "ts": 1797368412000
+  },
+  {
+   "id": "n1iqgly3",
+   "headline": "Spider-Man: Brand New Day Breaks Box Office Record Ahead of Avengers Release",
+   "summary": "Spider-Man: Brand New Day continues adding to its box office total ahead of Avengers: Doomsday's release this week. The film has surpassed its own previous box office records.",
+   "category": "Box Office",
+   "source": "Collider",
+   "link": "https://collider.com/spider-man-brand-new-day-re-release-box-office-2-and-a-half-billion/",
+   "srcTitle": "Spider-Man Breaks His Own Box Office Record Ahead of ‘Avengers: Doomsday’",
+   "ts": 1797368412000
+  },
+  {
+   "id": "n1836u7a",
+   "headline": "Netflix's 'Murder of JonBenét Ramsey' Debuts at No. 3 Globally",
+   "summary": "Netflix's limited series The Murder of JonBenét Ramsey debuted at third place globally with 7.9 million views. The series has entered the Top 10 in 66 countries since its December 10 release.",
+   "category": "Streaming & TV",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/the-murder-of-jonbenet-ramsey-premiere-viewership-netflix-1237251117/",
+   "srcTitle": "Netflix's 'The Murder of JonBenét Ramsey' Debuts At No. 3 Among English TV",
+   "ts": 1797367959000
+  },
+  {
+   "id": "n14rsrpu",
+   "headline": "Christopher Nolan's 'The Odyssey' Leads Oscar Shortlist Competition",
+   "summary": "Christopher Nolan's The Odyssey leads all films in the Oscar Shortlists, earning mentions across seven categories. The epic based on classical literature is frontrunner in cinematography, sound, and other major categories.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/oscar-shortlists-analysis-2027-1237251034/",
+   "srcTitle": "Oscar Shortlists Analysis: Why ‘The Odyssey’ Is Still The One To Beat",
+   "ts": 1797367609000
+  },
+  {
+   "id": "naz8km0",
+   "headline": "Shawn Hatosy Joins Elisabeth Moss in Peacock Drama 'The Break-In'",
+   "summary": "Shawn Hatosy will star opposite Elisabeth Moss in Peacock's new drama series The Break-In. The show, written by Megan Gallagher, is produced by Carnival Films and adapted from a domestic mystery.",
+   "category": "Streaming & TV",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/shawn-hatosy-cast-elisabeth-moss-the-break-peacock-1237251066/",
+   "srcTitle": "Shawn Hatosy Joins Elisabeth Moss In 'The Break-In' Peacock Drama Series",
+   "ts": 1797366672000
+  },
+  {
+   "id": "nesh2xs",
+   "headline": "Queen Latifah to Host 2027 American Music Awards",
+   "summary": "Queen Latifah will host the 2027 American Music Awards, marking her second consecutive year. The ceremony will air live from Las Vegas on May 30, 2027.",
+   "category": "Music",
+   "source": "Rolling Stone",
+   "link": "https://www.rollingstone.com/music/music-news/queen-latifah-host-2027-american-music-awards-1235676615/",
+   "srcTitle": "Queen Latifah Will Return to Host the 2027 American Music Awards",
+   "ts": 1797366653000
+  },
+  {
+   "id": "n1vm033z",
+   "headline": "'You Can See Everything' Earns Oscar Documentary Feature Shortlist Spot",
+   "summary": "The documentary You Can See Everything, about Elizabeth Holmes, has advanced to the Oscar Documentary Feature shortlist. The box office success has earned nearly $125 million worldwide.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/oscar-documentary-shortlists-2027-1237251067/",
+   "srcTitle": "‘You Can See Everything’ Scores Spot On Oscar Documentary Shortlist, But Some Big Names Are Snubbed",
+   "ts": 1797366472000
+  },
+  {
+   "id": "n1g06b5x",
+   "headline": "A24's 'Club Kid' Screenplay Available for Reading",
+   "summary": "A24's Club Kid, the feature directorial debut of writer-director-actor Jordan Firstman, premiered at Cannes Film Festival before sparking a bidding war. The screenplay is now available to read.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/club-kid-script-read-the-screenplay-jordan-firstman-1237250113/",
+   "srcTitle": "‘Club Kid’: Read The Screenplay By Jordan Firstman About Growing Up When The Party Is Over",
+   "ts": 1797365700000
+  },
+  {
+   "id": "n15wxamt",
+   "headline": "Queen Latifah Returns as Host for 2027 American Music Awards",
+   "summary": "Queen Latifah will return to host the 2027 American Music Awards on May 30 from the MGM Grand Garden Arena in Las Vegas. This marks her second consecutive year hosting the ceremony.",
+   "category": "Music",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/queen-latifah-american-music-awards-host-2027-1237251015/",
+   "srcTitle": "Queen Latifah Returns To Host 2027 American Music Awards",
+   "ts": 1797365227000
+  },
+  {
+   "id": "nydn0lf",
+   "headline": "Prime Video's 'Stillwater' Adds Recurring Cast Members",
+   "summary": "Prime Video's Stillwater has cast Robert Bailey Jr., Jayson Warner Smith, and Terrence Mann in major recurring roles. The series is based on the Skybound graphic novel by Chip Zdarsky and Ramón K.",
+   "category": "Streaming & TV",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/stillwater-cast-recurring-roles-1237250946/",
+   "srcTitle": "'Stillwater' Casts Robert Bailey Jr., Jayson Warner Smith & Terrence Mann In Recurring Roles",
+   "ts": 1797364800000
+  },
+  {
+   "id": "nxm7txo",
+   "headline": "Golmaal 5 Trailer Receives U/A Certificate Ahead of Release",
+   "summary": "The Golmaal 5 trailer has passed censorship with a U/A certificate and is set to release on December 18. The trailer is 3 minutes and 44 seconds long.",
+   "category": "Upcoming Films",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/breaking-ajay-devgn-akshay-kumar-starrer-golmaal-5-trailer-passed-with-u-a-16-certificate-to-be-a-3-minute-44-second-long-laugh-riot/",
+   "srcTitle": "BREAKING: Ajay Devgn-Akshay Kumar starrer Golmaal 5 trailer passed with U/A 16+ certificate; to be a 3-minute-44-second-long laugh riot",
+   "ts": 1797363901000
+  },
+  {
+   "id": "nc2wfzb",
+   "headline": "'We Were Here' Advances to Oscar Documentary Shortlist",
+   "summary": "Pranav Bhasin's We Were Here has earned a spot on the Oscar Documentary shortlist. Other Indian films Gondhal and Angh did not advance in the competition.",
+   "category": "Upcoming Films",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/hollywood/pranav-bhasin-s-we-were-here-in-oscars-shortlist-gondhal-angh-out-of-race-101797363518173.html",
+   "srcTitle": "Pranav Bhasin''s ''We Were Here'' in Oscars shortlist; ''Gondhal'', ''Angh'' out of race",
+   "ts": 1797363517000
+  },
+  {
+   "id": "n14qchrt",
+   "headline": "Stylist Law Roach Discusses Method Dressing for Film Promotion",
+   "summary": "Stylist Law Roach explained his approach to dressing actors for film press tours, including work with Zendaya and Anya Taylor-Joy. Roach prefers not to watch films before styling press appearances.",
+   "category": "Fashion & Events",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/",
+   "srcTitle": "Law Roach on Why He Avoids Watching Zendaya's Movies Before Press Tours, Styling Anya Taylor-Joy for 'Dune 3' and Fighting for That Archival McQueen Moment",
+   "ts": 1797363360000
+  },
+  {
+   "id": "n16gzsk5",
+   "headline": "King Overseas Advance Bookings Cross Half-Million Dollar Mark",
+   "summary": "Shah Rukh Khan's King has crossed half a million dollars in overseas advance bookings. The USA leads with 24% of the total pre-sales.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/king-overseas-box-office-day-1-advance-booking-hits-half-a-million-dollar-usa-leads-the-pack-with-24-of-the-total-pre-sales/",
+   "srcTitle": "King Overseas Box Office Day 1 Advance Booking: Hits Half-A-Million Dollars, USA Leads The Pack With 24% Of The Total Pre-Sales!",
+   "ts": 1797361813000
+  },
+  {
+   "id": "n116bfgw",
+   "headline": "Eetha Becomes 8th Highest Grosser for Maddock Films Post-COVID",
+   "summary": "Eetha has become the 8th highest-grossing film for Maddock Films in the post-COVID era worldwide. The film is also the 10th biggest title in Shraddha Kapoor's career globally.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/eetha-worldwide-box-office-8th-highest-grosser-of-maddock-in-post-covid-era-10th-for-shraddha-kapoors-entire-career/",
+   "srcTitle": "Eetha Worldwide Box Office: 8th Highest Grosser Of Maddock In Post-COVID Era, 10th For Shraddha Kapoor's Entire Career!",
+   "ts": 1797359002000
+  },
+  {
+   "id": "nd465iv",
+   "headline": "King Trailer Receives Mixed Reception Over Visual Effects",
+   "summary": "The King trailer featuring Shah Rukh Khan and Deepika Padukone has disappointed some fans regarding its visual effects quality. The trailer was recently released for the upcoming film.",
+   "category": "Upcoming Films",
+   "source": "Filmibeat Bollywood",
+   "link": "https://www.filmibeat.com/bollywood/news/2026/king-trailer-srk-deepikas-films-trailer-disappoints-fans-over-vfx-fans-say-ai-ka-sasta-subscription-541337.html",
+   "srcTitle": "King Trailer: SRK-Deepika's Film's Trailer Disappoints Fans Over VFX; Fans Say ‘AI KA Sasta Subscription’",
+   "ts": 1797358679000
+  },
+  {
+   "id": "nxydjd",
+   "headline": "'Ottanjaavalmaram' Effectively Transcends Its Dementia Theme",
+   "summary": "Ottanjaavalmaram is a moving drama that goes beyond its dementia storyline to deliver broader emotional impact. The film was reviewed at IFFK 2026.",
+   "category": "Regional Cinema",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-ottanjaavalmaram-movie-review-a-moving-drama-that-effectively-moves-beyond-its-dementia-theme/article71818695.ece",
+   "srcTitle": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
+   "ts": 1797358228000
+  },
+  {
+   "id": "nuj6xsc",
+   "headline": "KATSEYE Breaks Top 3 on Billboard Pop Airplay Chart",
+   "summary": "KATSEYE achieved new career highs on the Billboard Pop Airplay and Radio Songs charts with their single Animal. The group has broken into the top 3 of the Pop Airplay chart for the first time.",
+   "category": "Music",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1897602wpp/katseye-breaks-top-3-of-billboard-pop-airplay-chart-for-1st-time-with-animal",
+   "srcTitle": "KATSEYE Breaks Top 3 Of Billboard Pop Airplay Chart For 1st Time With \"Animal\"",
+   "ts": 1797356745000
+  },
+  {
+   "id": "n1ur3v0c",
+   "headline": "Sunita Ahuja Makes Acting Debut with Son in Ektaa Kapoor Film",
+   "summary": "Sunita Ahuja is making her acting debut alongside her son Yashvardhan in Hero Ki Horrorine, produced by Ektaa Kapoor and directed by Sajid Khan. This marks their first on-screen collaboration.",
+   "category": "Bollywood",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/sunita-ahuja-makes-acting-debut-with-son-yashvardhan-in-ektaa-kapoors-hero-ki-horrorine/",
+   "srcTitle": "Sunita Ahuja makes acting debut with son Yashvardhan in Ektaa Kapoor’s Hero Ki Horrorine",
+   "ts": 1797356494000
+  },
+  {
+   "id": "n1pzf2kg",
+   "headline": "Avengers: Doomsday and Dune: Part Three Release Same Day",
+   "summary": "Two major films, Avengers: Doomsday and Dune: Part Three, will hit theaters on the same day this week. Both films have a December 18 theatrical release date.",
+   "category": "Upcoming Films",
+   "source": "IGN Movies & TV",
+   "link": "https://www.ign.com/articles/are-you-planning-a-dunesday-double-feature-this-week",
+   "srcTitle": "Are You Planning a 'Dunesday' Double Feature This Week?",
+   "ts": 1797354522000
+  },
   {
    "id": "nnalz4d",
    "headline": "Janhvi Kapoor launches beauty brand Jahn. with Purplle",
@@ -1680,326 +2000,6 @@
    "link": "https://collider.com/12-12-12-free-streaming-apple-tv-december-12/",
    "srcTitle": "Apple TV's Ambitious 8-Part Heist Thriller Is Officially Free to Stream on 12/12",
    "ts": 1796922012000
-  },
-  {
-   "id": "n91kd1q",
-   "headline": "Tubi Expands Partnership With Four Exclusive New Titles",
-   "summary": "Tubi, Spotter, and Rock Squad have expanded their partnership with four exclusive titles arriving on Tubi beginning December 16. The slate begins with the mystery series Missing.",
-   "category": "Streaming & TV",
-   "source": "Variety",
-   "link": "https://variety.com/2026/biz/news/tubi-spotter-and-rock-squad-expand-partnership-1236970640/",
-   "srcTitle": "Tubi, Spotter and Rock Squad Expand Partnership With 4 Exclusive Titles (EXCLUSIVE)",
-   "ts": 1796922000000
-  },
-  {
-   "id": "ne8kqbn",
-   "headline": "SXSW Music Unveils 2027 Emerging Artists Program",
-   "summary": "SXSW Music has announced the Class of 2027, a global initiative spotlighting 150 up-and-coming artists across multiple genres. SXSW and Billboard will also launch the Top 87 Chart.",
-   "category": "Music",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/sxsw-music-emerging-artists-program-class-of-2027-1237246640/",
-   "srcTitle": "SXSW Music Unveils Class Of 2027 Emerging Artists Program",
-   "ts": 1796922000000
-  },
-  {
-   "id": "nh8kble",
-   "headline": "American Cinematheque Honors Film Craft Professionals",
-   "summary": "The American Cinematheque's sixth annual Tribute to the Crafts will honor cinematographer Caleb Deschanel and other below-the-line professionals. The ceremony highlights extraordinary work across ten craft categories.",
-   "category": "Fashion & Events",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/american-cinematheques-tribute-to-the-crafts-honorees-1237246634/",
-   "srcTitle": "American Cinematheque's Tribute To The Crafts Honorees Include Caleb Deschanel, 'Cliff Booth'",
-   "ts": 1796922000000
-  },
-  {
-   "id": "n12u5knr",
-   "headline": "Latin Music's Global Rise Boosts Spanish Language Learning",
-   "summary": "Spanish-language learning sign-ups have increased during major cultural moments in Latin music. Data shows spikes correlating with events like the Latin Grammys and high-profile performances.",
-   "category": "Music",
-   "source": "Billboard",
-   "link": "https://www.billboard.com/pro/latin-music-english-speaking-americans-learn-spanish/",
-   "srcTitle": "How Latin Music’s Global Rise Is Changing America’s Relationship With Spanish",
-   "ts": 1796922000000
-  },
-  {
-   "id": "nt2jd46",
-   "headline": "SXSW Music Announces Class of 2027 Emerging Artist Showcase",
-   "summary": "SXSW Music has announced its Class of 2027 program to spotlight emerging artists. The Austin festival aims to highlight performers with potential for major international success.",
-   "category": "Music",
-   "source": "Rolling Stone",
-   "link": "https://www.rollingstone.com/music/music-news/sxsw-music-class-of-2027-program-emerging-artists-1235673375/",
-   "srcTitle": "SXSW Music Announces Class of 2027 Program Showcasing Emerging Artists",
-   "ts": 1796922000000
-  },
-  {
-   "id": "n1rymil0",
-   "headline": "'Heated Rivalry' Christmas Movie Coming to Theaters in 2027",
-   "summary": "A feature-length Christmas special spinoff focusing on the Game Changer couple is set for theatrical release in 2027. The project is inspired by a short story by Rachel Reid.",
-   "category": "Upcoming Films",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/heated-rivalry-christmas-movie-scott-kip-theaters-2027-1236773884/",
-   "srcTitle": "Scott and Kip 'Heated Rivalry' Christmas Special to Hit Theaters in 2027",
-   "ts": 1796921848000
-  },
-  {
-   "id": "ngar21k",
-   "headline": "A Knight of the Seven Kingdoms Season 2 Premieres February 21",
-   "summary": "HBO has set February 21 for the Season 2 premiere of Game of Thrones prequel A Knight of the Seven Kingdoms. The six-episode season will air weekly on HBO and stream on HBO Max.",
-   "category": "Streaming & TV",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/a-knight-of-the-seven-kingdoms-season-2-release-date-trailer-1237246671/",
-   "srcTitle": "'A Knight Of The Seven Kingdoms' Sets Season 2 Release Date, Unveils First Look At The Red Widow",
-   "ts": 1796921729000
-  },
-  {
-   "id": "n50y4vo",
-   "headline": "'Heated Rivalry' Christmas Movie Heads to Theaters Next Year",
-   "summary": "François Arnaud and Robbie G.K. will reprise their roles from the TV series in a theatrical Christmas movie. The spinoff is titled Heated Rivalry Presents A Kingfisher Christmas.",
-   "category": "Upcoming Films",
-   "source": "Rolling Stone",
-   "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/heated-rivalry-presents-a-kingfisher-christmas-movie-1235673411/",
-   "srcTitle": "'Heated Rivalry' Christmas Movie to Heat Up Theaters Next Year",
-   "ts": 1796921397000
-  },
-  {
-   "id": "n17pkol5",
-   "headline": "Chinese Animated Film Uses AI to Reshape Production Process",
-   "summary": "Generative AI allowed filmmakers of Chinese animated feature Born of the Tide to rework their story deep into production. The technology changed traditional animation workflows that typically lock elements early.",
-   "category": "World Cinema",
-   "source": "Variety",
-   "link": "https://variety.com/2026/film/news/born-of-the-tide-directors-ai-changes-animated-filmmaking-1236971425/",
-   "srcTitle": "'Born of the Tide' Directors Explain How AI Changes Animated Filmmaking: 'AI Can Break That Linear Process'",
-   "ts": 1796921263000
-  },
-  {
-   "id": "n19teacv",
-   "headline": "Drama 'Certain, Vermont' Wraps Filming With Ensemble Cast",
-   "summary": "Rosalind Chao, Zoë Chao, and Manny Jacinto have completed production on Pete Ohs' drama Certain, Vermont. The film follows a mother and daughter traveling to scatter their father's ashes.",
-   "category": "Upcoming Films",
-   "source": "Deadline Film",
-   "link": "https://deadline.com/2026/12/rosalind-chao-zoe-chao-manny-jacinto-wrap-certain-vermont-1237246609/",
-   "srcTitle": "Rosalind Chao, Zoë Chao & Manny Jacinto Wrap Filming On Pete Ohs' 'Certain, Vermont'",
-   "ts": 1796921100000
-  },
-  {
-   "id": "nws26nx",
-   "headline": "NCIS: Origins Reveals Ziva and Gibbs Reunion First Look",
-   "summary": "NCIS: Origins has unveiled a first look at Cote de Pablo returning as Ziva for a high-stakes reunion with Mark Harmon's Gibbs. The scene is set for January release.",
-   "category": "Streaming & TV",
-   "source": "Collider",
-   "link": "https://collider.com/ncis-origins-ziva-gibbs-reunion-first-look/",
-   "srcTitle": "NCIS Officially Reveals First Look at Ziva and Gibbs High-Stakes Reunion",
-   "ts": 1796920922000
-  },
-  {
-   "id": "n1v34cuw",
-   "headline": "Eetha Collects ₹52 Crore in First Week, Outpaces Maatrubhumi",
-   "summary": "Shraddha Kapoor's Eetha, directed by Laxman Utekar, earned ₹52 crore in its opening week. Released December 4, it significantly outperformed the competing Salman Khan film Maatrubhumi.",
-   "category": "Box Office",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/entertainment/bollywood/eetha-box-office-collection-day-7-shraddha-kapoor-ends-1st-week-with-52-crore-haul-far-ahead-of-maatrubhumi-101796915687527.html",
-   "srcTitle": "Eetha box office collection day 7: Shraddha Kapoor ends 1st week with ₹52 crore haul, far ahead of Maatrubhumi",
-   "ts": 1796920853000
-  },
-  {
-   "id": "n14cnfjb",
-   "headline": "Maatrubhumi Collects Below ₹30 Crore in Disappointing First Week",
-   "summary": "Salman Khan's Maatrubhumi collected shy of ₹30 crore in its first week without significant growth. The film underperformed compared to its December 4 release competitor Eetha.",
-   "category": "Box Office",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-box-office-collection-day-7-salman-khans-film-shows-no-growth-collecting-shy-of-30-crore-in-its-first-week-101796908303707.html",
-   "srcTitle": "Maatrubhumi box office collection day 7: Salman Khan's film shows no growth, collecting shy of ₹30 crore in its first week",
-   "ts": 1796920696000
-  },
-  {
-   "id": "njqz350",
-   "headline": "See-Saw Films and Fifth Season Partner on TV Slate Deal",
-   "summary": "See-Saw Films and Fifth Season have partnered on a slate of scripted television projects. The collaboration marks a strategic shift for both production companies known for acclaimed series.",
-   "category": "Streaming & TV",
-   "source": "Variety",
-   "link": "https://variety.com/2026/tv/global/see-saw-films-and-fifth-season-partnering-on-tv-slate-1236971091/",
-   "srcTitle": "'Slow Horses' Producer See-Saw Films and Fifth Season to Partner on TV Slate Including 'Dangerous Liaisons' and 'Angus, Thongs and Full-Frontal Snogging'",
-   "ts": 1796920200000
-  },
-  {
-   "id": "nt87qo8",
-   "headline": "Fifth Season and See-Saw Partner on Television Projects",
-   "summary": "Fifth Season and See-Saw Films have struck a partnership on television projects. The strategic deal reflects priorities shared by both acclaimed production companies.",
-   "category": "Streaming & TV",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/fifth-season-see-saw-films-tv-slate-deal-dangerous-liaisons-1236773803/",
-   "srcTitle": "'Severance' Producer Fifth Season, 'Slow Horses' Maker See-Saw Partner on TV Slate, Including 'Dangerous Liaisons' Series From 'Sweetpea' Star",
-   "ts": 1796920200000
-  },
-  {
-   "id": "nznvgd0",
-   "headline": "UK TV Slate Includes Remakes of 'Dangerous Liaisons' and 'Angus Thongs'",
-   "summary": "Fifth Season and See-Saw Films are developing a UK television slate featuring remakes of classic titles. Projects are being developed for Netflix, Disney+, Sky, and Channel 4.",
-   "category": "Streaming & TV",
-   "source": "Deadline TV",
-   "link": "https://deadline.com/2026/12/fifth-season-see-saw-uk-tv-deal-angus-thongs-liaisons-1237246512/",
-   "srcTitle": "Fifth Season & See-Saw Strike UK TV Slate Deal Including 'Dangerous Liaisons' & 'Angus Thongs' Remakes",
-   "ts": 1796920200000
-  },
-  {
-   "id": "nu90gg3",
-   "headline": "'How to Train Your Dragon 2' Trailer Features Cate Blanchett",
-   "summary": "Universal released the trailer for the live-action sequel How to Train Your Dragon 2, introducing Cate Blanchett as Hiccup's mother Valka. The film releases June 11.",
-   "category": "Upcoming Films",
-   "source": "Variety Film",
-   "link": "https://variety.com/2026/film/news/how-to-train-your-dragon-2-trailer-cate-blanchett-hiccup-mom-1236855150/",
-   "srcTitle": "‘How to Train Your Dragon 2’ Trailer: Hiccup Meets His Mom, Played by Cate Blanchett, and Prepares for Dragon War",
-   "ts": 1796919555000
-  },
-  {
-   "id": "n1j5r2hr",
-   "headline": "AMC Global Partners With Lionsgate on FAST Channel Sales",
-   "summary": "AMC Global Media will handle advertising sales for Lionsgate's 27 FAST channels in the U.S. under a new partnership. The arrangement will amplify promotion of programming across both companies.",
-   "category": "Streaming & TV",
-   "source": "Deadline TV",
-   "link": "https://deadline.com/2026/12/amc-global-ad-sales-lionsgate-fast-channels-1237246583/",
-   "srcTitle": "AMC Global To Handle Sales For Lionsgate FAST Channels Via New Partnership",
-   "ts": 1796919266000
-  },
-  {
-   "id": "n16f29si",
-   "headline": "Salman Khan's Monster May Debut on His 61st Birthday",
-   "summary": "Salman Khan's action film Monster may unveil its first-look teaser on December 27, the actor's birthday. The reveal could mark the start of promotional campaign for the Eid 2027 release.",
-   "category": "Upcoming Films",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/salman-khan-to-unveil-asset-from-monster-on-his-61st-birthday-heres-what-we-know/",
-   "srcTitle": "Salman Khan to unveil asset from Monster on his 61st birthday? Here's what we know",
-   "ts": 1796918610000
-  },
-  {
-   "id": "n42bbqw",
-   "headline": "'Heated Rivalry' Spinoff Movie Set for 2027 Theatrical Release",
-   "summary": "A Heated Rivalry spinoff titled Heated Rivalry Presents A Kingfisher Christmas is in production for 2027 release. François Arnaud and Robbie G.K. reprise their roles from the series.",
-   "category": "Upcoming Films",
-   "source": "Variety Film",
-   "link": "https://variety.com/2026/tv/news/heated-rivalry-movie-kip-scott-set-2027-theatrical-release-1236971344/",
-   "srcTitle": "‘Heated Rivalry’ Movie About Kip and Scott Set for 2027 Theatrical Release",
-   "ts": 1796918400000
-  },
-  {
-   "id": "n1bjn8xk",
-   "headline": "California Awards $140M in TV Tax Credits in Final Funding Round",
-   "summary": "Governor Gavin Newsom awarded $140 million in California television tax credits to 11 series in his final funding round. Recipients include Bad Monkey, Stuart Fails to Save the Universe, and others.",
-   "category": "Streaming & TV",
-   "source": "Deadline TV",
-   "link": "https://deadline.com/2026/12/five-star-weekend-bad-monkey-california-tax-credits-1237246313/",
-   "srcTitle": "‘Stuart Fails To Save The Universe’ & ‘The Five Star Weekend’ Land California TV Tax Credits In Gavin Newsom’s Final Funding Tranche",
-   "ts": 1796918400000
-  },
-  {
-   "id": "n12nfuej",
-   "headline": "Iraq's Oscar Candidate 'No Paradise' Sells to Multiple Territories",
-   "summary": "Kurdish Norwegian filmmaker Halkawt Mustafa's war drama No Paradise if You Are Killed by a Woman has sold internationally. Well Go USA acquired North American rights for Iraq's Oscar submission.",
-   "category": "World Cinema",
-   "source": "Variety Film",
-   "link": "https://variety.com/2026/film/global/iraq-oscar-entry-no-paradise-if-you-are-killed-by-a-woman-sales-1236971235/",
-   "srcTitle": "Iraq's Oscar Candidate 'No Paradise if You Are Killed by a Woman' Sells Wide, Including in North America (EXCLUSIVE)",
-   "ts": 1796918165000
-  },
-  {
-   "id": "n1p0x1sw",
-   "headline": "Tamil Producer Says Suriya Is Biggest Kollywood Superstar",
-   "summary": "A Tamil producer believes Suriya ranks as the biggest Kollywood superstar after Rajinikanth and Kamal Haasan. The assessment follows discussion of potential box office performance in Tamil Nadu.",
-   "category": "Regional Cinema",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/entertainment/tamil-cinema/suriya-is-the-biggest-superstar-in-kollywood-barring-rajinikanth-and-kamal-haasan-says-tamil-producer-101796907498697.html",
-   "srcTitle": "Suriya is the biggest superstar in Kollywood, barring Rajinikanth and Kamal Haasan, says Tamil producer",
-   "ts": 1796917545000
-  },
-  {
-   "id": "nkgi14r",
-   "headline": "Godzilla x Kong: Supernova Teaser Released for MonsterVerse",
-   "summary": "Godzilla x Kong: Supernova has released its first teaser trailer as the next MonsterVerse installment. Discussions surround whether it can surpass its predecessor's box office performance.",
-   "category": "Upcoming Films",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/godzilla-x-kong-supernova-box-office-how-high-must-it-climb-to-outperform-the-new-empire-worldwide/",
-   "srcTitle": "Godzilla x Kong: Supernova Box Office: How High Must It Climb To Outperform The New Empire Worldwide?",
-   "ts": 1796916887000
-  },
-  {
-   "id": "n1a2esow",
-   "headline": "LEGO Marvel Doctor Doom Collectors' Edition Available for Preorder",
-   "summary": "A new LEGO Marvel Doctor Doom Collectors' Edition featuring 1,421 pieces is available for preorder. The $149.99 set releases March 1, 2027.",
-   "category": "Fashion & Events",
-   "source": "IGN Movies & TV",
-   "link": "https://www.ign.com/articles/lego-doctor-doom-collectors-edition-67021-where-to-buy",
-   "srcTitle": "LEGO Doctor Doom Collectors’ Edition Is Up for Preorder",
-   "ts": 1796916033000
-  },
-  {
-   "id": "ncpom0z",
-   "headline": "Kanopy's Most-Viewed 2026 Films Include 'The Life of Chuck'",
-   "summary": "The Life of Chuck and Mr. Nobody Against Putin were the most-viewed narrative and documentary films on library-backed streamer Kanopy in 2026. Pride and Prejudice led the TV chart.",
-   "category": "Streaming & TV",
-   "source": "Deadline Film",
-   "link": "https://deadline.com/2026/12/kanopy-streaming-2026-most-watched-the-life-of-chuck-1237245913/",
-   "srcTitle": "'The Life Of Chuck', 'Mr. Nobody Against Putin' Are Most-Viewed 2026 Films On Library-Backed Streamer Kanopy",
-   "ts": 1796915030000
-  },
-  {
-   "id": "nwakppu",
-   "headline": "Dick Tracy: Private Eye Series Makes Historic Character Change",
-   "summary": "Dick Tracy: Private Eye is a new dark series featuring a groundbreaking change for the nearly century-old detective character. The show marks a significant shift in the iconic franchise.",
-   "category": "Streaming & TV",
-   "source": "IGN Movies & TV",
-   "link": "https://www.ign.com/articles/dick-tracy-private-eye-features-the-biggest-change-in-the-iconic-detectives-long-history",
-   "srcTitle": "Dick Tracy: Private Eye Features the Biggest Change in the Iconic Detective's Long History",
-   "ts": 1796914800000
-  },
-  {
-   "id": "n5cgu68",
-   "headline": "Stray Kids Releases Tracklist for 'SKZ-REPLAY 2026 Pt.2' Digital Album",
-   "summary": "Stray Kids unveiled the tracklist for their digital album SKZ-REPLAY 2026 Pt.2, featuring 21 tracks. The album includes a new song called Irreplaceable and the Korean version of Christmas Love.",
-   "category": "Music",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1896190wpp/stray-kids-unveils-tracklist-for-digital-album-skz-replay-2026-pt-2",
-   "srcTitle": "Stray Kids Unveils Tracklist For Digital Album \"SKZ-REPLAY 2026 Pt.2\"",
-   "ts": 1796912570000
-  },
-  {
-   "id": "n18wl9k7",
-   "headline": "Writer-Director Nisanth Latha Reflects on IFFK Connection",
-   "summary": "Writer-director Nisanth Latha has been attending the International Film Festival of Kerala since 2004. He is currently working on special shows with JioHotstar.",
-   "category": "Regional Cinema",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/entertainment/movies/nisanth-latha-on-his-connect-with-the-iffk/article71792598.ece",
-   "srcTitle": "IFFK 2026: Writer-director Nisanth Latha talks about his connect with the festival",
-   "ts": 1796909713000
-  },
-  {
-   "id": "ng6fz5v",
-   "headline": "Debut Director Nainan Anto Brings Political Satire to IFFK",
-   "summary": "Debut director Nainan Anto is bringing his political satire film Mosco to the International Film Festival of Kerala. The film is set against collective outrage over a trivial issue.",
-   "category": "Regional Cinema",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/entertainment/movies/naina-anto-debut-film-malayalam-mosco-iffk-screening/article71794578.ece",
-   "srcTitle": "IFFK 2026: Debut director Nainan Anto on bringing his film to the festival",
-   "ts": 1796909676000
-  },
-  {
-   "id": "ni11n9e",
-   "headline": "Saudi Arabia's Annual Box Office Surpasses 1 Billion Riyals",
-   "summary": "Saudi Arabia's box office surpassed 1 billion riyals ($267 million) for the first time since cinemas reopened in 2018. Local thriller The Watchful Eyes achieved a massive opening weekend.",
-   "category": "Box Office",
-   "source": "Variety Box Office",
-   "link": "https://variety.com/2026/film/global/saudi-box-office-1-billion-riyals-watchful-eyes-1236971100/",
-   "srcTitle": "Saudi Box Office Surpasses 1 Billion Riyals Milestone as Local Thriller 'The Watchful Eyes' Scores Massive Opening Weekend",
-   "ts": 1796909595000
-  },
-  {
-   "id": "n1hyc1ar",
-   "headline": "Fawlty Towers Available on BritBox",
-   "summary": "The acclaimed British sitcom Fawlty Towers, comprising 12 episodes, is now streaming on BritBox. The series is widely regarded as one of the greatest comedies ever made.",
-   "category": "Streaming & TV",
-   "source": "Collider",
-   "link": "https://collider.com/fawlty-towers-britbox-sitcom-masterpiece/",
-   "srcTitle": "BritBox’s 12-Episode Cult Classic Series Is a Masterpiece From Start to Finish",
-   "ts": 1796862252000
   }
  ]
 }
