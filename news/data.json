@@ -1,6 +1,146 @@
 {
- "updated": "2026-12-15T21:59:39.745Z",
+ "updated": "2026-12-16T13:39:53.020Z",
  "items": [
+  {
+   "id": "n1darch",
+   "headline": "Deepika Padukone to return to work in March 2027",
+   "summary": "Deepika Padukone plans to resume film and advertising shoots in March 2027, six months after welcoming her second daughter with Ranveer Singh. The actress will take a longer break than she did after her first pregnancy.",
+   "category": "Bollywood",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/deepika-padukone-to-resume-film-and-ad-shoots-in-march-2027-after-welcoming-second-daughter-report/",
+   "srcTitle": "Deepika Padukone to resume film and ad shoots in March 2027 after welcoming second daughter: Report",
+   "ts": 1797433869000
+  },
+  {
+   "id": "n10lnbak",
+   "headline": "Shah Rukh Khan to visit Dubai for King promotions",
+   "summary": "Shah Rukh Khan will visit Dubai on December 19 and 20 to promote his upcoming action thriller King. His visit includes fan interactions and an Arabic song from the film will be projected on the Burj Khalifa.",
+   "category": "Bollywood",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-to-meet-fans-at-dubai-mall-for-king-promotions-burj-khalifa-to-feature-films-arabic-song-reports/",
+   "srcTitle": "Shah Rukh Khan to meet fans at Dubai Mall for King promotions; Burj Khalifa to feature film’s Arabic song: Reports",
+   "ts": 1797431423000
+  },
+  {
+   "id": "nk47lzl",
+   "headline": "Prabhas signs film with director Jithu Madhavan",
+   "summary": "Actor Prabhas has signed on for a new film with director Jithu Madhavan, known for maintaining a perfect box office track record. The collaboration marks another addition to Prabhas's upcoming projects.",
+   "category": "Upcoming Films",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/box-office-prabhas-collaborates-with-jithu-madhavan-a-director-with-a-100-success-rate/",
+   "srcTitle": "Box Office: Prabhas Collaborates With Jithu Madhavan, A Director With A 100% Success Rate!",
+   "ts": 1797428181000
+  },
+  {
+   "id": "n1cey96b",
+   "headline": "Supergirl leaving Netflix on December 15",
+   "summary": "All six seasons of Supergirl, starring Melissa Benoist, are departing Netflix on December 15 with no new U.S. streaming home announced so far. The series will no longer be available on the platform.",
+   "category": "Streaming & TV",
+   "source": "Collider",
+   "link": "https://collider.com/supergirl-series-leaving-netflix-december-2026/",
+   "srcTitle": "Netflix Officially Removes 6-Part DC Series",
+   "ts": 1797427812000
+  },
+  {
+   "id": "n1y5kfgt",
+   "headline": "Haiwaan re-certified with drastically reduced runtime",
+   "summary": "Akshay Kumar and Saif Ali Khan's Haiwaan has been re-certified by the CBFC with a significantly shorter runtime. The film was originally certified at 164 minutes but now has a reduced version approved.",
+   "category": "Bollywood",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/breaking-77-minutes-gone-akshay-kumar-saif-ali-khan-starrer-haiwaan-gets-re-certified-with-drastically-reduced-runtime-of-just-86-57-minutes-priyadarshan-unaware-of-the-new-version/",
+   "srcTitle": "BREAKING: 77 minutes GONE! Akshay Kumar-Saif Ali Khan starrer Haiwaan gets re-certified with drastically reduced runtime of just 86.57 minutes; Priyadarshan UNAWARE of the new version",
+   "ts": 1797427682000
+  },
+  {
+   "id": "n1951kys",
+   "headline": "Shraddha Kapoor's Eetha recovers budget and turns profit",
+   "summary": "Shraddha Kapoor's film Eetha has recovered its full budget by day twelve of its theatrical run and continues generating profit. The film has maintained consistent daily collections throughout its run.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/eetha-box-office-day-12-after-100-budget-recovery-heres-how-much-profit-shraddha-kapoors-film-made/",
+   "srcTitle": "Eetha Box Office Day 12: After 100% Budget Recovery - Here's How Much Profit Shraddha Kapoor's Film Made!",
+   "ts": 1797426096000
+  },
+  {
+   "id": "nldu45n",
+   "headline": "Netflix Canada expanding original productions",
+   "summary": "Netflix Canada is expanding its local original content strategy following the success of Josh Hartnett's Below. The streamer is developing new projects including the YA series This Summer Will Be Different.",
+   "category": "Streaming & TV",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/netflix-canada-below-future-this-summer-will-be-different-1237249467/",
+   "srcTitle": "Netflix Canada Bosses On What's Next After Josh Hartnett's 'Below' & Casting 'Heated Rivalry' Star Sophie Nélisse In Big YA Bet 'This Summer Will Be Different'",
+   "ts": 1797426000000
+  },
+  {
+   "id": "n1ex64fv",
+   "headline": "Emraan Hashmi achieves 50% success rate in 2026",
+   "summary": "Emraan Hashmi delivered a 50% box office success rate in 2026, with Awarapan 2 among his hits during the year. The actor had a mixed year at the box office overall.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/emraan-hashmi-box-office-report-card-2026-achieves-50-success-rate-thanks-to-awarapan-2/",
+   "srcTitle": "Emraan Hashmi Box Office Report Card 2026: Achieves 50% Success Rate, Thanks To Awarapan 2!",
+   "ts": 1797425901000
+  },
+  {
+   "id": "npf05al",
+   "headline": "Suzy and Lee Jin Uk star in Korean romance film",
+   "summary": "Suzy and Lee Jin Uk star in the Korean film Seven O'Clock Breakfast Club for the Brokenhearted, based on a 2012 novel. The film follows a flight attendant and consultant who meet and find companionship amid their heartbreak.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1897949wpp/suzy-and-lee-jin-uk-find-unexpected-companionship-amid-their-heartbreak-in-seven-oclock-breakfast-club-for-the-brokenhearted",
+   "srcTitle": "Suzy And Lee Jin Uk Find Unexpected Companionship Amid Their Heartbreak In “Seven O’Clock Breakfast Club For The Brokenhearted”",
+   "ts": 1797421112000
+  },
+  {
+   "id": "n1q7q0s8",
+   "headline": "The Seaside Mysteries brings cozy crime drama to screen",
+   "summary": "The Seaside Mysteries, starring Alex Jennings and Jack Davenport, is a cozy crime series set in Cape Town for Acorn TV and M-Net. The South African drama introduces the genre to a wider international audience.",
+   "category": "World Cinema",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/jack-davenport-alex-jennings-seaside-mysteries-acorn-tv-1237251922/",
+   "srcTitle": "‘The Seaside Mysteries’ With Alex Jennings & Jack Davenport Brings Cozy Crime To Cape Town & South African Drama To A Wider Audience",
+   "ts": 1797420292000
+  },
+  {
+   "id": "nbd0xsk",
+   "headline": "Seeking the King to release during Lunar New Year 2027",
+   "summary": "The Korean sci-fi film Seeking the King starring Koo Kyo Hwan will release during Lunar New Year in February 2027. The film follows a military doctor's adventure involving a giant robot awakening in his village.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1897841wpp/watch-koo-kyo-hwan-discovers-a-giant-robot-awakening-in-his-village-in-upcoming-film-seeking-the-king",
+   "srcTitle": "Watch: Koo Kyo Hwan Discovers A Giant Robot Awakening In His Village In Upcoming Film “Seeking The King”",
+   "ts": 1797419503000
+  },
+  {
+   "id": "nheu9h5",
+   "headline": "Novel about Monroe and Kurosawa optioned for film",
+   "summary": "Stars Collective has optioned film rights to Endo Tomuya's novel Angel and Samurai, depicting a fictional 1950s Tokyo meeting between Marilyn Monroe and director Akira Kurosawa. The film will use AI-assisted development and production.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/news/marilyn-monroe-kurosawa-novel-angel-samurai-ai-film-1236976408/",
+   "srcTitle": "Marilyn Monroe Meets Kurosawa Akira in Endo Tomuya Novel 'Angel and Samurai,' Optioned by Stars Collective for AI-Assisted Film (EXCLUSIVE)",
+   "ts": 1797417000000
+  },
+  {
+   "id": "nowza17",
+   "headline": "Gus Van Sant to receive Berlin Film Festival honor",
+   "summary": "Director Gus Van Sant will receive the Berlin Film Festival's Honorary Golden Bear at the 77th edition in February 2027. The award recognizes artistic lifetime achievement and will be presented during the opening ceremony.",
+   "category": "World Cinema",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/berlin-film-festival-gus-van-sant-honorary-golden-bear-1237251875/",
+   "srcTitle": "Berlin Film Festival To Fete Gus Van Sant With Honorary Golden Bear",
+   "ts": 1797416164000
+  },
+  {
+   "id": "n19oed4w",
+   "headline": "Main Vaapas Aaunga leads IIFA Awards 2027 nominations",
+   "summary": "Imtiaz Ali's Main Vaapas Aaunga leads the IIFA Awards 2027 with 14 nominations in major categories. The 27th IIFA Awards ceremony takes place January 21-23, 2027 at Yas Island.",
+   "category": "Bollywood",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/iifa-awards-2027-imtiaz-alis-main-vaapas-aaunga-leads-with-14-nominations-in-major-categories/article71822061.ece",
+   "srcTitle": "IIFA Awards 2027: Imtiaz Ali’s ‘Main Vaapas Aaunga’ leads with 14 nominations in major categories",
+   "ts": 1797415605000
+  },
   {
    "id": "n1131jrc",
    "headline": "Marvel Introduces Mysterious New X-Men Character With Major Implications",
@@ -1860,146 +2000,6 @@
    "link": "https://deadline.com/2026/12/family-ties-cast-reunion-nbc100-special-1237247593/",
    "srcTitle": "'Family Ties' Cast Reunites Onstage During 'NBC100' Special: \"Thank You For Bringing Us All Back Together\"",
    "ts": 1796957512000
-  },
-  {
-   "id": "n1py497i",
-   "headline": "Ariana Grande's Eternal Sunshine Tour doc arrives on Peacock",
-   "summary": "Ariana Grande's Eternal Sunshine Tour documentary will stream on Peacock as a two-part event on December 11 and 12. Free trials are available for the streaming service.",
-   "category": "Streaming & TV",
-   "source": "Rolling Stone",
-   "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-ariana-grande-eternal-sunshine-documentary-1235673852/",
-   "srcTitle": "Ariana Grande's 'Eternal Sunshine' Tour Doc Lands on Streaming — Here's How to Watch",
-   "ts": 1796956200000
-  },
-  {
-   "id": "nuan90e",
-   "headline": "The Lord of the Rings: Legolas video game in development",
-   "summary": "A new Lord of the Rings video game featuring Legolas is in development at Crystal Dynamics. The title was unveiled via teaser at The Game Awards.",
-   "category": "Upcoming Films",
-   "source": "Variety Film",
-   "link": "https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096/",
-   "srcTitle": "'The Lord of the Rings: Legolas' Video Game in the Works From Crystal Dynamics",
-   "ts": 1796955381000
-  },
-  {
-   "id": "n1ihnfox",
-   "headline": "Seinfeld reunion reimagines original pitch meeting at NBC event",
-   "summary": "Jerry Seinfeld and Larry David reunited at NBC's 100th anniversary special with a sketch reimagining the show's original pitch meeting. The bit featured comedic wigs and costume choices.",
-   "category": "Streaming & TV",
-   "source": "Deadline TV",
-   "link": "https://deadline.com/2026/12/seinfeld-reunion-reimagines-shows-original-pitch-meeting-1237247611/",
-   "srcTitle": "'Seinfeld' Reunion Reimagines Show's Original Pitch Meeting - NBC 100th Anniversary Special",
-   "ts": 1796954965000
-  },
-  {
-   "id": "n1pnrgk8",
-   "headline": "Andrew Scott's Hamlet inspires Elsinore film score evolution",
-   "summary": "Composer Stefan Gregory developed the score for Elsinore, starring Andrew Scott, inspired by the actor's portrayal of Hamlet. The film tells the story of actor Ian Charleson confronting his mortality.",
-   "category": "Upcoming Films",
-   "source": "Variety Film",
-   "link": "https://variety.com/2026/artisans/news/elsinore-score-composer-stefan-gregory-hamlet-1236971849/",
-   "srcTitle": "How Andrew Scott’s Hamlet Inspired 'Elsinore' Score’s Bold Evolution",
-   "ts": 1796948961000
-  },
-  {
-   "id": "nvh9eog",
-   "headline": "Damon Albarn composes score for Luca Guadagnino's Artificial",
-   "summary": "Musician Damon Albarn created an electronic score for director Luca Guadagnino's film Artificial. The music draws on unexpected instruments, children's voices, and explores themes of artificial intelligence.",
-   "category": "Upcoming Films",
-   "source": "Deadline Film",
-   "link": "https://deadline.com/2026/12/artificial-damon-albarn-interview-1237247495/",
-   "srcTitle": "‘Artificial’ Composer Damon Albarn & Director Luca Guadagnino On Depicting The “Deepest Hallucinatory Recesses Of Man In His Cave” Through Music",
-   "ts": 1796948571000
-  },
-  {
-   "id": "ngz2gzv",
-   "headline": "Tenzing screenplay reframes first Mount Everest ascent",
-   "summary": "Tenzing, an Apple Original Films drama directed by Jennifer Peedom, tells the story of the historic first ascent of Mount Everest. The film stars Genden Phuntsok and Tom Hiddleston.",
-   "category": "Upcoming Films",
-   "source": "Deadline Film",
-   "link": "https://deadline.com/2026/12/tenzing-script-luke-davies-read-the-screenplay-1237247006/",
-   "srcTitle": "‘Tenzing’: Read The Screenplay That Reframes The Historic First Ascent Of Mount Everest",
-   "ts": 1796947200000
-  },
-  {
-   "id": "n1d6zoca",
-   "headline": "FilmQuest's Marché du Cthulhu market closes four deals",
-   "summary": "FilmQuest's inaugural Marché du Cthulhu film market landed four deals following its launch in Provo, Utah. The market continues active sales discussions for additional titles.",
-   "category": "Upcoming Films",
-   "source": "Variety Film",
-   "link": "https://variety.com/2026/film/news/filmquest-inaugural-marche-du-cthulhu-market-four-deals-1236971801/",
-   "srcTitle": "FilmQuest’s Inaugural Marché du Cthulhu Market Lands Four Deals Ahead of 2027 Return (EXCLUSIVE)",
-   "ts": 1796947101000
-  },
-  {
-   "id": "n1ffkmuy",
-   "headline": "Prime Video Releases Trailer for Historical Series Bloodaxe",
-   "summary": "Prime Video has unveiled a new trailer for its historical series Bloodaxe. The show promises an epic story centered on Norse Viking themes.",
-   "category": "Streaming & TV",
-   "source": "Screen Rant",
-   "link": "https://screenrant.com/prime-video-bloodaxe-show-trailer/",
-   "srcTitle": "Prime Video's New Historical Series Bloodaxe Officially Revealed In New Trailer",
-   "ts": 1796922320000
-  },
-  {
-   "id": "n1yw9vf4",
-   "headline": "Nogizaka46 Claims 34th Japan Hot 100 Number One With 'Kimi Loss'",
-   "summary": "Nogizaka46 achieved their 34th chart-topper on the Japan Hot 100 with the song 'Kimi Loss'. Super Tozanbu made their first chart appearance at number two.",
-   "category": "Music",
-   "source": "Billboard",
-   "link": "https://www.billboard.com/music/chart-beat/nogizaka46-34th-japan-hot-100-number-1-kimi-loss-1236401911/",
-   "srcTitle": "Nogizaka46 Earns 34th Japan Hot 100 No. 1 With 'Kimi Loss' as Super Tozanbu Makes First Chart Appearance",
-   "ts": 1796922315000
-  },
-  {
-   "id": "n11mw3rq",
-   "headline": "Tame Impala Reaches Mainstream Success After Nearly Two Decades",
-   "summary": "Tame Impala has transitioned from psychedelic rock innovator to mainstream pop force. Kevin Parker completed this artistic journey in 2026.",
-   "category": "Music",
-   "source": "Billboard",
-   "link": "https://www.billboard.com/music/features/tame-impala-dracula-spiderman-gta-vi-coachella-1236398784/",
-   "srcTitle": "How Tame Impala Found ‘The Confidence to Do Anything’ — And Reached the Center of Pop Music",
-   "ts": 1796922157000
-  },
-  {
-   "id": "n174gtd6",
-   "headline": "Stranger Things Returns in January 2027 With New Adaptation",
-   "summary": "Stranger Things is making a comeback in January 2027 with The First Shadow adaptation. The story has been adapted to a new medium following the stage production's critical acclaim.",
-   "category": "Streaming & TV",
-   "source": "Screen Rant",
-   "link": "https://screenrant.com/stranger-things-first-shadow-adaptation/",
-   "srcTitle": "Stranger Things Officially Returns In January 2027 With New The First Shadow Adaptation",
-   "ts": 1796922020000
-  },
-  {
-   "id": "n1ceij18",
-   "headline": "Josh Hutcherson Cast as R-Rated Justice League Hero in DC Universe",
-   "summary": "Josh Hutcherson has joined James Gunn's DC Universe as a Justice League character. Concept art reveals his casting in the upcoming superhero project.",
-   "category": "Upcoming Films",
-   "source": "Screen Rant",
-   "link": "https://screenrant.com/mister-miracle-josh-hutcherson-dcu-art/",
-   "srcTitle": "Josh Hutcherson Suits Up As Official R-Rated Justice League Hero In DC Universe Art",
-   "ts": 1796922020000
-  },
-  {
-   "id": "nvk0ewn",
-   "headline": "Prime Video's Bloodaxe Series Debuts Epic First Trailer",
-   "summary": "Prime Video's eight-part Norse Viking series Bloodaxe has released its official trailer. The epic promises to follow a legendary raider's ruthless rise to power.",
-   "category": "Streaming & TV",
-   "source": "Collider",
-   "link": "https://collider.com/bloodaxe-trailer/",
-   "srcTitle": "Prime Video's 8-Part 'Vikings' Replacement Debuts Epic First Trailer",
-   "ts": 1796922012000
-  },
-  {
-   "id": "nvdgpuk",
-   "headline": "Apple TV Spy Thriller Becomes Free to Stream on December 12",
-   "summary": "An eight-part spy thriller starring Anthony Mackie and Jamie Dornan will stream free on Apple TV starting December 12. The ambitious heist series is now available without subscription fees.",
-   "category": "Streaming & TV",
-   "source": "Collider",
-   "link": "https://collider.com/12-12-12-free-streaming-apple-tv-december-12/",
-   "srcTitle": "Apple TV's Ambitious 8-Part Heist Thriller Is Officially Free to Stream on 12/12",
-   "ts": 1796922012000
   }
  ]
 }
