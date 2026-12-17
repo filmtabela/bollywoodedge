@@ -1,6 +1,296 @@
 {
- "updated": "2026-12-16T13:39:53.020Z",
+ "updated": "2026-12-17T08:44:16.199Z",
  "items": [
+  {
+   "id": "n1b2q7i5",
+   "headline": "King distributors demand full shows in single screens, majority in multiplexes",
+   "summary": "Distributors of Shah Rukh Khan's King have set specific screen-sharing requirements for theatres. Ticket pricing will match Ramayana rates, with early morning shows permitted starting from December 17 advance bookings.",
+   "category": "Upcoming Films",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/exclusive-distributors-of-shah-rukh-khans-king-demand-all-shows-in-single-screens-and-6-out-of-7-screens-in-multiplexes-opt-for-ramayana-style-ticket-pricing-6-am-shows-permitted/",
+   "srcTitle": "EXCLUSIVE: Distributors of Shah Rukh Khan's King demand ALL shows in single screens and 6 out of 7 screens in multiplexes; opt for Ramayana-style ticket pricing; 6 am shows permitted",
+   "ts": 1797505404000
+  },
+  {
+   "id": "n16pheuw",
+   "headline": "Nine To Six Episode 8 releases today on Prime Video",
+   "summary": "Episode 8 of the Korean drama Nine To Six is available to stream on Prime Video in India. The episode releases today with specific timing details available.",
+   "category": "World Cinema",
+   "source": "Filmibeat Korean",
+   "link": "https://www.filmibeat.com/korean/nine-to-six-episode-8-release-time-today-when-where-to-watch-ep-8-online-india-what-to-expect-kdrama-541551.html",
+   "srcTitle": "Nine To Six Episode 8 Release Time Today: When & Where To Watch Ep 8 Online In India? What To Expect?",
+   "ts": 1797496543000
+  },
+  {
+   "id": "n1xgmpwx",
+   "headline": "Avengers: Doomsday review highlights Robert Downey Jr.'s Doctor Doom debut",
+   "summary": "Avengers: Doomsday features an ensemble cast including Robert Downey Jr. in his MCU debut as Doctor Doom. The film explores multiverse storylines with numerous Avengers characters.",
+   "category": "Hollywood",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/reviews/hollywood-movie-reviews/avengers-doomsday-movie-review-too-much-multiverse-too-many-avengers-a-robert-downey-jr-i-surprisingly-cannot-get-enough-of/",
+   "srcTitle": "Avengers: Doomsday Movie Review: Too Much Multiverse, Too Many Avengers & A Robert Downey Jr. I Surprisingly Cannot Get Enough Of!",
+   "ts": 1797495875000
+  },
+  {
+   "id": "nv1jd2y",
+   "headline": "Avengers: Doomsday arrives in theatres with Robert Downey Jr. as Doctor Doom",
+   "summary": "Avengers: Doomsday has released in theatres featuring Robert Downey Jr. making his MCU debut in the villain role. The latest Marvel film marks a significant casting moment for the franchise.",
+   "category": "Hollywood",
+   "source": "Filmibeat Bollywood",
+   "link": "https://www.filmibeat.com/bollywood/news/2026/ent-news-live-avengers-doomsday-hits-theatres-robert-downey-jr-doctor-doom-makes-big-screen-debut-541505.html",
+   "srcTitle": "ENT News Live: Avengers: Doomsday Hits Theatres; Robert Downey Jr's Doctor Doom Makes Big-Screen Debut",
+   "ts": 1797495736000
+  },
+  {
+   "id": "njxewe7",
+   "headline": "Delivery Boy now streaming on Amazon Prime Video",
+   "summary": "The Tamil film Delivery Boy, starring Radhika Sarathkumar and Leo Sivakumar, is now available to stream on Amazon Prime Video. The film has completed its theatrical run.",
+   "category": "Streaming & TV",
+   "source": "Filmibeat Tamil",
+   "link": "https://www.filmibeat.com/tamil/news/2026/delivery-boy-now-streaming-on-ott-where-to-watch-radhika-sarathkumar-leo-sivakumar-film-online-541543.html",
+   "srcTitle": "Delivery Boy Now Streaming On OTT: Where To Watch Radhika Sarathkumar And Leo Sivakumar's Film Online",
+   "ts": 1797495586000
+  },
+  {
+   "id": "n1ua0qvq",
+   "headline": "Kim Yun Seok and Kim Seon Ho discuss collaboration in My Ghostly Running Mate",
+   "summary": "The Korean drama My Ghostly Running Mate, adapted from a popular web novel, features Kim Yun Seok as a politician who becomes a ghost and Kim Seon Ho in an unlikely partnership. The cast has shared their experiences working together on the project.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1898038wpp/kim-seon-ho-and-kim-yun-seok-dish-on-working-together-in-new-drama-my-ghostly-running-mate",
+   "srcTitle": "Kim Seon Ho And Kim Yun Seok Dish On Working Together In New Drama “My Ghostly Running Mate”",
+   "ts": 1797495097000
+  },
+  {
+   "id": "nnqmjn8",
+   "headline": "Ramayana extended cut adds seven minutes of unseen footage on streaming",
+   "summary": "Ramayana: Part One released on JioHotstar with seven additional minutes of footage not shown in cinemas, extending runtime to three hours and 22 minutes. The extended version includes previously unseen scenes.",
+   "category": "Streaming & TV",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-extended-cut-adds-7-minutes-of-unseen-footage-new-scenes-show-rama-helping-a-cow-sita-introduction-lakshman-urmila-farewell-ranbir-kapoor-101797493506357.html",
+   "srcTitle": "Ramayana extended cut adds 7 minutes of unseen footage: New scenes show Rama helping a cow, Sita's introduction and Lakshman-Urmila's farewell",
+   "ts": 1797494731000
+  },
+  {
+   "id": "n1l02w3m",
+   "headline": "Unaccustomed Earth: Netflix drama adaptation receives mixed critical response",
+   "summary": "Netflix's Unaccustomed Earth adapts a bestselling work into a family drama featuring ensemble performances. Critics noted the film's potential but highlighted inconsistencies in execution and character development.",
+   "category": "Streaming & TV",
+   "source": "Screen Rant",
+   "link": "https://screenrant.com/unaccustomed-earth-netflix-review/",
+   "srcTitle": "Unaccustomed Earth: Netflix's Family Drama Based On Best-Seller Wastes Its Potential | Review",
+   "ts": 1797494479000
+  },
+  {
+   "id": "nh3u3yi",
+   "headline": "Unaccustomed Earth brings compelling family drama to Netflix with strong cast",
+   "summary": "Netflix's Unaccustomed Earth features Freida Pinto in a drama exploring love, family and secrets. Critics praised the adaptation's emotional depth and character work.",
+   "category": "Streaming & TV",
+   "source": "Collider",
+   "link": "https://collider.com/unaccustomed-earth-netflix-review-freida-pinto/",
+   "srcTitle": "Netflix’s ‘Unaccustomed Earth’ Quietly Reworks a Bestseller Into a Compelling Adaptation | Review",
+   "ts": 1797494472000
+  },
+  {
+   "id": "neeuvct",
+   "headline": "Unaccustomed Earth explores love, loss and friendship in Netflix adaptation",
+   "summary": "Freida Pinto leads Netflix's Unaccustomed Earth, inspired by Jhumpa Lahiri's short story collection. The drama follows characters navigating friendship, longing and the courage to pursue their desires.",
+   "category": "Streaming & TV",
+   "source": "Variety",
+   "link": "https://variety.com/2026/tv/reviews/unaccustomed-earth-review-netflix-1236973989/",
+   "srcTitle": "‘Unaccustomed Earth’ Review: Freida Pinto Leads a Masterful Drama About Love, Loss and Friendship",
+   "ts": 1797494460000
+  },
+  {
+   "id": "nugkil",
+   "headline": "Unaccustomed Earth: Netflix adaptation of Jhumpa Lahiri stories receives criticism",
+   "summary": "Freida Pinto and Sarayu Blue star in Netflix's Unaccustomed Earth, based on Lahiri's acclaimed short story collection. The miniseries follows a woman moving from Bombay to Boston after a cancer diagnosis.",
+   "category": "Streaming & TV",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/tv/tv-reviews/unaccustomed-earth-review-freida-pinto-sarayu-blue-netflix-1236775775/",
+   "srcTitle": "'Unaccustomed Earth' Review: Freida Pinto and Sarayu Blue Lead Netflix's Listless, Graceless Jhumpa Lahiri Adaptation",
+   "ts": 1797494460000
+  },
+  {
+   "id": "n1cn19t5",
+   "headline": "Call Me Bae season 2 explores deepfakes and journalism on Prime Video",
+   "summary": "Ananya Panday returns as Bae in Call Me Bae season 2 on Prime Video, now navigating a journalism career and deepfake threats. The season adds complexity to her romantic storyline.",
+   "category": "Streaming & TV",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/web-series/call-me-bae-season-2-review-ananya-panday-tackles-deepfakes-fashion-fraud-with-drama-and-chaos-but-the-love-triangle-is-no-fun-101797488645557.html",
+   "srcTitle": "Call Me Bae season 2 review: Ananya Panday tackles deepfakes, fashion fraud with drama and chaos, but the love triangle is no fun",
+   "ts": 1797494419000
+  },
+  {
+   "id": "n11gxge4",
+   "headline": "Avengers: Doomsday earns ₹62 crore on day one at Indian box office",
+   "summary": "Avengers: Doomsday collected ₹62 crore on its first day in India, breaking records held by recent Indian blockbusters. The Hollywood film's strong opening marks an unprecedented performance for the franchise in India.",
+   "category": "Box Office",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-marvel-film-sets-new-record-125-crore-opening-beat-dhurandhar-baahubali-kgf-mcu-robert-downey-jr-doom-101797491275621.html",
+   "srcTitle": "Avengers Doomsday box office collection day 1 (updated live): Despite bad reviews, Marvel film mints ₹62 crore, breaks Brand New Day's record by 1 PM",
+   "ts": 1797494201000
+  },
+  {
+   "id": "n1luiy4t",
+   "headline": "Kore-eda Hirokazu documents Arashi's farewell tour in Prime Video release",
+   "summary": "Palme d'Or winner Kore-eda Hirokazu directed the documentary 5 – Our Time as Arashi, chronicling the Japanese idol group's final concert at Tokyo Dome. The film is now streaming on Prime Video worldwide.",
+   "category": "World Cinema",
+   "source": "Variety",
+   "link": "https://variety.com/2026/tv/news/kore-eda-hirokazu-arashi-farewell-doc-1236977698/",
+   "srcTitle": "Kore-eda Hirokazu, Imanaka Kohei and Sunada Mami Go Behind Arashi's Farewell Tour in Prime Video Documentary: 'A Truly Precious Opportunity' (EXCLUSIVE)",
+   "ts": 1797493357000
+  },
+  {
+   "id": "n3yke3u",
+   "headline": "Maroon 5's Animals music video reaches YouTube's billion views milestone",
+   "summary": "Maroon 5's Animals music video, directed by Samuel Bayer and inspired by American Psycho, has reached one billion views on YouTube. The video has become a major milestone for the band.",
+   "category": "Music",
+   "source": "Billboard",
+   "link": "https://www.billboard.com/music/music-news/maroon-5s-animals-youtube-billion-views-club-1236408971/",
+   "srcTitle": "Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club",
+   "ts": 1797492954000
+  },
+  {
+   "id": "n15p26qr",
+   "headline": "Shinkai Makoto announces new film Window Between Us for 2027 release",
+   "summary": "Animator Shinkai Makoto's next feature after Suzume is titled Window Between Us, set for release in Japan in 2027. Crunchyroll, Toho, and production partners revealed the title with teaser visuals and voice cast details.",
+   "category": "World Cinema",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
+   "srcTitle": "Shinkai Makoto Reveals 'Suzume' Follow-Up Is Titled 'Window Between Us,' Sets 2027 Japan Release",
+   "ts": 1797490760000
+  },
+  {
+   "id": "n1tlf22i",
+   "headline": "Nine to Six reveals new scenes ahead of upcoming episode",
+   "summary": "New stills from Korean romance drama Nine to Six show character moments featuring Go Soo and Park Min Young. The drama follows a workaholic woman and her romantic journey.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1898166wpp/go-soo-cooks-a-special-dinner-for-park-min-young-in-nine-to-six",
+   "srcTitle": "Go Soo Cooks A Special Dinner For Park Min Young In “Nine To Six”",
+   "ts": 1797490177000
+  },
+  {
+   "id": "n1rb18d5",
+   "headline": "G2 poster unveils Adivi Sesh as intelligence operative Gopi",
+   "summary": "A new poster for spy thriller G2 reveals Adivi Sesh as intelligence operative Gopi, released on his birthday. Emraan Hashmi and Wamiqa Gabbi are co-stars in the Indian sequel.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/news/adivi-sesh-g2-spy-poster-emraan-hashmi-wamiqa-gabbi-1236977674/",
+   "srcTitle": "Adivi Sesh's Agent Gopi Look in Spy Sequel 'G2' Unveiled by Emraan Hashmi, Wamiqa Gabbi",
+   "ts": 1797489547000
+  },
+  {
+   "id": "n6nnzze",
+   "headline": "EXCITATIO: Korean drama explores supernatural abilities and exam pressure",
+   "summary": "SBS's upcoming drama EXCITATIO features Lee Jun Hyuk in stills showing intense action sequences. Set in Korea's college entrance exam system, the story follows students lured by a mysterious stimulant.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1898026wpp/lee-jun-hyuk-wages-a-fierce-battle-against-evil-in-new-drama-excitatio",
+   "srcTitle": "Lee Jun Hyuk Wages A Fierce Battle Against Evil In New Drama “EXCITATIO”",
+   "ts": 1797488891000
+  },
+  {
+   "id": "n1yyrhrt",
+   "headline": "ENE Repeat now streaming on Netflix in five languages",
+   "summary": "ENE Repeat, starring Vishwak Sen and Abhiinav Gomatam, is now available on Netflix in five different languages. The Telugu film has moved to the streaming platform after its theatrical release.",
+   "category": "Streaming & TV",
+   "source": "Filmibeat Telugu",
+   "link": "https://www.filmibeat.com/telugu/news/2026/ene-repeat-now-streaming-on-ott-where-to-watch-vishwak-senabhiinav-gomatam-film-online-541521.html",
+   "srcTitle": "ENE Repeat Now Streaming On OTT: Where To Watch Vishwak Sen And Abhiinav Gomatam's Film Online",
+   "ts": 1797488808000
+  },
+  {
+   "id": "n15xl51q",
+   "headline": "About An Intimate Matter explores privacy violation in debut drama",
+   "summary": "Bengali filmmaker Sandeep Kumar Paul's debut film About An Intimate Matter examines a schoolteacher facing trial after intimate photos are shared without consent. The drama parallels the trial with personal relationship tensions.",
+   "category": "Regional Cinema",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/news/national/kerala/iffk-2026-about-an-intimate-matter-is-an-acutely-observed-drama-on-privacy-violation/article71822671.ece",
+   "srcTitle": "IFFK 2026 | ‘About An Intimate Matter’ is an acutely observed drama on privacy violation",
+   "ts": 1797487091000
+  },
+  {
+   "id": "n1vioyhk",
+   "headline": "Crunchyroll announces Makoto Shinkai's next film as Window Between Us",
+   "summary": "Crunchyroll revealed animator Makoto Shinkai's upcoming film Window Between Us, premiering in Japanese theatres in 2027. Details include teaser visuals and Japanese voice cast information for his first feature since Suzume.",
+   "category": "World Cinema",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/",
+   "srcTitle": "Crunchyroll Reveals Makoto Shinkai's Next Film As 'Window Between Us'",
+   "ts": 1797485400000
+  },
+  {
+   "id": "nc5ev4r",
+   "headline": "Crunchyroll reveals Makoto Shinkai's next anime feature title and 2027 debut",
+   "summary": "Animator Makoto Shinkai's next film after his blockbuster hits will debut in 2027 through Crunchyroll. The reveal comes with title announcement and production details from the acclaimed filmmaker.",
+   "category": "World Cinema",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069/",
+   "srcTitle": "Crunchyroll Reveals Title of Makoto Shinkai's Next Anime Feature",
+   "ts": 1797485084000
+  },
+  {
+   "id": "n1pbh7rm",
+   "headline": "Vishal Bhardwaj discusses challenges of making politically charged cinema",
+   "summary": "Filmmaker Vishal Bhardwaj reflects on the shrinking space for politically engaged mainstream films and shifting audience tastes. He discusses the obstacles to creating independent-minded cinema within commercial frameworks.",
+   "category": "Bollywood",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/vishal-bhardwaj-interview-tarun-tejpal-case-shakespeare-bollywood-satluj-oromeo-film-criticism/article71824485.ece",
+   "srcTitle": "Vishal Bhardwaj interview: You can’t make a film like ‘Haider’ today",
+   "ts": 1797483612000
+  },
+  {
+   "id": "n3875qn",
+   "headline": "Tom Holland Fred Astaire biopic delayed to fall 2027 due to script work",
+   "summary": "Sony Pictures' Tom Holland-led Fred Astaire biopic has been delayed to fall 2027 as script development continues. Studio head Tom Rothman confirmed production work on the project is ongoing.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
+   "srcTitle": "Tom Holland’s Fred Astaire Biopic Delayed Due to Script; ‘Everybody’s Still Working On It,’ Says Sony’s Tom Rothman",
+   "ts": 1797481315000
+  },
+  {
+   "id": "n1splmwv",
+   "headline": "Jennie releases documentary of her 2026 festival performances",
+   "summary": "Jennie's documentary Summer of Jennie chronicles her performances across global festivals in summer 2026. The 17-minute film takes fans behind the scenes of her festival run.",
+   "category": "Music",
+   "source": "Rolling Stone",
+   "link": "https://www.rollingstone.com/music/music-news/jennie-new-documentary-2026-festival-run-1235677708/",
+   "srcTitle": "Jennie's New Documentary Takes Fans Behind the Scenes of Her 2026 Festival Run",
+   "ts": 1797480135000
+  },
+  {
+   "id": "n14j5wa",
+   "headline": "Survivor 52 first look revealed following season 51 finale on CBS",
+   "summary": "CBS aired a sneak peek at Survivor Season 52 following the conclusion of Season 51. The new season marks a fresh era with supersized episodes and a potential prize pool up to three million dollars.",
+   "category": "Streaming & TV",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/",
+   "srcTitle": "'Survivor 52' First Look Revealed Following Season 51 Finale On CBS",
+   "ts": 1797480129000
+  },
+  {
+   "id": "nnckwjy",
+   "headline": "Survivor season 51 crowns winner on CBS finale",
+   "summary": "Survivor season 51 concluded with a three-hour finale featuring five finalists competing for the grand prize. One castaway was crowned sole survivor and awarded one million dollars.",
+   "category": "Streaming & TV",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/gallery/survivor-season-51-winner-cbs/",
+   "srcTitle": "'Survivor' Season 51 Crowns Winner On CBS",
+   "ts": 1797478692000
+  },
+  {
+   "id": "ngfloxv",
+   "headline": "Vrushakarma crosses ₹71 crore worldwide by day 13",
+   "summary": "Naga Chaitanya's Vrushakarma reached ₹71.30 crore worldwide box office total by its 13th day, earning ₹78 lakh on that day. India net collections neared ₹50 crore.",
+   "category": "Box Office",
+   "source": "Filmibeat Telugu",
+   "link": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-box-office-collection-day-13-naga-chaitanya-film-crosses-71-cr-worldwide-india-net-ne-541503.html",
+   "srcTitle": "Vrushakarma Box Office Collection Day 13: Naga Chaitanya Film Crosses ₹71 Cr Worldwide, India Net Nears ₹50 Cr",
+   "ts": 1797478614000
+  },
   {
    "id": "n1darch",
    "headline": "Deepika Padukone to return to work in March 2027",
@@ -1710,296 +2000,6 @@
    "link": "https://variety.com/2026/film/news/stephan-james-molepeople-ben-mendelsohn-1236958161/",
    "srcTitle": "Stephan James to Star in 'Molepeople' From Paramount Primal, Blumhouse Atomic (EXCLUSIVE)",
    "ts": 1797010200000
-  },
-  {
-   "id": "n1ettw04",
-   "headline": "The Land of Nod horror film from Skinamarink director set for Sundance",
-   "summary": "Kyle Edward Ball's The Land of Nod, an A24 horror film, will premiere at the 2027 Sundance Film Festival. The teaser reveals a town experiencing shared nightmares.",
-   "category": "World Cinema",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/entertainment/movies/the-land-of-nod-trailer-skinamarink-director-kyle-edward-ball-unleashes-a-shared-nightmare-on-an-arctic-town/article71805475.ece",
-   "srcTitle": "‘The Land of Nod’ teaser: ‘Skinamarink’ director Kyle Edward Ball unleashes a shared nightmare on an Arctic town",
-   "ts": 1797009820000
-  },
-  {
-   "id": "n1vuygwu",
-   "headline": "Maatrubhumi registers lowest single day collection with ₹80 lakh on second Friday",
-   "summary": "Salman Khan's Maatrubhumi has struggled at the box office, collecting only ₹80 lakh on its second Friday. The film directed by Apoorva Lakhia has faced challenges since release.",
-   "category": "Box Office",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-box-office-collection-day-8-salman-khan-film-registers-its-lowest-single-day-haul-yet-brings-in-only-80-lakh-on-2nd-friday-101796990233797.html",
-   "srcTitle": "Maatrubhumi box office collection day 8: Salman Khan film registers its lowest single day haul yet, brings in only ₹80 lakh on 2nd Friday",
-   "ts": 1797008670000
-  },
-  {
-   "id": "n1v7rzxt",
-   "headline": "Eetha reaches ₹60 crore mark, outperforms Maatrubhumi at box office",
-   "summary": "Shraddha Kapoor's Eetha has crossed ₹60 crore and emerged victorious over Salman Khan's Maatrubhumi in their box office clash. The film has shown strong performance.",
-   "category": "Box Office",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/entertainment/bollywood/eetha-box-office-collection-day-8-shraddha-kapoor-film-shows-no-sign-of-slowing-down-reaches-60-crore-mark-101797005950218.html",
-   "srcTitle": "Eetha box office collection day 8: Shraddha Kapoor film shows no sign of slowing down, reaches ₹60 crore mark",
-   "ts": 1797008513000
-  },
-  {
-   "id": "n4rp0bq",
-   "headline": "Jackie Shroff and Meenakshi Seshadri reunite for 50 years celebration of Hero",
-   "summary": "Jackie Shroff and Meenakshi Seshadri reunited to sing to each other as director Subhash Ghai celebrated 50 years in films. Hero, released December 16, 1983, launched Shroff's lead career.",
-   "category": "Bollywood",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/entertainment/bollywood/hero-stars-jackie-shroff-meenakshi-seshadri-reunite-sing-to-each-other-as-subhash-ghai-celebrates-50-years-in-films-101797005232804.html",
-   "srcTitle": "Hero stars Jackie Shroff, Meenakshi Seshadri reunite, sing to each other as Subhash Ghai celebrates 50 years in films",
-   "ts": 1797007467000
-  },
-  {
-   "id": "n7mhhxa",
-   "headline": "Jonnie W. releases comedy special Right Where You Belong on YouTube",
-   "summary": "Comedian Jonnie W. will release his new hour-long special Right Where You Belong on YouTube on December 17. The special was filmed at the Bijou Theatre in Knoxville, Tennessee.",
-   "category": "Streaming & TV",
-   "source": "Deadline TV",
-   "link": "https://deadline.com/2026/12/jonnie-w-comedy-special-youtube-premiere-date-1237247580/",
-   "srcTitle": "Comedian Jonnie W. Sets December Release For Honest Fox Special 'Right Where You Belong'",
-   "ts": 1797006718000
-  },
-  {
-   "id": "nw6kvuz",
-   "headline": "Secret Level season 2 to feature episodes on Halo, Warcraft and Pong",
-   "summary": "Prime Video's animated anthology series Secret Level has announced its season 2 slate, including episodes dedicated to Halo, Warcraft and the 1972 game Pong.",
-   "category": "Streaming & TV",
-   "source": "Rolling Stone",
-   "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/secret-level-season-2-pong-episode-1235674398/",
-   "srcTitle": "‘Secret Level’ Dedicating Season 2 Episode to ‘Pong’",
-   "ts": 1797006205000
-  },
-  {
-   "id": "njck2rx",
-   "headline": "How to Train Your Dragon 2 live-action trailer features Cate Blanchett",
-   "summary": "The first trailer for How to Train Your Dragon 2 live-action film introduces Cate Blanchett as Hiccup's mother Valka. The film shows new threats to human-dragon peace.",
-   "category": "Hollywood",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/entertainment/movies/how-to-train-your-dragon-2-trailer-cate-blanchett-returns-as-hiccups-mother-valka-in-live-action-sequel/article71805392.ece",
-   "srcTitle": "‘How to Train Your Dragon 2’ trailer: Cate Blanchett returns as Hiccup’s mother Valka in live-action sequel",
-   "ts": 1797005620000
-  },
-  {
-   "id": "n1atlmmv",
-   "headline": "Slayground trailer reveals A24 thriller about Halloween night massacre",
-   "summary": "Jeremy Saulnier's A24 thriller Slayground features Cory Michael Smith as a scare actor surrounded by bodies after a Halloween night massacre. The trailer teases the dark premise.",
-   "category": "Hollywood",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/entertainment/movies/slayground-trailer-cory-michael-smith-leads-jeremy-saulniers-a24-thriller-about-a-halloween-night-massacre/article71805380.ece",
-   "srcTitle": "‘Slayground’ trailer: Cory Michael Smith leads Jeremy Saulnier’s A24 thriller about a Halloween-night massacre",
-   "ts": 1797004914000
-  },
-  {
-   "id": "n5vrjom",
-   "headline": "NouerA announces comeback with mini album TOAST releasing January 6",
-   "summary": "K-pop group NouerA has announced their comeback with the mini album TOAST, set to release on January 6 at 6 p.m. KST. A teaser was unveiled on December 12.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1896483wpp/nouera-announces-comeback-date-with-toast-teaser",
-   "srcTitle": "NouerA Announces Comeback Date With \"TOAST\" Teaser",
-   "ts": 1797004885000
-  },
-  {
-   "id": "n6r8wkt",
-   "headline": "Yashvardhan Ahuja makes acting debut in Sajid Khan's Hero Ki Horrorine",
-   "summary": "Govinda's son Yashvardhan makes his acting debut in Hero Ki Horrorine directed by Sajid Khan. The film blends comedy, romance and horror, releasing February 5, 2027.",
-   "category": "Bollywood",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/",
-   "srcTitle": "First look of Yashvardhan Ahuja from Sajid Khan's Hero Ki Horrorine out, film to release on February 5, 2027",
-   "ts": 1797000566000
-  },
-  {
-   "id": "n1xmdtpa",
-   "headline": "Kabhi Khushi Kabhie Gham re-release sees houseful shows, demand continues",
-   "summary": "Shah Rukh Khan's Kabhi Khushi Kabhie Gham re-release is drawing houseful audiences as the film celebrates 25 years, sparking demand for additional screenings.",
-   "category": "Box Office",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/bollywood-news/kabhi-khushi-kabhie-gham-re-release-houseful-shows-spark-demand-for-more-screenings/",
-   "srcTitle": "Kabhi Khushi Kabhie Gham Re-Release: Houseful Shows Spark Demand For More Screenings",
-   "ts": 1797000000000
-  },
-  {
-   "id": "nsnnrxk",
-   "headline": "Bhogi now streaming on Amazon Prime Video with Sharwanand and Anupama",
-   "summary": "Bhogi, starring Sharwanand, Anupama Parameswaran and Dimple Hayathi, is now available on Amazon Prime Video for streaming.",
-   "category": "Streaming & TV",
-   "source": "Filmibeat Telugu",
-   "link": "https://www.filmibeat.com/telugu/news/2026/bhogi-now-streaming-on-ott-where-to-watch-sharwanand-anupama-parameswaran-film-online-540947.html",
-   "srcTitle": "Bhogi Now Streaming On OTT: Where To Watch Sharwanand And Anupama Parameswaran's Film Online",
-   "ts": 1796994998000
-  },
-  {
-   "id": "n1uxb13z",
-   "headline": "Dhanda Nyoliwala partners with Warner Music India for global expansion",
-   "summary": "Haryanvi rapper Dhanda Nyoliwala has signed an exclusive partnership with Warner Music India to expand his reach across India and international markets. The deal will facilitate new releases and collaborations through the label's network.",
-   "category": "Music",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/dhanda-nyoliwala-signs-exclusive-partnership-with-warner-music-india-eyes-wider-global-reach-for-haryanvi-music/",
-   "srcTitle": "Dhanda Nyoliwala signs exclusive partnership with Warner Music India, eyes wider global reach for Haryanvi music",
-   "ts": 1796977534000
-  },
-  {
-   "id": "n16a8pfu",
-   "headline": "Lee Jung Jae in talks for special appearance in Netflix's Solo Leveling",
-   "summary": "Lee Jung Jae is reportedly set to make a special appearance as the father of Byeon Woo Seok's character in the upcoming Netflix series Solo Leveling. The actor is currently preparing for filming.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1896369wpp/lee-jung-jae-in-talks-to-make-special-appearance-as-byeon-woo-seoks-father-in-solo-leveling",
-   "srcTitle": "Lee Jung Jae In Talks To Make Special Appearance As Byeon Woo Seok’s Father In “Solo Leveling”",
-   "ts": 1796967548000
-  },
-  {
-   "id": "nv05h4q",
-   "headline": "Lady Gaga appears in The Witcher 4 game trailer",
-   "summary": "Lady Gaga features in CD Projekt Red's new trailer for The Witcher 4, which is set to release in 2028. The game continues the fantasy action role-playing franchise.",
-   "category": "Streaming & TV",
-   "source": "Billboard",
-   "link": "https://www.billboard.com/music/music-news/lady-gaga-the-witcher-4-game-trailer-watch-1236402866/",
-   "srcTitle": "Lady Gaga Wants to ‘Change The World’ In ‘The Witcher 4’ Game Trailer: Watch",
-   "ts": 1796967524000
-  },
-  {
-   "id": "n10v5j4w",
-   "headline": "Only Murders in London returns with Gomez, Martin, and Short",
-   "summary": "Only Murders in London brings back Selena Gomez, Steve Martin, and Martin Short for a new mystery series. The show offers reasons for audiences to tune in.",
-   "category": "Streaming & TV",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/what-to-watch/only-murders-in-london-5-reasons-to-watch-selena-gomez-steve-martin-martin-shorts-new-mystery/",
-   "srcTitle": "Only Murders In London: 5 Reasons To Watch Selena Gomez, Steve Martin & Martin Short’s New Mystery",
-   "ts": 1796966066000
-  },
-  {
-   "id": "n1bn6ci5",
-   "headline": "Post Malone celebrates Stoney 10th anniversary with unreleased songs",
-   "summary": "Post Malone marked the 10th anniversary of his debut album Stoney with a special one-night-only anniversary show in Los Angeles. The event featured eight previously unreleased songs.",
-   "category": "Music",
-   "source": "Billboard",
-   "link": "https://www.billboard.com/music/rb-hip-hop/post-malone-10th-anniversary-stoney-pack-1236402436/",
-   "srcTitle": "Post Malone Celebrates 10th Anniversary of 'Stoney' With 8 Unreleased Songs: Listen",
-   "ts": 1796965487000
-  },
-  {
-   "id": "n1vu7jy1",
-   "headline": "Eetha crosses ₹72 crore worldwide; Maatrubhumi nears ₹47 crore",
-   "summary": "Eetha has earned ₹72.26 crore worldwide, while Salman Khan's Maatrubhumi has reached ₹46.40 crore after seven days. Both films are tracking their performances at the box office.",
-   "category": "Box Office",
-   "source": "Filmibeat Bollywood",
-   "link": "https://www.filmibeat.com/bollywood/news/2026/entertainment-news-live-shraddha-kapoor-eetha-crosses-72-cr-worldwide-maatrubhumi-nears-47-cr-540859.html",
-   "srcTitle": "Entertainment News Live: Shraddha Kapoor's Eetha Crosses ₹72 Cr Worldwide; Maatrubhumi Nears ₹47 Cr",
-   "ts": 1796965483000
-  },
-  {
-   "id": "n1btegml",
-   "headline": "Ganesh: Dust to Stardust reviews choreographer's inspiring life story",
-   "summary": "Ganesh: Dust to Stardust brings choreographer Ganesh Acharya's journey from struggle to fame to the screen. The film features his passion for dance and rise in the industry.",
-   "category": "Bollywood",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/bollywood-movies/movie-reviews/ganesh-dust-to-stardust-movie-review-ganesh-acharyas-inspiring-rags-to-riches-story-elevated-by-dazzling-choreography/",
-   "srcTitle": "Ganesh: Dust To Stardust Movie Review: Ganesh Acharya's Inspiring Rags-To-Riches Story Elevated By Dazzling Choreography!",
-   "ts": 1796965200000
-  },
-  {
-   "id": "n17ox7m0",
-   "headline": "Grand Theft Auto VI wins Game of the Year at The Game Awards",
-   "summary": "Grand Theft Auto VI won Game of the Year at The Game Awards, becoming the most decorated game in the ceremony's history. The title secured eight trophies total.",
-   "category": "Streaming & TV",
-   "source": "Variety",
-   "link": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
-   "srcTitle": "‘Grand Theft Auto VI’ Breaks the Game Awards’ All-Time Record With Game of the Year Victory",
-   "ts": 1796962270000
-  },
-  {
-   "id": "n9tn9y1",
-   "headline": "GTA VI wins Game of the Year at 2026 Game Awards ceremony",
-   "summary": "Rockstar Games' Grand Theft Auto VI claimed Game of the Year at the 13th annual Game Awards held at the Peacock Theater in Los Angeles. The achievement marks a major win since its November release.",
-   "category": "Streaming & TV",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
-   "srcTitle": "'GTA VI' Heists Game Of Year At The 2026 Game Awards",
-   "ts": 1796962265000
-  },
-  {
-   "id": "n1qqyx67",
-   "headline": "DC's Injustice 3 announced with new fighters, releasing April 27",
-   "summary": "DC's Injustice 3 fighting game was announced at The Game Awards with new characters including Static Shock and Constantine. The game is scheduled to release on April 27.",
-   "category": "Streaming & TV",
-   "source": "Variety",
-   "link": "https://variety.com/2026/gaming/news/injustice-3-static-shock-constantine-beast-boy-batwoman-1236972226/",
-   "srcTitle": "DC's 'Injustice 3' Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman",
-   "ts": 1796962203000
-  },
-  {
-   "id": "nr55ppd",
-   "headline": "K-pop tours hit record high in 2026, Billboard reports",
-   "summary": "According to Billboard's year-end list, 2026 was a record year for K-pop tours. K-pop accounted for 11.9 percent of the top 100 tours' grosses across the year.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
-   "srcTitle": "Billboard Reveals Top 10 Highest-Grossing K-Pop Tours Of 2026",
-   "ts": 1796961960000
-  },
-  {
-   "id": "nhk6btw",
-   "headline": "tripleS's SoHyun takes temporary hiatus following surgery",
-   "summary": "tripleS member SoHyun is taking a temporary hiatus to recover from surgery after being diagnosed with acute appendicitis. She missed the group's appearance at the 2026 Asia Artist Awards.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1896352wpp/tripless-sohyun-to-go-on-temporary-hiatus-to-recover-from-surgery",
-   "srcTitle": "tripleS's SoHyun To Go On Temporary Hiatus To Recover From Surgery",
-   "ts": 1796961908000
-  },
-  {
-   "id": "n132e8wi",
-   "headline": "Amazon's Secret Level Season 2 set for Summer 2027 release",
-   "summary": "Amazon has unveiled details about the second season of its adult animated video game anthology series Secret Level, planned for Summer 2027. Season 2 will feature adaptations of beloved games.",
-   "category": "Streaming & TV",
-   "source": "Variety",
-   "link": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411/",
-   "srcTitle": "Amazon's 'Secret Level' Video Game Anthology Sets Season 2 Episodes: 'Slay the Spire,' 'Halo,' 'Warcraft,' 'Pong' and More Adaptations",
-   "ts": 1796961106000
-  },
-  {
-   "id": "n177ssxq",
-   "headline": "Stephen Amell's wife Cassandra Jean joins Baywatch reboot cast",
-   "summary": "Cassandra Jean, wife of actor Stephen Amell, will guest star in the upcoming Baywatch reboot on Fox. Her character has history with Amell's character Hobie Buchannon.",
-   "category": "Streaming & TV",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/baywatch-stephen-amell-reveals-wife-cassandra-jean-role-1237247833/",
-   "srcTitle": "'Baywatch's Stephen Amell Reveals Wife Cassandra Jean's Guest Role, Who \"Has History\" With Hobie",
-   "ts": 1796960326000
-  },
-  {
-   "id": "n1ipyhhz",
-   "headline": "NBC celebrates 100 years with star-studded anniversary special",
-   "summary": "NBC held a centennial celebration featuring reunions of casts from Family Ties, This Is Us, Seinfeld, Parks and Recreation, and The Office. The event brought together dozens of television stars.",
-   "category": "Streaming & TV",
-   "source": "Deadline TV",
-   "link": "https://deadline.com/gallery/nbc100-show-audience-photos/",
-   "srcTitle": "NBC100 Live Celebration: Show And Audience Photos",
-   "ts": 1796959682000
-  },
-  {
-   "id": "n1oe1zpz",
-   "headline": "The Office cast reunites at NBC anniversary event after decade",
-   "summary": "The Office ensemble reunited at NBC's 100th anniversary event for the first time in over a decade. Steve Carell, Jenna Fischer, and John Krasinski led the gathering.",
-   "category": "Streaming & TV",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/the-office-reunion-steve-carell-jenna-fischer-john-krasinski-1236774575/",
-   "srcTitle": "Steve Carell, Jenna Fischer, John Krasinski and 'The Office' Cast Reunite at NBC Anniversary Event",
-   "ts": 1796959551000
-  },
-  {
-   "id": "ng61bmk",
-   "headline": "Family Ties cast reunites during NBC 100th anniversary special",
-   "summary": "The Family Ties cast gathered onstage during NBC's 100th anniversary celebration, with Michael Gross, Tina Yothers, Justine Bateman, and Tracy Pollan joining Michael J. Fox. The reunion honored the show's legacy.",
-   "category": "Streaming & TV",
-   "source": "Deadline TV",
-   "link": "https://deadline.com/2026/12/family-ties-cast-reunion-nbc100-special-1237247593/",
-   "srcTitle": "'Family Ties' Cast Reunites Onstage During 'NBC100' Special: \"Thank You For Bringing Us All Back Together\"",
-   "ts": 1796957512000
   }
  ]
 }
