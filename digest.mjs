@@ -62,7 +62,7 @@ if (DRY || !KEY) {
 
 const res = await fetch("https://api.buttondown.com/v1/emails", {
   method: "POST",
-  headers: { Authorization: `Token ${KEY}`, "Content-Type": "application/json" },
+  headers: { Authorization: `Token ${KEY}`, "Content-Type": "application/json", "X-Buttondown-Live-Dangerously": "true" },
   body: JSON.stringify({ subject, body, status: STATUS }),
 });
 const text = await res.text();
