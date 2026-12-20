@@ -1,6 +1,246 @@
 {
- "updated": "2026-12-19T08:21:21.419Z",
+ "updated": "2026-12-20T08:36:17.722Z",
  "items": [
+  {
+   "id": "n16mh8mx",
+   "headline": "Dada crosses $200K at North America box office",
+   "summary": "Nandamuri Balakrishna's film Dada is experiencing modest growth at the North American box office. The film has surpassed the $200,000 mark in its premiere collections.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/dada-north-america-box-office-crosses-200k-but-can-balakrishna-break-into-his-top-5-premieres/",
+   "srcTitle": "Dada North America Box Office: Crosses $200K, But Can Balakrishna Break Into His Top 5 Premieres?",
+   "ts": 1797754674000
+  },
+  {
+   "id": "n19e716o",
+   "headline": "Charli XCX performs on SNL with Timothée Chalamet",
+   "summary": "British singer Charli XCX made her fourth appearance as a musical guest on Saturday Night Live. She performed songs including 'Camera' and tracks from her Wuthering Heights project.",
+   "category": "Music",
+   "source": "Rolling Stone",
+   "link": "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/",
+   "srcTitle": "'SNL': Watch Charli XCX Perform 'Camera,' Medley from 'Wuthering Heights'",
+   "ts": 1797754637000
+  },
+  {
+   "id": "n17avdz1",
+   "headline": "King records sixth-best opening day pre-sales for Bollywood 2026",
+   "summary": "Shah Rukh Khan's King maintains strong momentum in advance bookings ahead of release. The film has grossed over 9 crore in day one pre-sales.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/king-box-office-day-1-advance-booking-4-days-to-go-records-bollywoods-6th-best-opening-day-pre-sales-of-2026/",
+   "srcTitle": "King Box Office Day 1 Advance Booking (4 Days To Go): Records Bollywood's 6th-Best Opening Day Pre-Sales Of 2026!",
+   "ts": 1797754510000
+  },
+  {
+   "id": "n1x5mxw1",
+   "headline": "Aakasamlo Oka Tara completes month-long theatrical run",
+   "summary": "Dulquer Salmaan's film Aakasamlo Oka Tara has finished its first month in theaters. The film's box office performance is now being assessed.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/aakasamlo-oka-tara-box-office-dulquer-salmaan-starrer-completes-a-month-in-theaters-heres-its-budget-collection-verdict/",
+   "srcTitle": "Aakasamlo Oka Tara Box Office: Dulquer Salmaan Starrer Completes A Month In Theaters – Here's Its Budget, Collection & Verdict",
+   "ts": 1797753695000
+  },
+  {
+   "id": "n7zkz9s",
+   "headline": "Avengers: Doomsday sets North American opening day record with $180M",
+   "summary": "Marvel's Avengers: Doomsday earned $180 million on its opening day in North America. The film surpassed the previous record held by Spider-Man: Brand New Day.",
+   "category": "Box Office",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/avengers-doomsday-breaks-opening-day-box-office-record-with-180-million-dethrones-spider-man-brand-new-day/article71837678.ece",
+   "srcTitle": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’",
+   "ts": 1797753478000
+  },
+  {
+   "id": "n1cqawtv",
+   "headline": "Chainsaw Man season 2 unveils trailer and release date",
+   "summary": "Chainsaw Man season 2 has released a new trailer alongside its official release date announcement. The trailer comes after the success of the Reze Arc storyline.",
+   "category": "Streaming & TV",
+   "source": "Screen Rant",
+   "link": "https://screenrant.com/chainsaw-man-season-2-summer-2027-release-date-trailer/",
+   "srcTitle": "Chainsaw Man Season 2 Drops Wild New Trailer And Release Date",
+   "ts": 1797752759000
+  },
+  {
+   "id": "n2dhpv7",
+   "headline": "Avengers: Doomsday nears 300 crore in India after day 3",
+   "summary": "Avengers: Doomsday collected Rs 274.65 crore nett and Rs 326.90 crore gross in its first three days in India. The Marvel film is performing at blockbuster pace.",
+   "category": "Box Office",
+   "source": "Filmibeat Bollywood",
+   "link": "https://www.filmibeat.com/bollywood/box-office/2026/avengers-doomsday-box-office-day-3-marvel-film-roars-loud-as-it-inches-close-to-300cr-in-india-541801.html",
+   "srcTitle": "Avengers Doomsday Box Office Day 3: Marvel Film Roars Loud As It Inches Close To 300cr In India",
+   "ts": 1797752375000
+  },
+  {
+   "id": "nl0qmu9",
+   "headline": "King cast celebrates in Dubai as trailer projects on Burj Khalifa",
+   "summary": "Shah Rukh Khan and the King cast gathered in Dubai for a special event. The film's trailer was projected onto the Burj Khalifa for the celebration.",
+   "category": "Bollywood",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-kisses-jaideep-ahlawat-after-actor-jokes-hed-look-weird-romancing-srk-on-screen-at-king-dubai-event-101797746350668.html",
+   "srcTitle": "Shah Rukh Khan kisses Jaideep Ahlawat after actor jokes he'd look weird romancing SRK on screen",
+   "ts": 1797750103000
+  },
+  {
+   "id": "n1uwvs2",
+   "headline": "Eetha becomes fifth woman-led Indian film to cross 100 crore",
+   "summary": "Shraddha Kapoor's Eetha has collected Rs 115 crore nett in India and Rs 152 crore gross worldwide in 16 days. The film joins an exclusive club of woman-led Indian films.",
+   "category": "Box Office",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/bollywood/eetha-becomes-5th-indian-woman-led-film-100-crore-club-shraddha-kapoor-film-beats-kangana-ranaut-manikarnika-vidya-balan-the-dirty-picture-101797748192557.html",
+   "srcTitle": "Eetha is only 5th woman-led Indian film in 100-crore club, Shraddha Kapoor film beats Kangana Ranaut's Manikarnika, Vidya Balan's The Dirty Picture",
+   "ts": 1797749424000
+  },
+  {
+   "id": "na0xcym",
+   "headline": "On Your Ground shares behind-the-scenes photos from production",
+   "summary": "MBC's upcoming romance drama On Your Ground released behind-the-scenes photos of its cast. The show stars Han Hyo Joo and Gong Myoung.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1898662wpp/on-your-ground-shares-behind-the-scenes-photos-of-han-hyo-joo-gong-myoung-sung-joon-kim-shin-rock-and-more",
+   "srcTitle": "\"On Your Ground\" Shares Behind-The-Scenes Photos Of Han Hyo Joo, Gong Myoung, Sung Joon, Kim Shin Rock, And More",
+   "ts": 1797749406000
+  },
+  {
+   "id": "n79fn20",
+   "headline": "Bigg Boss 20 finale airs December 20 on Colors TV",
+   "summary": "The Bigg Boss 20 grand finale will broadcast on Colors TV and JioHotstar. The finale is scheduled for December 20 at 9 pm.",
+   "category": "Streaming & TV",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-finale-ht-readers-pick-qazi-touqeer-to-win-with-over-half-the-votes-scoutop-comes-second-gullu-yungdsa-101797747353731.html",
+   "srcTitle": "Bigg Boss 20 Finale: HT readers pick Qazi Touqeer to win with over half the votes, ScoutOP comes second",
+   "ts": 1797749309000
+  },
+  {
+   "id": "nmud0yc",
+   "headline": "Bigg Boss Tamil 10 grand finale airs December 20",
+   "summary": "Bigg Boss Tamil 10, hosted by Vijay Sethupathi, will air its grand finale on December 20. The finale will broadcast on TV and streaming platforms.",
+   "category": "Streaming & TV",
+   "source": "Filmibeat Tamil",
+   "link": "https://www.filmibeat.com/tamil/news/2026/bigg-boss-tamil-10-grand-finale-when-and-where-to-watch-star-vijay-jiohotstar-timings-541791.html",
+   "srcTitle": "Bigg Boss Tamil 10 Finale Time: When And Where To Watch Vijay Sethupathi's Show? Check Details",
+   "ts": 1797746532000
+  },
+  {
+   "id": "n1ltn878",
+   "headline": "Kim Woo Bin's team plays first game in baseball drama GIFT",
+   "summary": "tvN's sports drama GIFT shows Kim Woo Bin's character Jung Min Yong leading his team in their first official game. The series is based on a popular webtoon.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1898651wpp/kim-woo-bin-leads-his-team-in-their-first-real-game-on-gift",
+   "srcTitle": "Kim Woo Bin Leads His Team In Their First Real Game On \"GIFT\"",
+   "ts": 1797744057000
+  },
+  {
+   "id": "n155atyo",
+   "headline": "Bigg Boss Telugu 10 grand finale airs December 20",
+   "summary": "Bigg Boss Telugu 10, hosted by Nagarjuna, will air its grand finale on December 20. The finale will be available on TV and OTT platforms.",
+   "category": "Streaming & TV",
+   "source": "Filmibeat Telugu",
+   "link": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-finale-when-where-to-watch-tv-ott-time-star-maa-jio-hotstar-timings-541789.html",
+   "srcTitle": "Bigg Boss Telugu 10 Grand Finale: Finale Time Changed? When And Where To Watch Nagarjuna's Show On TV & OTT",
+   "ts": 1797743154000
+  },
+  {
+   "id": "n1erjsx5",
+   "headline": "The Substitute cast shares thoughts ahead of finale",
+   "summary": "The stars of TVING's crime thriller The Substitute have shared their reflections as the drama approaches its finale. The series concludes its run tomorrow.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1898634wpp/bae-hyeon-seong-cha-kang-yoon-and-park-yoon-ho-share-thoughts-ahead-of-the-substitute-finale",
+   "srcTitle": "Bae Hyeon Seong, Cha Kang Yoon, And Park Yoon Ho Share Thoughts Ahead Of \"The Substitute\" Finale",
+   "ts": 1797742400000
+  },
+  {
+   "id": "n1lmgx56",
+   "headline": "Vrushakarma crosses 51 crore India net on day 16",
+   "summary": "Naga Chaitanya's film Vrushakarma has surpassed Rs 51 crore India net collection by day 16. The film earned Rs 57 lakh on its sixteenth day.",
+   "category": "Box Office",
+   "source": "Filmibeat Telugu",
+   "link": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-box-office-collection-day-16-naga-chaitanya-film-sees-32-percent-jump-crosses-51-crore-541787.html",
+   "srcTitle": "Vrushakarma Box Office Collection Day 16: Naga Chaitanya's Film Sees 32% Jump, Crosses ₹51 Crore India Net",
+   "ts": 1797742283000
+  },
+  {
+   "id": "n1fd9sjo",
+   "headline": "Dan Da Dan anime gets theatrical film and season 3 date",
+   "summary": "Hit occult anime Dan Da Dan will release a standalone theatrical film adapting the fan-favorite Zuma Arc in 2028. Season 3 of the TV series begins airing in July 2027.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/",
+   "srcTitle": "'Dan Da Dan' Heads to Theaters With 'Zuma Arc' Movie in 2028, Sets July Launch for Season 3",
+   "ts": 1797741600000
+  },
+  {
+   "id": "naxlqnq",
+   "headline": "Punjabi indie wave reshapes regional cinema landscape",
+   "summary": "A neo-realist indie film movement spanning 15 years is transforming Punjabi regional cinema. The movement emphasizes people-centered storytelling rooted in the community.",
+   "category": "Regional Cinema",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/punjabi-new-wave-pindie-filmmakers/article71820836.ece",
+   "srcTitle": "Punjabi New Wave: Meet the Pindie filmmakers reshaping regional cinema",
+   "ts": 1797734082000
+  },
+  {
+   "id": "n1svc6pn",
+   "headline": "Denis Villeneuve confirms no AI used in Dune 3",
+   "summary": "Director Denis Villeneuve states that Dune: Part Three contains no artificial intelligence in its production. He discusses why AI use would be counterproductive to his filmmaking approach.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
+   "srcTitle": "Denis Villeneuve Says 'Dune 3' Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It's ‘An Extension of Human Creativity, That’s OK’",
+   "ts": 1797728920000
+  },
+  {
+   "id": "nclk5xv",
+   "headline": "Danny Boyle confirms script for 28 Years Later III",
+   "summary": "A script has been completed for the third installment of Danny Boyle's 28 Years Later trilogy. Sony plans a gap before production begins on the final film.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
+   "srcTitle": "Danny Boyle Explains Sony Wants \"A Little Bit Of A Gap\" Before '28 Years Later III' After Releasing 'Bone Temple' \"Too Quickly\"",
+   "ts": 1797728018000
+  },
+  {
+   "id": "ntw3c6d",
+   "headline": "Zendaya sent Euphoria episode to audition for Dune",
+   "summary": "Zendaya sent Denis Villeneuve an episode of Euphoria before auditioning for the original Dune film. She wanted to demonstrate her range beyond her Disney career.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/",
+   "srcTitle": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for 'Dune': ‘I Know I Did Disney Before, But I Can Do Other Things!’",
+   "ts": 1797726767000
+  },
+  {
+   "id": "n1gdky4b",
+   "headline": "Donnie Darko sequel book contains material for three films",
+   "summary": "Richard Kelly's sequel novel to Donnie Darko contains enough material for multiple films. Kelly plans to bring back the entire original cast for future sequels.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
+   "srcTitle": "'Donnie Darko' Writer/Director Says Sequel Book Has \"Three Movies' Worth Of Material,\" Would Bring Back \"Entire Original Cast\"",
+   "ts": 1797725073000
+  },
+  {
+   "id": "n1l7lfks",
+   "headline": "Zendaya plays mother in Dune: Part Three with time jump",
+   "summary": "Zendaya reprises her role in Dune: Part Three where a time jump allows her to play the mother of teenage characters. She plays Chani in this evolved version.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/",
+   "srcTitle": "Zendaya Felt \"Inherently Protective\" Playing Mother Of Teens In 'Dune: Part Three': \"It Wasn't Hard At All\"",
+   "ts": 1797723277000
+  },
+  {
+   "id": "nun7ctu",
+   "headline": "Avengers: Doomsday sets all-time opening day record at $180M",
+   "summary": "Avengers: Doomsday achieved the largest domestic opening day in cinema history with $180 million. The film surpassed Spider-Man: Brand New Day's previous record.",
+   "category": "Box Office",
+   "source": "IGN Movies & TV",
+   "link": "https://www.ign.com/articles/avengers-doomsday-stomps-spider-man-brand-new-days-record-for-biggest-opening-day-of-all-time-with-180-million",
+   "srcTitle": "Avengers: Doomsday Stomps Spider-Man: Brand New Day's Record for Biggest Opening Day of All Time With $180 Million",
+   "ts": 1797716543000
+  },
   {
    "id": "n1mc33y9",
    "headline": "Eetha Crosses Rs. 106 Crores Amid Competition From Major Releases",
@@ -1760,246 +2000,6 @@
    "link": "https://www.filmibeat.com/bollywood/news/2026/monster-eid-2027-release-in-doubt-here-s-why-salman-khan-film-may-not-meet-its-planned-date-update-541227.html",
    "srcTitle": "Monster Eid 2027 Release In Doubt? Here's Why Salman Khan's Film May Not Meet Its Planned Date - UPDATE",
    "ts": 1797259356000
-  },
-  {
-   "id": "n1ls3igc",
-   "headline": "Annie Potts readdresses Young Sheldon finale criticisms",
-   "summary": "Annie Potts has clarified her earlier controversial remarks about the Young Sheldon finale over two years after the CBS sitcom ended. She maintains criticism of a specific creative choice involving The Big Bang Theory.",
-   "category": "Streaming & TV",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/television/did-young-sheldon-sacrifice-its-own-ending-for-the-big-bang-theory-nostalgia-annie-potts-comments-reopen-the-debate/",
-   "srcTitle": "Did Young Sheldon Sacrifice Its Own Ending For The Big Bang Theory Nostalgia? Annie Potts’ Comments Reopen The Debate",
-   "ts": 1797257286000
-  },
-  {
-   "id": "n1md40bo",
-   "headline": "2026 Hollywood films revisit and reinterpret narratives",
-   "summary": "Hollywood's 2026 featured films that revisited and reconstructed narratives for contemporary audiences, from corporate accountability stories to biographical retellings. Critics discuss how filmmakers explored who gets to tell stories.",
-   "category": "World Cinema",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/videos/hollywoods-2026-the-year-of-rewriting-reality/article71814305.ece",
-   "srcTitle": "Hollywood’s 2026: The year of rewriting reality",
-   "ts": 1797254546000
-  },
-  {
-   "id": "n9bg7lq",
-   "headline": "Studio Behind The Odyssey Hits Box Office Milestone With Multiple Billion-Dollar Films",
-   "summary": "A major studio has achieved a significant box office record with a slate that includes Christopher Nolan's The Odyssey and several other films that crossed the billion-dollar mark.",
-   "category": "Box Office",
-   "source": "Screen Rant",
-   "link": "https://screenrant.com/universal-box-office-2-billion-domestic-record/",
-   "srcTitle": "The Odyssey Studio Smashes Box Office Record With Trio Of Billion-Dollar Hits",
-   "ts": 1797178750000
-  },
-  {
-   "id": "n1dmcab0",
-   "headline": "Biblical Drama Zero A.D. Tops Box Office, Displacing The Hunger Games",
-   "summary": "Jim Caviezel's Zero A.D.: The Birth of Christ earned $14 million in its opening weekend, taking the number one position from The Hunger Games: Sunrise on the Reaping.",
-   "category": "Box Office",
-   "source": "Collider",
-   "link": "https://collider.com/zero-ad-sunrise-on-the-reaping-box-office-debut/",
-   "srcTitle": "Jim Caviezel’s New Biblical Epic Officially Dethrones ‘Sunrise on the Reaping’ in Box Office Debut",
-   "ts": 1797178512000
-  },
-  {
-   "id": "n9o6g8b",
-   "headline": "Universal Becomes First Studio to Reach $2B Domestic Box Office in 2026",
-   "summary": "Universal surpassed $2 billion at the North American box office in 2026, marking only the second time the studio has reached this threshold domestically in a single year.",
-   "category": "Box Office",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-   "srcTitle": "Universal First Studio To Cross $2B At 2026 Domestic Box Office",
-   "ts": 1797178200000
-  },
-  {
-   "id": "nz4gm5c",
-   "headline": "K-Pop Acts Lead Billboard World Albums Chart; TXT Maintains Number One",
-   "summary": "TXT's \"Perfect Storm\" held the top position on the World Albums chart for a second consecutive week. Multiple K-pop groups claimed spots on the chart.",
-   "category": "Music",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1896805wpp/txt-ateez-stray-kids-cortis-illit-enhypen-p1harmony-bts-lngshot-and-more-claim-top-spots-on-billboard-world-albums-chart",
-   "srcTitle": "TXT, ATEEZ, Stray Kids, CORTIS, ILLIT, ENHYPEN, P1Harmony, BTS, LNGSHOT, And More Claim Top Spots On Billboard World Albums Chart",
-   "ts": 1797178195000
-  },
-  {
-   "id": "non8czj",
-   "headline": "Jim Caviezel Christmas Film Ends The Hunger Games' Three-Week Box Office Run",
-   "summary": "A biblical drama starring Jim Caviezel claimed the top spot at the box office, ending The Hunger Games: Sunrise on the Reaping's three-week reign at number one.",
-   "category": "Box Office",
-   "source": "Screen Rant",
-   "link": "https://screenrant.com/domestic-box-office-chart-report-hunger-games-sunrise-on-the-reaping-zero-ad-the-birth-of-christ/",
-   "srcTitle": "Box Office: The Hunger Games Toppled By Jim Caviezel Christmas Movie",
-   "ts": 1797177993000
-  },
-  {
-   "id": "n1ydd4ee",
-   "headline": "Universal Crosses $2B Domestic Box Office, Second Studio Milestone Achievement",
-   "summary": "Universal officially surpassed $2 billion at the domestic box office in 2026, becoming the first studio to reach the milestone this year and achieving it for only the second time in company history.",
-   "category": "Box Office",
-   "source": "Variety",
-   "link": "https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
-   "srcTitle": "Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026",
-   "ts": 1797177600000
-  },
-  {
-   "id": "nkwpqng",
-   "headline": "Universal Hits $2B Domestic Box Office Milestone in 2026",
-   "summary": "Universal reached the $2 billion threshold at the domestic box office in 2026, the second time in its history, driven by films including The Odyssey, The Super Mario Galaxy Movie, and Obsession.",
-   "category": "Box Office",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/",
-   "srcTitle": "Universal Becomes First Studio to Cross $2B at 2026 Domestic Box Office",
-   "ts": 1797177600000
-  },
-  {
-   "id": "n9x3h2u",
-   "headline": "Zero A.D. Debuts at Number One With $14 Million, Surpasses Hunger Games",
-   "summary": "The Angel Studios biblical drama Zero A.D.: The Birth of Christ opened with $14 million across 3,400 theaters to claim the number one position over The Hunger Games: Sunrise on the Reaping.",
-   "category": "Box Office",
-   "source": "Variety",
-   "link": "https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
-   "srcTitle": "Box Office: 'Zero A. D.: The Birth of Christ' Beats 'Hunger Games: Sunrise on the Reaping' With $14 Million Debut",
-   "ts": 1797177475000
-  },
-  {
-   "id": "nvftvo8",
-   "headline": "HBO's Harry Potter Series Premieres December 25 With Two Episodes",
-   "summary": "HBO's Harry Potter series, starring Dominic McLaughlin, will premiere on December 25 with two episodes available. The highly anticipated adaptation arrives in less than two weeks.",
-   "category": "Streaming & TV",
-   "source": "Collider",
-   "link": "https://collider.com/harry-potter-hbo-premiere-christmas-2026/",
-   "srcTitle": "The Biggest TV Event of 2026 Is Officially 2 Weeks Away",
-   "ts": 1797176712000
-  },
-  {
-   "id": "n1uq07h4",
-   "headline": "Mick Jagger, Bruce Springsteen Join All-Star Concert at NYC's Irving Plaza",
-   "summary": "An all-star musical performance at Irving Plaza in New York featured Mick Jagger, Bruce Springsteen, Michael Stipe, and other notable musicians, helmed by Andrew Watt and Chad Smith.",
-   "category": "Music",
-   "source": "Rolling Stone",
-   "link": "https://www.rollingstone.com/music/music-features/jagger-springsteen-stipe-anastasio-irving-plaza-watt-smith-1235675300/",
-   "srcTitle": "Mick Jagger, Bruce Springsteen, Michael Stipe, Patti Smith, Trey Anastasio Rock NYC Club",
-   "ts": 1797175503000
-  },
-  {
-   "id": "nmbqdm9",
-   "headline": "Theaters Prepare for Record Box Office Weekend; Crowds Expected to Exceed Previous Records",
-   "summary": "Cinema chains are preparing for anticipated record-setting crowds as theaters brace for what is expected to become one of the largest box office weekends ever.",
-   "category": "Box Office",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/",
-   "srcTitle": "Theaters Brace for Dunesday Box Office Chaos: \"We've Never Seen Anything Like This\"",
-   "ts": 1797173190000
-  },
-  {
-   "id": "n124evas",
-   "headline": "Sanjay Leela Bhansali's Love And War Features Deglammed Alia Bhatt; Dialogue-Heavy Trailer in January",
-   "summary": "Love And War will feature Alia Bhatt in a deglammed appearance and darker character, with a dialogue-focused trailer planned for January. The film stars Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal.",
-   "category": "Upcoming Films",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/exclusive-sanjay-leela-bhansalis-secret-strategy-for-love-and-war-revealed-alia-bhatts-deglammed-look-and-darker-side-under-wraps-dialogue-heavy-trailer-to-drop-in-january/",
-   "srcTitle": "EXCLUSIVE: Sanjay Leela Bhansali’s SECRET strategy for Love And War REVEALED; Alia Bhatt’s deglammed look and darker side under wraps; dialogue-heavy trailer to drop in January",
-   "ts": 1797172224000
-  },
-  {
-   "id": "n1wjuzpb",
-   "headline": "IFFK 2026: Josephine Film Review Highlights Loss of Innocence",
-   "summary": "Josephine, screened at IFFK 2026, has been recognized as one of the year's most important films for its masterful craft and performances, examining how innocence is lost.",
-   "category": "World Cinema",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-josephine-movie-reviewahauntingtaleoflosinginnocence/article71810660.ece",
-   "srcTitle": "IFFK 2026 | ‘Josephine’ movie review: A haunting tale of losing innocence",
-   "ts": 1797171577000
-  },
-  {
-   "id": "n1lxpis2",
-   "headline": "IFFK 2026: Ekadesham Blends Reality and Cinema in Exploration of Film Industry",
-   "summary": "Don Palathara's Ekadesham merges realism and cinema in its portrayal of film industry strugglers, presented at IFFK 2026 as a rebellion against polished, soulless artistic approaches.",
-   "category": "World Cinema",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/news/national/kerala/iffk-2026-ekadesham-movie-review-don-palathara-deftly-merges-the-reel-and-the-real-in-a-film-about-the-industrys-strugglers/article71811117.ece",
-   "srcTitle": "IFFK 2026 | ‘Ekadesham’ movie review: Don Palathara deftly merges the reel and the real in a film about the industry’s strugglers",
-   "ts": 1797171361000
-  },
-  {
-   "id": "nmkobuw",
-   "headline": "Love And War Expected to Target 1500 Crore Post-COVID Milestone Worldwide",
-   "summary": "Love And War, Vicky Kaushal's next major release following Chhaava, is projected to achieve significant box office collections worldwide.",
-   "category": "Box Office",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/love-and-war-box-office-vicky-kaushal-eyes-the-1500-crore-post-covid-milestone-worldwide/",
-   "srcTitle": "Love And War Box Office: Vicky Kaushal Eyes The 1500 Crore Post-COVID Milestone Worldwide!",
-   "ts": 1797170816000
-  },
-  {
-   "id": "n56c91f",
-   "headline": "Sacred Jewel Episode 4: Where to Watch Korean Drama Online in India",
-   "summary": "Viewers in India can find information on where to stream Sacred Jewel Episode 4 with English subtitles on its OTT platform.",
-   "category": "Streaming & TV",
-   "source": "Filmibeat Korean",
-   "link": "https://www.filmibeat.com/korean/sacred-jewel-episode-4-dailymotion-where-how-to-watch-sacred-jewel-ep-4-eng-sub-online-ott-free-541119.html",
-   "srcTitle": "Sacred Jewel Episode 4 Dailymotion: Where & How To Watch Sacred Jewel Episode 4 With English Subtitles?",
-   "ts": 1797170635000
-  },
-  {
-   "id": "n1efqhme",
-   "headline": "Gift K-Drama Episode 4: Streaming Guide for India Viewers",
-   "summary": "Information on how to watch Gift Episode 4 with English subtitles in India is available, including OTT platform details and streaming options.",
-   "category": "Streaming & TV",
-   "source": "Filmibeat Korean",
-   "link": "https://www.filmibeat.com/korean/gift-episode-4-dailymotion-where-how-to-watch-gift-ep-4-eng-sub-online-ott-kdrama-free-update-541117.html",
-   "srcTitle": "Gift K-Drama Episode 4 Dailymotion: Where & How To Watch Gift Episode 4 With English Subtitles?",
-   "ts": 1797169877000
-  },
-  {
-   "id": "n4ctek9",
-   "headline": "IFFK 2026: Director Leo Thaddeus Discusses Humanist Politics in Chevittorma",
-   "summary": "Chevittorma, screened in IFFK 2026's International Competition, follows an aging planter and explores themes of family, mortality, and spiritual guidance through humanist storytelling.",
-   "category": "World Cinema",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece",
-   "srcTitle": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
-   "ts": 1797169239000
-  },
-  {
-   "id": "n7lx2zx",
-   "headline": "Mahesh Babu Poised for Historic 100 Crore Net Opening in SS Rajamouli's Varanasi",
-   "summary": "Mahesh Babu is set to star in director SS Rajamouli's Varanasi, which is expected to deliver his first significant net opening at the Indian box office.",
-   "category": "Upcoming Films",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/box-office-ss-rajamouli-set-to-help-mahesh-babu-deliver-his-first-100-crore-net-opening-after-doing-the-same-for-prabhas-others/",
-   "srcTitle": "Box Office: SS Rajamouli Set To Help Mahesh Babu Deliver His First 100 Crore Net Opening After Doing The Same For Prabhas & Others!",
-   "ts": 1797168985000
-  },
-  {
-   "id": "nj4gzd9",
-   "headline": "Russo Brothers Become Highest-Grossing Hollywood Directors in India",
-   "summary": "The Russo Brothers have achieved the status of highest-grossing Hollywood directors in India, bolstered by Avengers: Doomsday even before its release.",
-   "category": "Box Office",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/box-office-russo-brothers-become-highest-grossing-hollywood-directors-in-india-thanks-to-avengers-doomsday/",
-   "srcTitle": "Box Office: Russo Brothers Become Highest-Grossing Hollywood Directors In India, Thanks To Avengers: Doomsday!",
-   "ts": 1797168643000
-  },
-  {
-   "id": "n3wcv0q",
-   "headline": "Mick Jagger Performs SNL Cameo Opposite Robert De Niro",
-   "summary": "Mick Jagger made a surprise appearance on Saturday Night Live, playing the Virgin Mary's mother in a sketch with host Robert De Niro.",
-   "category": "Music",
-   "source": "Billboard",
-   "link": "https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/",
-   "srcTitle": "Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro",
-   "ts": 1797168281000
-  },
-  {
-   "id": "ntv4nax",
-   "headline": "Audrey Tautou Writing Animated Feature, Seeks Chinese Collaborators",
-   "summary": "Amélie star Audrey Tautou is writing a screenplay for an animated feature and is open to collaborating with Chinese producers and directors.",
-   "category": "Upcoming Films",
-   "source": "Variety Film",
-   "link": "https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/",
-   "srcTitle": "'Amelie' Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators",
-   "ts": 1797165746000
   }
  ]
 }
