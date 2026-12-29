@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-29T09:53:01.161Z",
+ "updated": "2026-12-29T16:16:46.624Z",
  "items": [
+  {
+   "id": "n1h3c39w",
+   "headline": "King releases new trailer showcasing Shah Rukh Khan and Suhana Khan",
+   "summary": "The makers of King have unveiled a new promo after removing an earlier trailer. The new trailer highlights the humorous and emotional moments between Shah Rukh Khan and Suhana Khan.",
+   "category": "Upcoming Films",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/king-new-trailer-showcases-shah-rukh-khan-and-suhana-khans-playful-equation-watch/",
+   "srcTitle": "King: New trailer showcases Shah Rukh Khan and Suhana Khan’s playful equation; watch",
+   "ts": 1798563314000
+  },
+  {
+   "id": "n14px4mi",
+   "headline": "Amba becomes highest-grossing Gujarati film of 2026",
+   "summary": "Amba has emerged as a major success for the Gujarati film industry, outperforming the second-highest-grossing film of the year by a significant margin.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/amba-box-office-its-the-highest-grossing-gujarati-film-of-2026-leading-the-2-film-by-a-whopping-113/",
+   "srcTitle": "Amba Box Office: It's The Highest-Grossing Gujarati Film Of 2026, Leading The #2 Film By A Whopping 113%!",
+   "ts": 1798560626000
+  },
+  {
+   "id": "n1f595eq",
+   "headline": "A24's Elden Ring adaptation receives positive feedback from star",
+   "summary": "A24 is developing an adaptation of the video game Elden Ring inspired by George R.R. Martin's work. The film's star has praised the project following the completion of filming.",
+   "category": "Upcoming Films",
+   "source": "Screen Rant",
+   "link": "https://screenrant.com/a24-elden-ring-movie-cailee-spaeny-tease/",
+   "srcTitle": "A24's New George R.R. Martin Adaptation Gets Glowing Tease From Star After Filming Wrap",
+   "ts": 1798560110000
+  },
+  {
+   "id": "n1rotb6d",
+   "headline": "Johnny Depp's gothic fantasy now available to stream after box office run",
+   "summary": "Johnny Depp's recent gothic fantasy film, which earned $151 million at the box office, is now available for home viewing.",
+   "category": "Streaming & TV",
+   "source": "Screen Rant",
+   "link": "https://screenrant.com/johnny-depp-ebenzer-movie-digital-release-december-2026/",
+   "srcTitle": "Johnny Depp's 116-Minute Gothic Fantasy Is Now Available To Watch At Home After $151M Box Office",
+   "ts": 1798560022000
+  },
+  {
+   "id": "n4r5emr",
+   "headline": "ZEROBASEONE's Kim Tae Rae wins Rookie Award at MBC Entertainment Awards",
+   "summary": "ZEROBASEONE member Kim Tae Rae has received a Rookie Award at the MBC Entertainment Awards 2026. The ceremony recognized various achievements across entertainment categories.",
+   "category": "World Cinema",
+   "source": "Filmibeat Korean",
+   "link": "https://www.filmibeat.com/korean/mbc-entertainment-awards-2026-full-winners-list-with-names-best-entertainer-ost-couple-daesang-542649.html",
+   "srcTitle": "MBC Entertainment Awards 2026 Winners List: ZEROBASEONE’s Kim Tae Rae Bags Rookie Awards; WHO's Winning What?",
+   "ts": 1798558963000
+  },
+  {
+   "id": "nsi5x1z",
+   "headline": "Avengers: Doomsday crosses $1 billion globally in record time",
+   "summary": "Marvel's Avengers: Doomsday reached the $1 billion milestone at the global box office in just six days. Christopher Nolan's The Odyssey also surpassed $1 billion worldwide.",
+   "category": "Box Office",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/gallery/highest-grossing-movies-all-time/",
+   "srcTitle": "The 66 Movies That Have Made More Than $1 Billion At The Global Box Office",
+   "ts": 1798558224000
+  },
+  {
+   "id": "nff92le",
+   "headline": "King shows strong growth on Day 6 with 184% jump in occupancy",
+   "summary": "Shah Rukh Khan's King recorded a significant rise in evening occupancy on its sixth day of release. The film is moving closer to crossing the ₹200 crore net collection mark.",
+   "category": "Box Office",
+   "source": "Filmibeat Bollywood",
+   "link": "https://www.filmibeat.com/bollywood/box-office/2026/king-movie-box-office-day-6-collection-early-update-srk-film-tuesday-occupancy-earning-new-promo-542663.html",
+   "srcTitle": "King Day 6 Collection Early Updates: SRK's Film Records 184% Jump In Evening Occupancy; Eyes ₹200 Cr Net",
+   "ts": 1798558161000
+  },
+  {
+   "id": "nr8gbs7",
+   "headline": "Johnny Flynn cast as Lucius Malfoy in new Harry Potter HBO series",
+   "summary": "Johnny Flynn has taken on the role of Lucius Malfoy in HBO's new Harry Potter and the Philosopher's Stone adaptation. He received approval from his predecessor, Jason Isaacs.",
+   "category": "Upcoming Films",
+   "source": "Variety",
+   "link": "https://variety.com/2026/tv/global/johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter-1236985490/",
+   "srcTitle": "New Lucius Malfoy Actor Johnny Flynn Got ‘Approval’ From Jason Isaacs: ‘There’s Not a Sense of Taking Over… This Is its Own World’",
+   "ts": 1798556959000
+  },
+  {
+   "id": "n4atnbv",
+   "headline": "Disney becomes first studio to cross $6 billion globally since 2019",
+   "summary": "Disney has achieved a major milestone by becoming the first studio to surpass $6 billion at the worldwide box office in 2026. The success was driven by releases including Avengers: Doomsday and Toy Story 5.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/disney-worldwide-box-office-2026-becomes-first-studio-to-cross-6b-globally-since-2019-led-by-avengers-doomsday-toy-story-5/",
+   "srcTitle": "Disney Worldwide Box Office 2026: Becomes First Studio To Cross $6B Globally Since 2019, Led By Avengers: Doomsday & Toy Story 5!",
+   "ts": 1798556781000
+  },
+  {
+   "id": "n1xjnqdz",
+   "headline": "Chiranjeevi and Ravi Teja to appear together on upcoming episode",
+   "summary": "Chiranjeevi and Ravi Teja will feature in an upcoming episode of Megaverse, with Nani also joining them. The episode will mark their appearance together.",
+   "category": "Celebrity",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/telugu-cinema/chiranjeevi-did-not-think-ravi-teja-had-the-looks-to-become-a-hero-when-they-first-met-101798553064745.html",
+   "srcTitle": "Chiranjeevi did not think Ravi Teja had the looks to become a hero when they first met",
+   "ts": 1798555776000
+  },
+  {
+   "id": "ndyzxa9",
+   "headline": "2026 box office dominated by films including Dhurandhar 2, Ramayana",
+   "summary": "Several films shaped the 2026 box office landscape and cinema discourse throughout the year. Dhurandhar 2, Ramayana, and The Odyssey were among the major performers.",
+   "category": "Box Office",
+   "source": "Filmibeat Bollywood",
+   "link": "https://www.filmibeat.com/bollywood/news/2026/year-ender-2026-films-that-dominated-box-office-this-year-dhurandhar-2-ramayana-to-the-odyssey-542627.html",
+   "srcTitle": "Year Ender 2026: Films That Dominated Box Office This Year; Dhurandhar 2, Ramayana To The Odyssey",
+   "ts": 1798555722000
+  },
+  {
+   "id": "nzdnlkg",
+   "headline": "Yim Si-Wan wins Popularity Award at Chunsa International Film Festival",
+   "summary": "The 30th Chunsa International Film Festival 2026 honored Yim Si-Wan with the Popularity Award. Lee Dong-Wook received Best Actor OTT at the ceremony.",
+   "category": "World Cinema",
+   "source": "Filmibeat Korean",
+   "link": "https://www.filmibeat.com/korean/30th-chunsa-international-film-festival-2026-full-winners-list-with-names-yim-si-wan-lee-dong-wook-542661.html",
+   "srcTitle": "Chunsa International Film Festival 2026 Winners List: Yim Si-Wan Bags Popularity Award; Lee Dong Wook Snug BIG",
+   "ts": 1798555140000
+  },
+  {
+   "id": "n1rwh1w0",
+   "headline": "Spider-Man: Brand New Day arrives on Netflix after record theatrical run",
+   "summary": "Spider-Man: Brand New Day has begun streaming on Netflix following its record-breaking theatrical release that earned $2.54 billion worldwide.",
+   "category": "Streaming & TV",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/",
+   "srcTitle": "'Spider-Man: Brand New Day' Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
+   "ts": 1798553792000
+  },
+  {
+   "id": "n4lq1ei",
+   "headline": "78 festival-bound films anticipated for 2027 festival circuit",
+   "summary": "A list of 78 films expected to premiere at festivals in 2027 includes releases from Pedro Pascal and Billie Eilish's movie debut. The titles are in filming or post-production stages.",
+   "category": "Upcoming Films",
+   "source": "Deadline",
+   "link": "https://deadline.com/2026/12/2027-film-festival-movie-predictions-1237249363/",
+   "srcTitle": "78 Movies That Could Light Up Festivals In 2027, From Pedro Pascal's Gay Romance To Billie Eilish's Movie Debut & Long-Awaited 'The Entertainment System Is Down'",
+   "ts": 1798552800000
+  },
+  {
+   "id": "n13d17sj",
+   "headline": "Telugu cinema's 2027 slate led by Prabhas, Jr NTR and Mahesh Babu",
+   "summary": "Tollywood's 2027 lineup features Mahesh Babu's Varanasi, Jr NTR's Dragon, and Prabhas's Fauzi and Spirit with confirmed release dates.",
+   "category": "Box Office",
+   "source": "Filmibeat Telugu",
+   "link": "https://www.filmibeat.com/telugu/news/2026/telugu-2027-big-films-prabhas-jr-ntr-mahesh-babu-542623.html",
+   "srcTitle": "Prabhas, Jr NTR, Mahesh: Telugu Movies Big Bets for 2027",
+   "ts": 1798552357000
+  },
+  {
+   "id": "n1747qam",
+   "headline": "Arshad Warsi praises King as visual spectacle following release",
+   "summary": "Arshad Warsi, who appears in a supporting role in King, has praised Shah Rukh Khan's film as a visual spectacle. The film was released on December 24.",
+   "category": "Bollywood",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/bollywood/arshad-warsi-calls-shah-rukh-khans-king-a-visual-spectacle-congratulates-siddharth-anand-days-after-controversy-over-durga-puja-fight-sequence-101798549359949.html",
+   "srcTitle": "Arshad Warsi calls Shah Rukh Khan's King a visual spectacle, congratulates Siddharth Anand days after controversy over Durga puja fight sequence",
+   "ts": 1798551648000
+  },
+  {
+   "id": "n1ufh2zj",
+   "headline": "King's Wo Ladki song receives new version amid controversy",
+   "summary": "A new version of the Wo Ladki song from Shah Rukh Khan's King has been released. The song arrives amid controversy surrounding a fight scene in the film.",
+   "category": "Bollywood",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/bollywood/wo-ladki-song-promo-video-shah-rukh-khan-suhana-king-sweet-new-twist-durga-puja-fight-scene-controversy-101798548886680.html",
+   "srcTitle": "Wo Ladki song from Shah Rukh Khan's King gets a sweet new twist amid Durga Puja fight scene controversy",
+   "ts": 1798550434000
+  },
+  {
+   "id": "n13ewli2",
+   "headline": "Spanish films stand out at RECLab Prizes for 2027 festival circuit",
+   "summary": "Four Spanish films won major awards at RECLab Primer Test, positioning them as festival-bound projects for 2027. Winners include Mother of Sugar, Off-Season, and La Unión.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/",
+   "srcTitle": "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
+   "ts": 1798549408000
+  },
   {
    "id": "naq3by6",
    "headline": "King trailer removed from Shah Rukh Khan's social media and Red Chillies channels",
@@ -10,6 +190,76 @@
    "link": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khans-king-trailer-removed-from-red-chillies-platforms-remains-available-on-pvr-and-kkrs-youtube-channels/",
    "srcTitle": "Shah Rukh Khan’s King trailer removed from Red Chillies platforms; remains available on PVR and KKR’s YouTube channels",
    "ts": 1798549193000
+  },
+  {
+   "id": "neag8e0",
+   "headline": "Michael Sirow and Tennyson Crowe join Bluefly sci-fi thriller cast",
+   "summary": "Michael Sirow and Tennyson Crowe have joined the cast of upcoming sci-fi action thriller Bluefly. Russell Crowe and Priyanka Chopra Jonas are leading the project.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/",
+   "srcTitle": "Michael Sirow and Tennyson Crowe Join Russell Crowe and Priyanka Chopra Jonas in Sci-Fi Action Thriller 'Bluefly' (EXCLUSIVE)",
+   "ts": 1798547998000
+  },
+  {
+   "id": "n103japi",
+   "headline": "Mortal Kombat 3 confirmed with news expected early 2027",
+   "summary": "The Cole Young actor has suggested that Mortal Kombat 3 is in development, with announcements anticipated early next year. The film is expected to introduce new characters.",
+   "category": "Upcoming Films",
+   "source": "IGN Movies & TV",
+   "link": "https://www.ign.com/articles/mortal-kombat-3-movie-script-finishes-reveal-2027",
+   "srcTitle": "Cole Young Actor Suggests Mortal Kombat 3 News Is Coming Early 2027, Teases 'A Lot of New Characters'",
+   "ts": 1798547394000
+  },
+  {
+   "id": "nxlax9b",
+   "headline": "Documentary Close Enough profiles visually-challenged medical representative",
+   "summary": "Archana Vasudev's documentary Close Enough: The Way I See It profiles her father, PV Vasudev, exploring their dynamics and his resilience in daily life.",
+   "category": "Regional Cinema",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/close-enough-documentary-a-fathers-portrayal-daughters-lens-blindness-archana-vasudev/article71867827.ece",
+   "srcTitle": "‘Close Enough’: A father’s portrayal through a daughter’s lens",
+   "ts": 1798546193000
+  },
+  {
+   "id": "n1hkl1jb",
+   "headline": "Yoo Jae Myung portrays village protector in Korean sci-fi film",
+   "summary": "Yoo Jae Myung stars in the upcoming sci-fi film Seeking the King as a gruff but warmhearted village protector. The film follows a military doctor and village residents encountering a mysterious giant.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1901275wpp/yoo-jae-myung-is-a-gruff-but-warmhearted-village-protector-in-new-film-seeking-the-king",
+   "srcTitle": "Yoo Jae Myung Is A Gruff But Warmhearted Village Protector In New Film “Seeking The King”",
+   "ts": 1798545695000
+  },
+  {
+   "id": "n1nzu1nl",
+   "headline": "Cailee Spaeny describes Elden Ring movie as Lynchian experience",
+   "summary": "Cailee Spaeny has discussed her work on the upcoming Elden Ring movie with director Alex Garland. She has characterized the film as having Lynchian qualities.",
+   "category": "Upcoming Films",
+   "source": "IGN Movies & TV",
+   "link": "https://www.ign.com/articles/cailee-spaeny-calls-elden-ring-movie-lynchian",
+   "srcTitle": "Cailee Spaeny Calls Elden Ring Movie 'Lynchian' and Compares the Game to a Hieronymous Bosch Painting",
+   "ts": 1798544574000
+  },
+  {
+   "id": "n10n91n2",
+   "headline": "Sword & Silence shares behind-the-scenes photos from production",
+   "summary": "KBS2's historical epic Sword & Silence has released behind-the-scenes photos featuring Lee Hyun Wook, Jang Hyuk, and Kim Kang Woo among its cast.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1900989wpp/sword-silence-shares-behind-the-scenes-photos-of-lee-hyun-wook-jang-hyuk-kim-kang-woo-and-more",
+   "srcTitle": "“Sword & Silence” Shares Behind-The-Scenes Photos Of Lee Hyun Wook, Jang Hyuk, Kim Kang Woo, And More",
+   "ts": 1798544297000
+  },
+  {
+   "id": "nxvpbjj",
+   "headline": "Hiam Abbass and Sofia Asir reunite for Gaza-set sci-fi film",
+   "summary": "Hiam Abbass and Sofia Asir have reunited for the sci-fi short Song of the Birds, set in Gaza in 2048. The film is directed by BAFTA-nominated filmmaker Naaman Azhari.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/",
+   "srcTitle": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi 'Song of the Birds' (EXCLUSIVE)",
+   "ts": 1798542709000
   },
   {
    "id": "n5soprw",
@@ -1750,256 +2000,6 @@
    "link": "https://collider.com/russell-crowe-netflix-unabomber-unlike-gladiator-a-beautiful-mind/",
    "srcTitle": "Russell Crowe’s Dark 100-Minute Netflix Thriller Is Unlike Anything in ‘Gladiator’ or ‘A Beautiful Mind’",
    "ts": 1798004052000
-  },
-  {
-   "id": "n8dvx8m",
-   "headline": "Avengers: Doomsday sets record with $355 million plus promotional campaign",
-   "summary": "The Marvel film's promotional campaign has set a record surpassing previous MCU marketing efforts. The scale of promotion reflects the high stakes surrounding the ensemble superhero film.",
-   "category": "Box Office",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
-   "srcTitle": "'Avengers: Doomsday' $355M+ Promo Campaign Sets Record, Surpassing 'Spider-Man: Brand New Day'",
-   "ts": 1798002137000
-  },
-  {
-   "id": "n10ymtvc",
-   "headline": "Chris Hemsworth thanks fans after Avengers: Doomsday box office success",
-   "summary": "The actor has expressed gratitude for the audience response to the Marvel film's box office performance. Hemsworth reflected on his experience reprising his role of Thor in the MCU.",
-   "category": "Box Office",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
-   "srcTitle": "Chris Hemsworth Reflects On Playing Thor Amid 'Avengers: Doomsday's Box Office Success: \"It Has Been An Absolute Honor And A Privilege\"",
-   "ts": 1797996087000
-  },
-  {
-   "id": "n1bw07oc",
-   "headline": "Love Bite crosses Rs 12 crore in India net collections on day 5",
-   "summary": "Santhanam's film collected Rs 1.75 crore on Tuesday, bringing its India net total to Rs 12.25 crore. The film has maintained a stable performance at the box office.",
-   "category": "Box Office",
-   "source": "Filmibeat Tamil",
-   "link": "https://www.filmibeat.com/tamil/news/2026/love-bite-box-office-collection-day-5-santhanam-film-maintains-stable-run-crosses-12-crore-india-net-542063.html",
-   "srcTitle": "Love Bite Box Office Collection Day 5: Santhanam's Film Maintains Stable Run, Crosses ₹12 Crore India Net",
-   "ts": 1797994566000
-  },
-  {
-   "id": "nsdhjm9",
-   "headline": "Sajid Nadiadwala teams with R Balki for superhero film",
-   "summary": "Producer Sajid Nadiadwala has signed director R Balki for a unique superhero project. The film is scheduled to begin production in the second half of 2027.",
-   "category": "Upcoming Films",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/scoop-sajid-nadiadwala-teams-up-with-r-balki-for-an-ambitious-superhero-saga-eyes-aamir-khan-to-play-the-superhero/",
-   "srcTitle": "SCOOP: Sajid Nadiadwala teams up with R Balki for an ambitious superhero saga; eyes Aamir Khan to play the superhero",
-   "ts": 1797940818000
-  },
-  {
-   "id": "nuap6k2",
-   "headline": "King targets over 15,000 shows across India",
-   "summary": "Shah Rukh Khan's King, directed by Siddharth Anand, is set for wide theatrical release. The film aims to secure extensive screen count in Indian cinemas.",
-   "category": "Box Office",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/scoop-shah-rukh-khans-king-set-to-dominate-avengers-doomsday-in-showcasing-battle-in-india-targets-15000-plus-shows/",
-   "srcTitle": "SCOOP: Shah Rukh Khan's King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows",
-   "ts": 1797938742000
-  },
-  {
-   "id": "n4y6flc",
-   "headline": "Signal: Part 2 shares new stills ahead of upcoming episode",
-   "summary": "The second season of the Korean drama Signal features Kim Hye Soo and Lee Je Hoon. New stills have been released as the show continues.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1899417wpp/watch-kim-hye-soo-is-left-severely-injured-as-lee-je-hoon-desperately-tries-to-reach-someone-in-signal-part-2",
-   "srcTitle": "Watch: Kim Hye Soo Is Left Severely Injured As Lee Je Hoon Desperately Tries To Reach Someone In “Signal: Part 2”",
-   "ts": 1797930507000
-  },
-  {
-   "id": "n1gx97pf",
-   "headline": "The Paradise director opens up on film's box office performance",
-   "summary": "Director Srikanth Odela has spoken about Nani's film The Paradise for the first time following its box office results.",
-   "category": "Box Office",
-   "source": "Filmibeat Telugu",
-   "link": "https://www.filmibeat.com/telugu/news/2026/srikanth-odela-breaks-silence-on-nanis-the-paradise-debacle-im-in-a-very-low-phase-542001.html",
-   "srcTitle": "Srikanth Odela Breaks Silence On Nani's The Paradise Debacle: I'm In A Very Low Phase",
-   "ts": 1797929469000
-  },
-  {
-   "id": "nqctgon",
-   "headline": "Avengers: Doomsday records strong advance bookings for Day 6",
-   "summary": "Avengers: Doomsday crossed the 10 crore mark in pre-sales for its sixth day. The film continues strong advance bookings in India.",
-   "category": "Box Office",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-6-advance-booking-prediction-another-double-digit-day-but-10th-spot-on-biggest-1st-tuesday-list-is-tricky/",
-   "srcTitle": "Avengers: Doomsday India Box Office Day 6 Advance Booking & Prediction: Another Double-Digit Day, But 10th Spot On Biggest 1st Tuesday List Is Tricky!",
-   "ts": 1797929230000
-  },
-  {
-   "id": "n1j5v1ch",
-   "headline": "Crash 2 prepares for final episode with investigation team",
-   "summary": "The Korean drama Crash 2 nears its finale with Lee Min Ki, Kwak Sun Young, and Heo Sung Tae. The second installment focuses on traffic crime investigations.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1899408wpp/lee-min-ki-kwak-sun-young-and-heo-sung-tae-brace-for-their-final-investigation-in-crash-2-finale",
-   "srcTitle": "Lee Min Ki, Kwak Sun Young, And Heo Sung Tae Brace For Their Final Investigation In “Crash 2” Finale",
-   "ts": 1797928565000
-  },
-  {
-   "id": "n14gjs2",
-   "headline": "Avengers: Doomsday surpasses 977 million dollars globally",
-   "summary": "Avengers: Doomsday has crossed the 977 million dollar mark in worldwide box office collections. The Marvel film released globally on December 18.",
-   "category": "Box Office",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-worldwide-box-office-collection-marvel-film-races-past-historic-977-million-global-leaves-dune-part-three-in-the-dust-101797921310111.html",
-   "srcTitle": "Avengers Doomsday worldwide box office collection: Marvel film races past historic $977 million global, leaves Dune Part Three in the dust",
-   "ts": 1797928053000
-  },
-  {
-   "id": "nu0zd0h",
-   "headline": "Disney+ and Hulu preview seven Korean titles for 2027",
-   "summary": "Disney+ and Hulu unveiled first looks at Korean content arriving in 2027, including Lee Byung-hun's The Americans reimagining and Park Seo-joon's Born Guilty.",
-   "category": "Streaming & TV",
-   "source": "Variety",
-   "link": "https://variety.com/2026/tv/news/lee-byung-hun-the-koreans-first-look-disney-hulu-1236982339/",
-   "srcTitle": "Lee Byung-hun's 'The Americans' Reimagining 'The Koreans,' Park Seo-joon's 'Born Guilty' Get First Looks From Disney+ and Hulu",
-   "ts": 1797927509000
-  },
-  {
-   "id": "nlojzh5",
-   "headline": "Avengers: Doomsday surpasses Endgame's first Monday in India",
-   "summary": "Avengers: Doomsday experienced a 74% drop on its first Monday in India but still outperformed Avengers: Endgame's opening day collections.",
-   "category": "Box Office",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-5-crashes-74-from-sunday-yet-surpasses-avengers-endgame-on-its-first-monday/",
-   "srcTitle": "Avengers: Doomsday India Box Office Day 5: Crashes 74% From Sunday, Yet Surpasses Avengers: Endgame On Its First Monday!",
-   "ts": 1797927290000
-  },
-  {
-   "id": "nqh6xg2",
-   "headline": "D Awards 2027 announces first presenter lineup",
-   "summary": "D Awards 2027 revealed its initial group of presenters including Park Ji Hoon, Kim Hye Jun, and several other entertainment personalities.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1899378wpp/d-awards-2027-announces-1st-presenter-lineup",
-   "srcTitle": "D Awards 2027 Announces 1st Presenter Lineup",
-   "ts": 1797926169000
-  },
-  {
-   "id": "nfsglc",
-   "headline": "Nandamuri Balakrishna's Dada nears 5 crore in advance bookings",
-   "summary": "Nandamuri Balakrishna's film Dada approaches 5 crore in worldwide opening day pre-sales. The film releases December 24.",
-   "category": "Box Office",
-   "source": "Filmibeat Telugu",
-   "link": "https://www.filmibeat.com/telugu/news/2026/dada-advance-booking-nandamuri-balakrishna-film-nears-5-crore-worldwide-in-pre-sales-541987.html",
-   "srcTitle": "Dada Advance Booking: Nandamuri Balakrishna's Film Nears ₹5 Crore Worldwide In Pre-Sales",
-   "ts": 1797924296000
-  },
-  {
-   "id": "n155i0up",
-   "headline": "Cinematographer discusses shooting King with Shah Rukh Khan",
-   "summary": "Cinematographer Satchith Paulose shared insights on filming King, working with director Siddharth Anand on action sequences, and collaborating with Shah Rukh Khan.",
-   "category": "Bollywood",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/entertainment/movies/shooting-shah-rukh-khan-in-action-king-cinematographer-satchith-paulose-on-the-superstars-technical-finesse/article71840526.ece",
-   "srcTitle": "“Shah Rukh Khan shot ‘King’ despite injury”: Cinematographer Satchith Paulose opens up on the film",
-   "ts": 1797920713000
-  },
-  {
-   "id": "n100il34",
-   "headline": "Taapsee Pannu and Sakshi Tanwar star in Prime Video's Baawri",
-   "summary": "Taapsee Pannu and Sakshi Tanwar headline the crime drama Baawri for Prime Video, arriving January 8. The film follows mismatched cops investigating deaths in rural Rajasthan.",
-   "category": "Streaming & TV",
-   "source": "Variety",
-   "link": "https://variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181/",
-   "srcTitle": "Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama 'Baawri' (EXCLUSIVE)",
-   "ts": 1797920640000
-  },
-  {
-   "id": "n1y02amt",
-   "headline": "David Corenswet teases Man of Tomorrow Superman sequel",
-   "summary": "David Corenswet discussed the forthcoming Superman sequel Man of Tomorrow and how it will deepen the rivalry between Clark Kent and Lex Luthor.",
-   "category": "Upcoming Films",
-   "source": "Variety Film",
-   "link": "https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294/",
-   "srcTitle": "David Corenswet Says ‘Man of Tomorrow’ Will 'Develop' Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not So Different’",
-   "ts": 1797919150000
-  },
-  {
-   "id": "ncmcvyb",
-   "headline": "King advance bookings cross 38 crore with over 10 lakh tickets",
-   "summary": "Shah Rukh Khan's King has accumulated 38 crore in Indian advance bookings with more than 10 lakh tickets sold on Day 1.",
-   "category": "Box Office",
-   "source": "Filmibeat Bollywood",
-   "link": "https://www.filmibeat.com/bollywood/box-office/2026/king-advance-booking-day-1-srk-s-film-eyes-to-beat-dunki-but-jawan-pathan-is-still-far-fetched-dream-541973.html",
-   "srcTitle": "King Advance Booking Day 1: SRK’s Film Eyes To Beat Dunki But Jawan, Pathan Is Still A Far Fetched Dream",
-   "ts": 1797917318000
-  },
-  {
-   "id": "n1ysvt0b",
-   "headline": "Liam Neeson says Taken 4 unlikely due to exhausted storyline",
-   "summary": "Liam Neeson stated another Taken film is unlikely because the central plot has run its course, unless it involves his character's grandchild.",
-   "category": "Upcoming Films",
-   "source": "Variety Film",
-   "link": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
-   "srcTitle": "Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped",
-   "ts": 1797917058000
-  },
-  {
-   "id": "ngftj5z",
-   "headline": "Love Bite nears 11 crore India net with 53% Monday drop",
-   "summary": "Santhanam's Love Bite collected 10.50 crore India net across four days, recording a 53.2% decline on its opening Monday.",
-   "category": "Box Office",
-   "source": "Filmibeat Tamil",
-   "link": "https://www.filmibeat.com/tamil/news/2026/love-bite-box-office-collection-day-4-santhanams-film-sees-53-percent-drop-nears-11-crore-india-net-541967.html",
-   "srcTitle": "Love Bite Box Office Collection Day 4: Santhanam's Film Sees 53% Drop, Nears ₹11 Crore India Net",
-   "ts": 1797916775000
-  },
-  {
-   "id": "n1a8skex",
-   "headline": "Jamie Dornan discusses filming Lord of the Rings prequel",
-   "summary": "Jamie Dornan, starring as Aragorn in Lord of the Rings: The Hunt for Gollum, opened up about his experience filming and meeting Ian McKellen on set.",
-   "category": "Upcoming Films",
-   "source": "Variety Film",
-   "link": "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
-   "srcTitle": "Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’",
-   "ts": 1797914023000
-  },
-  {
-   "id": "n1v5f0yg",
-   "headline": "Avengers: Doomsday surpasses Endgame lifetime in India",
-   "summary": "Avengers: Doomsday crossed 378 crore net in India by Day 5, surpassing the lifetime collection of Avengers: Endgame.",
-   "category": "Box Office",
-   "source": "Filmibeat Bollywood",
-   "link": "https://www.filmibeat.com/bollywood/box-office/2026/avengers-doomsday-bo-day-5-dr-doom-beats-endgame-lifetime-collection-will-it-touch-400cr-before-king-541963.html",
-   "srcTitle": "Avengers Doomsday BO Day 5: Dr Doom Beats Endgame Lifetime Number; Will It Touch 400cr Before King Releases?",
-   "ts": 1797912828000
-  },
-  {
-   "id": "nqm8yuf",
-   "headline": "Liam Neeson on Taken franchise future and exhausted storyline",
-   "summary": "Liam Neeson indicated the Taken franchise may have no future as storylines have been exhausted. He expressed skepticism about further installments.",
-   "category": "Upcoming Films",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318/",
-   "srcTitle": "Liam Neeson On Future Of 'Taken' Franchise As He Finds Storyline Is \"Exhausted\"",
-   "ts": 1797911481000
-  },
-  {
-   "id": "n177yjcf",
-   "headline": "David Corenswet on Man of Tomorrow and Superman sequel",
-   "summary": "David Corenswet praised the Superman sequel Man of Tomorrow releasing in 2027. He teased how the film will explore a deeper relationship with Lex Luthor.",
-   "category": "Upcoming Films",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/",
-   "srcTitle": "David Corenswet On Why He Thinks 'Superman' Sequel Is Better & How 'Man Of Tomorrow' Will Explore \"Deeper\" Relationship With Lex Luthor",
-   "ts": 1797909044000
-  },
-  {
-   "id": "n17h00p1",
-   "headline": "Tom Holland recalls horrendous edits to Spider-Man film",
-   "summary": "Tom Holland discussed the editing process for Spider-Man: Brand New Day, describing significant cuts made after audience test screenings.",
-   "category": "Upcoming Films",
-   "source": "Deadline Film",
-   "link": "https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288/",
-   "srcTitle": "Tom Holland Recalls \"Horrendous\" 'Spider-Man: Brand New Day' Edit After First Audience Test Screening",
-   "ts": 1797905407000
   }
  ]
 }
