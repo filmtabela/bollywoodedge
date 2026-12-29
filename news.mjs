@@ -188,8 +188,29 @@ function timeAgo(ts, now = Date.now()) {
 
 const FONTS = `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">`;
 
+// Weekly box office scoreboard. Filled once a week into news/boxoffice.json; hidden after 8 days.
+function scoreboard(now = Date.now()) {
+  let d;
+  try { d = JSON.parse(fs.readFileSync(path.join(ROOT, "news", "boxoffice.json"), "utf8")); } catch { return ""; }
+  const age = now - Date.parse(d.updated);
+  if (!d.films?.length || !(age < 8 * 86400000)) return "";
+  const [a, b] = CAT_STYLE["Box Office"];
+  const rows = d.films.slice(0, 5).map((f) => `      <li style="margin-bottom:14px"><strong>${esc(f.title)}</strong><br>${esc(f.collected)}<br><span style="opacity:.85;font-size:14px">${esc(f.status)} &middot; <a href="${esc(f.link)}" target="_blank" rel="nofollow noopener noreferrer" style="color:#fff">${esc(f.source)}</a></span></li>`).join("\n");
+  return `<article class="card" id="scoreboard" data-cat="Box Office" style="--a:${a};--b:${b}">
+  <div class="card-inner">
+    <div class="meta"><span class="chip">Box Office</span><span>Weekly scoreboard</span></div>
+    <h2>${esc(d.heading)}</h2>
+    <ol style="padding-left:20px;line-height:1.5">
+${rows}
+    </ol>
+    <div class="src">Figures are trade estimates reported by the sources named and may be revised.</div>
+  </div>
+</article>`;
+}
+
 function buildPage(items, updated) {
-  const used = [...new Set(items.map((i) => i.category))].filter((c) => CATEGORIES.includes(c));
+  const board = scoreboard();
+  const used = [...new Set([...(board ? ["Box Office"] : []), ...items.map((i) => i.category)])].filter((c) => CATEGORIES.includes(c));
   const cats = CATEGORIES.filter((c) => used.includes(c));
   const now = Date.now();
   const cards = items.map((it) => {
@@ -289,6 +310,7 @@ ${cats.map((c) => `  <button class="tab" data-cat="${esc(c)}">${esc(c)}</button>
 </div></div>
 <div class="intro"><h1>Entertainment in Shorts</h1><p>Bollywood, Hollywood, OTT, music and box office. Updated ${esc(new Date(updated).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }))} IST.</p></div>
 <main class="feed" id="feed">
+${board}
 ${cards || '<div class="empty">New stories are on the way. Check back soon.</div>'}
 </main>
 <div class="foot">Summaries are written by BollywoodEdge from publicly available headlines. All credit to the original publishers; every card links to the full story. <a href="/privacy.html">Privacy</a></div>
