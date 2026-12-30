@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-29T16:16:46.624Z",
+ "updated": "2026-12-30T09:42:38.466Z",
  "items": [
+  {
+   "id": "n1g71y4a",
+   "headline": "Kim Ji Hun and Yewon's first meeting teased in romantic comedy Hometown Amor",
+   "summary": "The upcoming Korean drama Hometown Amor features Kim Ji Hun as a debt collection lawyer who inherits a countryside building. The series is a romantic comedy centered on his character's interactions with other leads.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1901585wpp/yewon-boldly-flirts-with-kim-ji-hun-after-falling-for-him-at-first-sight-in-hometown-amor",
+   "srcTitle": "Yewon Boldly Flirts With Kim Ji Hun After Falling For Him At First Sight In “Hometown Amor”",
+   "ts": 1798622669000
+  },
+  {
+   "id": "nnx7x58",
+   "headline": "Andrew Garfield hosts special screening of Artificial for OpenAI employees",
+   "summary": "Andrew Garfield organized a private screening of the film Artificial exclusively for OpenAI employees. The event brings together the Hollywood actor and the AI technology company.",
+   "category": "Hollywood",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/hollywood/andrew-garfield-invites-openai-employees-for-a-special-screening-of-artificial-101798621333347.html",
+   "srcTitle": "Andrew Garfield invites OpenAI employees for a special screening of 'Artificial'",
+   "ts": 1798621332000
+  },
+  {
+   "id": "n1qixudw",
+   "headline": "King enters 200 crore club on day 6, surpasses Housefull 4",
+   "summary": "Shah Rukh Khan's King has crossed the 200 crore net collection mark in India by its sixth day. The film is nearing entry into the all-time top 50 highest-grossing Hindi cinema films.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/king-box-office-day-6-surpasses-housefull-4-only-90-lakh-away-from-entering-the-all-time-top-50-highest-grossing-films-of-hindi-cinema/",
+   "srcTitle": "King Box Office Day 6: Surpasses Housefull 4 - Only 90 Lakh Away From Entering The All-Time Top 50 Highest-Grossing Films Of Hindi Cinema!",
+   "ts": 1798620574000
+  },
+  {
+   "id": "ndv2lk1",
+   "headline": "Werwulf denied certification by CBFC, cannot release theatrically in India",
+   "summary": "The Hollywood horror film Werwulf has been refused certification by the Central Board of Film Certification for Indian theatrical release. The film was originally scheduled for a January 1 release.",
+   "category": "Upcoming Films",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/shocking-cbfc-finds-werwulf-not-suitable-for-viewing-in-india-the-inside-story-behind-the-outright-refusal-to-certify-robert-eggers-horror-film/",
+   "srcTitle": "SHOCKING: CBFC finds Werwulf ‘not suitable for viewing in India’; the INSIDE STORY behind the outright refusal to certify Robert Eggers’ horror film",
+   "ts": 1798620510000
+  },
+  {
+   "id": "n113g1wx",
+   "headline": "SBS announces 2027 K-drama lineup featuring Excitatio and other series",
+   "summary": "South Korean broadcaster SBS revealed its lineup of dramas coming in 2027. The slate includes Excitatio, starring Lee Jun Hyuk and Oh Ye Ju, premiering January 15.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1901521wpp/sbs-unveils-2027-drama-lineup",
+   "srcTitle": "SBS Unveils 2027 Drama Lineup",
+   "ts": 1798620043000
+  },
+  {
+   "id": "nrzyeio",
+   "headline": "Dune: Part Three confirmed for China release on December 31 as planned",
+   "summary": "Dune: Part Three will open in mainland China on its scheduled date of December 31. The release proceeds despite earlier uncertainty surrounding advance screenings and the Beijing premiere.",
+   "category": "Hollywood",
+   "source": "Variety",
+   "link": "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
+   "srcTitle": "'Dune: Part Three' to Open in China on Schedule Despite Dalai Lama Row",
+   "ts": 1798619548000
+  },
+  {
+   "id": "n13w801k",
+   "headline": "Golmaal 5 to release in IMAX format across India",
+   "summary": "Ajith Devgn's Golmaal 5 has been filmed for IMAX release, marking his sixth IMAX project. The film is scheduled to release with the IMAX branding confirmed through promotional materials.",
+   "category": "Upcoming Films",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/breaking-golmaal-5-to-be-ajay-devgns-sixth-imax-release-gets-the-opportunity-that-even-avengers-doomsday-missed/",
+   "srcTitle": "BREAKING: Golmaal 5 to be Ajay Devgn’s SIXTH IMAX release; gets the opportunity that even Avengers: Doomsday missed",
+   "ts": 1798616851000
+  },
+  {
+   "id": "n7v2f5r",
+   "headline": "Spirit pre-teaser receives UA 13+ certificate from CBFC",
+   "summary": "Prabhas's upcoming film Spirit, directed by Sandeep Reddy Vanga, has received a UA 13+ certificate for its three-minute pre-teaser. A January 1, 2027 release is reportedly being considered.",
+   "category": "Upcoming Films",
+   "source": "Filmibeat Telugu",
+   "link": "https://www.filmibeat.com/telugu/news/2026/spirit-pre-teaser-is-sandeep-reddy-vanga-planning-a-big-new-year-surprise-for-prabhas-fans-542693.html",
+   "srcTitle": "Spirit Pre-Teaser: Is Sandeep Reddy Vanga Planning A Big New Year Surprise For Prabhas Fans?",
+   "ts": 1798615912000
+  },
+  {
+   "id": "n1q3zb72",
+   "headline": "Ajith Kumar's racing documentary Gladiators joins Pongal releases",
+   "summary": "Gladiators, a racing documentary featuring Ajith Kumar, is heading to theatrical release during Pongal season. Directed by filmmaker Vijay and produced by Ajith's wife Shalini, it competes with other festive releases.",
+   "category": "Regional Cinema",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/gladiators-trailer-ajith-kumar-racing-documentary-director-vijay-shalini-pongal-release/article71871622.ece",
+   "srcTitle": "‘Gladiators’ trailer: Ajith Kumar’s documentary on racing joins Pongal race",
+   "ts": 1798615429000
+  },
+  {
+   "id": "n1huata5",
+   "headline": "Dada collects ₹98 lakh on day 6, worldwide gross reaches ₹36.30 crore",
+   "summary": "Nandamuri Balakrishna's Dada collected ₹98 lakh on Tuesday with an 18% drop from the previous day. The film's worldwide gross has reached ₹36.30 crore.",
+   "category": "Box Office",
+   "source": "Filmibeat Telugu",
+   "link": "https://www.filmibeat.com/telugu/news/2026/dada-box-office-collection-day-6-nandamuri-balakrishna-film-sees-18-drop-earns-under-1-crore-542675.html",
+   "srcTitle": "Dada Box Office Collection Day 6: Nandamuri Balakrishna's Film Sees 18% Drop, Earns Under ₹1 Crore",
+   "ts": 1798609374000
+  },
+  {
+   "id": "nxulre",
+   "headline": "Marvel Studios developing canon map database for MCU screenwriters",
+   "summary": "Marvel Studios is creating a comprehensive database to help screenwriters track characters, plot points, and storylines across the 39-film MCU franchise. The tool enables writers to access and reference all franchise details.",
+   "category": "Upcoming Films",
+   "source": "Variety Film",
+   "link": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/",
+   "srcTitle": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
+   "ts": 1798601728000
+  },
+  {
+   "id": "n13czvh4",
+   "headline": "Irandu Vaanam nears ₹55 crore worldwide after day 5 collection",
+   "summary": "Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju, collected ₹12.10 crore on day 5, bringing the film's worldwide total to ₹54 crore. The film continues its theatrical run.",
+   "category": "Box Office",
+   "source": "Filmibeat Tamil",
+   "link": "https://www.filmibeat.com/tamil/news/2026/irandu-vaanam-box-office-collection-day-5-vishnu-vishal-mamitha-baiju-film-nears-55-crore-worldwide-542665.html",
+   "srcTitle": "Irandu Vaanam Box Office Collection Day 5: Vishnu Vishal And Mamitha Baiju's Film Nears ₹55 Crore Worldwide",
+   "ts": 1798599250000
+  },
+  {
+   "id": "n18agemi",
+   "headline": "Video game adaptations in development for film and TV through 2027",
+   "summary": "Following the success of Mario, Sonic, and other video game adaptations, studios are developing new projects based on popular gaming franchises for film and television. Multiple adaptations are in various stages of production.",
+   "category": "Upcoming Films",
+   "source": "Deadline Film",
+   "link": "https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/",
+   "srcTitle": "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
+   "ts": 1798587900000
+  },
   {
    "id": "n1h3c39w",
    "headline": "King releases new trailer showcasing Shah Rukh Khan and Suhana Khan",
@@ -1870,136 +2000,6 @@
    "link": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-6-knocks-down-avatar-the-way-of-water-becomes-hollywoods-2nd-highest-grossing-film/",
    "srcTitle": "Avengers: Doomsday India Box Office Day 6: Knocks Down Avatar: The Way Of Water, Becomes Hollywood's 2nd Highest-Grossing Film",
    "ts": 1798016259000
-  },
-  {
-   "id": "nz06nza",
-   "headline": "Shraddha Kapoor crosses 2000 crore career milestone with 65% success ratio",
-   "summary": "The actress has achieved a 2000 crore career collection milestone with over 1000 crore profit. Her latest success brings her total successful films to 13.",
-   "category": "Box Office",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/box-office-shraddha-kapoor-hits-2000-crore-milestone-in-her-career-with-1000-crore-profit-65-success-ratio-decoding-her-roi-journey/",
-   "srcTitle": "Box Office: Shraddha Kapoor Hits 2000 Crore Milestone In Her Career With 1000 Crore Profit & 65% Success Ratio - Decoding Her ROI Journey!",
-   "ts": 1798015898000
-  },
-  {
-   "id": "ny794ej",
-   "headline": "Kim Seon Ho in talks to star in noir drama Gamblers",
-   "summary": "The Korean actor has received an offer to star in the upcoming noir drama. His agency has confirmed he is currently considering the project.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1899881wpp/kim-seon-ho-in-talks-to-star-in-new-noir-drama",
-   "srcTitle": "Kim Seon Ho In Talks To Star In New Noir Drama",
-   "ts": 1798015845000
-  },
-  {
-   "id": "n15fgai4",
-   "headline": "Dada enters top 5 Telugu premieres of 2026 in North America advance sales",
-   "summary": "Nandamuri Balakrishna's film has ranked among the top five Telugu premieres at the North American box office. It surpassed the advance collections of Irumudi.",
-   "category": "Box Office",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/dada-north-america-advance-box-office-nandamuri-balakrishna-beats-irumudi-enters-top-5-telugu-premieres-of-2026/",
-   "srcTitle": "Dada North America Advance Box Office: Nandamuri Balakrishna Beats Irumudi, Enters Top 5 Telugu Premieres Of 2026!",
-   "ts": 1798015105000
-  },
-  {
-   "id": "noerfsj",
-   "headline": "G.O.A.T may release on Netflix on January 1, 2027; OTT date unconfirmed",
-   "summary": "Sudigali Sudheer's G.O.A.T is reportedly being considered for a Netflix premiere on January 1, 2027. However, the streaming platform and release date have not been officially confirmed.",
-   "category": "Streaming & TV",
-   "source": "Filmibeat Telugu",
-   "link": "https://www.filmibeat.com/telugu/news/2026/goat-ott-release-date-update-when-where-to-watch-sudigali-sudheer-divya-bharathi-film-online-542099.html",
-   "srcTitle": "GOAT OTT Release Date Update: When And Where To Watch Sudigali Sudheer And Divya Bharathi's Film Online",
-   "ts": 1798015033000
-  },
-  {
-   "id": "nggjeft",
-   "headline": "Kim Do Hoon discusses his role in upcoming drama Retired Personnel Management",
-   "summary": "The Korean actor has shared insights about his character in the upcoming spy thriller. The drama follows a former NIS agent and his former field agent colleague.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1899766wpp/kim-do-hoon-talks-about-his-character-in-retired-personnel-management-why-he-chose-the-drama-and-more",
-   "srcTitle": "Kim Do Hoon Talks About His Character In “Retired Personnel Management,” Why He Chose The Drama, And More",
-   "ts": 1798014405000
-  },
-  {
-   "id": "nk2ma5o",
-   "headline": "Govinda confirmed for Alliance Season 2 on Prime Video with January 14 premiere",
-   "summary": "Prime Video has officially announced Bollywood star Govinda as a contestant for the second season of its daily Indian reality series. The new season will premiere on January 14.",
-   "category": "Streaming & TV",
-   "source": "Variety",
-   "link": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/",
-   "srcTitle": "Bollywood Star Govinda Confirmed for 'Alliance' Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
-   "ts": 1798013819000
-  },
-  {
-   "id": "nwfg00q",
-   "headline": "Beparwah poster reveals Ahaan Panday's battle-worn look in romantic action-drama",
-   "summary": "Yash Raj Films has unveiled a new poster of actor Ahaan Panday from the upcoming romantic action-drama. The visual showcases his intense appearance with a focus on his battle-worn appearance.",
-   "category": "Upcoming Films",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/ahaan-pandays-intense-bloodied-look-takes-centre-stage-in-new-beparwah-poster/",
-   "srcTitle": "Ahaan Panday's intense, bloodied look takes centre stage in new Beparwah poster",
-   "ts": 1798013766000
-  },
-  {
-   "id": "n3vjqcp",
-   "headline": "Ode to My Father 2 confirms release date with new poster",
-   "summary": "The sequel to the 2014 hit film has announced its premiere date and released a new poster. The film follows a father who works at a traditional market and clashes with his youngest son.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1899861wpp/ode-to-my-father-2-confirms-premiere-date-with-heartwarming-new-poster",
-   "srcTitle": "“Ode To My Father 2” Confirms Premiere Date With Heartwarming New Poster",
-   "ts": 1798013406000
-  },
-  {
-   "id": "n1p7axma",
-   "headline": "Priyanka Chopra plays board games with Jonas family during Christmas celebration",
-   "summary": "Joe Jonas posted a playful video featuring his brothers and sister-in-law Priyanka Chopra enjoying a board game together. The Jonas family marked the festive season with the lighthearted moment.",
-   "category": "Celebrity",
-   "source": "Hindustan Times",
-   "link": "https://www.hindustantimes.com/entertainment/hollywood/priyanka-chopra-hilariously-wrestles-brother-in-law-frankie-as-jonas-family-christmas-board-game-takes-a-playful-turn-joe-jonas-nick-jonas-101798009818913.html",
-   "srcTitle": "Priyanka Chopra hilariously wrestles brother-in-law Frankie as Jonas family's Christmas board game takes a playful turn",
-   "ts": 1798012596000
-  },
-  {
-   "id": "njlrtge",
-   "headline": "Silaa teaser shows Harshvardhan Rane transitioning from romance to revenge",
-   "summary": "The upcoming film's teaser has been released, showcasing the lead actor's character arc. The footage hints at a romantic storyline that evolves into a revenge narrative.",
-   "category": "Upcoming Films",
-   "source": "Indian Express",
-   "link": "https://indianexpress.com/article/entertainment/bollywood/silaa-teaser-harshvardhan-rane-goes-from-romance-to-revenge-watch-11017597/",
-   "srcTitle": "Silaa teaser: Harshvardhan Rane goes from romance to revenge. Watch",
-   "ts": 1798011804000
-  },
-  {
-   "id": "nqr4vlx",
-   "headline": "Avengers Doomsday crosses Rs 400 crore in India as King approaches release",
-   "summary": "The Marvel film has earned Rs 400 crore at the Indian box office on day 6. Shah Rukh Khan's King is nearing its theatrical release.",
-   "category": "Box Office",
-   "source": "Indian Express",
-   "link": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-6-rs-400-crore-11017643/",
-   "srcTitle": "Avengers Doomsday box office day 6: MCU film earns Rs 400 cr in India as Shah Rukh's King approaches",
-   "ts": 1798011154000
-  },
-  {
-   "id": "n1aqt0lp",
-   "headline": "The Pitt Season 3 trailer features Noah Wyle returning to medical drama",
-   "summary": "The medical drama series has released its season 3 trailer with Noah Wyle returning after a sabbatical. The cast also includes Stephen Chang, Barry Clifton, and other ensemble members.",
-   "category": "Streaming & TV",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/entertainment/movies/the-pitt-season-3-trailer-noah-wyle-returns-to-chaotic-er-shift-after-sabbatical-in-medical-drama/article71847912.ece",
-   "srcTitle": "‘The Pitt’ Season 3 trailer: Noah Wyle returns to chaotic ER shift after sabbatical in medical drama",
-   "ts": 1798007271000
-  },
-  {
-   "id": "n1e0ibg9",
-   "headline": "Russell Crowe stars in Netflix thriller Unabomber with dark 100-minute runtime",
-   "summary": "The actor plays Henry Murray in Netflix's Unabomber, a character instrumental in Ted Kaczynski's development. The thriller offers a distinct departure from Crowe's previous roles.",
-   "category": "Streaming & TV",
-   "source": "Collider",
-   "link": "https://collider.com/russell-crowe-netflix-unabomber-unlike-gladiator-a-beautiful-mind/",
-   "srcTitle": "Russell Crowe’s Dark 100-Minute Netflix Thriller Is Unlike Anything in ‘Gladiator’ or ‘A Beautiful Mind’",
-   "ts": 1798004052000
   }
  ]
 }
