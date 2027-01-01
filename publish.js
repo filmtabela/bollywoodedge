@@ -936,6 +936,7 @@ ${REDESIGN_CSS}
   <p style="margin-top:16px;font-size:12px;">As an Amazon Associate, BollywoodEdge earns from qualifying purchases.<br>Associate ID: <strong>${TAG}</strong></p>
   <p style="margin-top:12px;font-size:12px;">Copyright ${new Date().getFullYear()} BollywoodEdge</p>
 </footer>
+<script id="cy">(function(){var y=Math.max(2027,new Date().getFullYear()),w=document.createTreeWalker(document.body,4),n;while(n=w.nextNode())if(n.parentElement.closest('footer,[class*="foot"]'))n.nodeValue=n.nodeValue.replace(/(©|Copyright)( *)20[0-9][0-9]/,function(m,a,b){return a+b+y})})()</script>
 <script src="/newsletter.js" defer></script>
 <script src="/totop.js" defer></script>
 </body>
@@ -1089,6 +1090,7 @@ ${REDESIGN_CSS}
   <p style="margin-top:16px;font-size:12px;">As an Amazon Associate, BollywoodEdge earns from qualifying purchases.</p>
   <p style="margin-top:12px;font-size:12px;">Copyright ${new Date().getFullYear()} BollywoodEdge</p>
 </footer>
+<script id="cy">(function(){var y=Math.max(2027,new Date().getFullYear()),w=document.createTreeWalker(document.body,4),n;while(n=w.nextNode())if(n.parentElement.closest('footer,[class*="foot"]'))n.nodeValue=n.nodeValue.replace(/(©|Copyright)( *)20[0-9][0-9]/,function(m,a,b){return a+b+y})})()</script>
 <script src="/newsletter.js" defer></script>
 <script src="/totop.js" defer></script>
 </body>
@@ -1426,6 +1428,7 @@ ${REDESIGN_CSS}
   <p style="margin-top:16px;font-size:12px;">As an Amazon Associate, BollywoodEdge earns from qualifying purchases made through links on this site.<br>Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.<br><br>Associate IDs: <strong>bollywooded0f-21</strong> (Amazon.in) · <strong>bollywoodedge-20</strong> (Amazon.com)</p>
   <p style="margin-top:12px;font-size:12px;">© ${new Date().getFullYear()} BollywoodEdge</p>
 </footer>
+<script id="cy">(function(){var y=Math.max(2027,new Date().getFullYear()),w=document.createTreeWalker(document.body,4),n;while(n=w.nextNode())if(n.parentElement.closest('footer,[class*="foot"]'))n.nodeValue=n.nodeValue.replace(/(©|Copyright)( *)20[0-9][0-9]/,function(m,a,b){return a+b+y})})()</script>
 <script>
 const catBtns = document.querySelectorAll('.cat-btn');
 const sections = document.querySelectorAll('[id]');
