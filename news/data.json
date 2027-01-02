@@ -1,6 +1,266 @@
 {
- "updated": "2027-01-01T10:02:17.871Z",
+ "updated": "2027-01-02T09:28:59.723Z",
  "items": [
+  {
+   "id": "n1weoox",
+   "headline": "Taylor Sheridan's Yellowstone rejected by HBO after purchase",
+   "summary": "Taylor Sheridan has revealed why Yellowstone ended up on Paramount+ despite HBO having already acquired the series. The creator explained the circumstances behind the network change.",
+   "category": "Streaming & TV",
+   "source": "Collider",
+   "link": "https://collider.com/taylor-sheridan-comments-hbo-passed-on-yellowstone/",
+   "srcTitle": "Taylor Sheridan’s ‘Yellowstone’ Was Rejected by HBO After It Was Purchased",
+   "ts": 1798881618000
+  },
+  {
+   "id": "nb2vihq",
+   "headline": "Khosla Ka Ghosla 2 release date moved forward to February 12",
+   "summary": "Khosla Ka Ghosla 2 will now arrive in cinemas on February 12, 2027, moving up from its original March 5 release date. The sequel brings back the beloved Khosla family.",
+   "category": "Upcoming Films",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/khosla-ka-ghosla-2-to-arrive-sooner-in-cinemas-on-february-12-2027/",
+   "srcTitle": "Khosla Ka Ghosla 2 to arrive sooner in cinemas on February 12, 2027",
+   "ts": 1798880904000
+  },
+  {
+   "id": "n86h8u5",
+   "headline": "Han Hyo Joo caught between rivals in MBC's On Your Ground",
+   "summary": "In MBC's new romance drama On Your Ground, Han Hyo Joo becomes the centre of a rivalry between a former baseball player and a lawyer-turned-agent. The love triangle drives the central conflict of the series.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1902302wpp/gong-myoung-and-sung-joon-face-off-over-han-hyo-joo-in-on-your-ground",
+   "srcTitle": "Gong Myoung And Sung Joon Face Off Over Han Hyo Joo In \"On Your Ground\"",
+   "ts": 1798880613000
+  },
+  {
+   "id": "nsrm2ln",
+   "headline": "Liam Neeson suggests Taken franchise may be exhausted",
+   "summary": "Liam Neeson has indicated that the story possibilities for the Taken franchise may be depleted, making a fourth film unlikely. The actor's comments suggest the action series may have reached its natural end.",
+   "category": "Hollywood",
+   "source": "Collider",
+   "link": "https://collider.com/liam-neeson-taken-4-sequel-fate/",
+   "srcTitle": "Liam Neeson’s (Not) R-Rated Action Franchise Gets a Very Disappointing Update",
+   "ts": 1798880418000
+  },
+  {
+   "id": "n1qknai1",
+   "headline": "Salman Khan sustains injuries during Monster stunt rehearsals",
+   "summary": "Salman Khan suffered injuries including a bruised eye and damaged forehead while rehearsing demanding stunts for the film Monster. He is currently filming the project with director Vamshi Paidipally.",
+   "category": "Bollywood",
+   "source": "Hindustan Times",
+   "link": "https://www.hindustantimes.com/entertainment/bollywood/salman-khan-injured-eye-forehead-rehearsing-heavy-duty-stunts-for-vamshi-paidipally-dil-raju-monster-101798876781788.html",
+   "srcTitle": "Salman Khan bruised eye and injured forehead while rehearsing heavy-duty stunts for Monster, says source",
+   "ts": 1798880078000
+  },
+  {
+   "id": "n1e7pm90",
+   "headline": "Suriya's Government Doctor set for summer 2027 release",
+   "summary": "Suriya's upcoming film Government Doctor will release in summer 2027, produced by Hombale Films. The project could potentially become the biggest opening of the actor's career.",
+   "category": "Upcoming Films",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/government-doctor-box-office-will-suriya-surpass-the-biggest-opening-of-his-career-this-summer-2027-heres-how-much-he-needs-to-earn/",
+   "srcTitle": "Government Doctor Box Office: Will Suriya Surpass The Biggest Opening Of His Career This Summer 2027? Here's How Much He Needs To Earn!",
+   "ts": 1798878306000
+  },
+  {
+   "id": "n1av14bm",
+   "headline": "Suriya reunites with Jai Bhim director for Government Doctor",
+   "summary": "Government Doctor, produced by Hombale Films, reunites Suriya with director TJ Gnanavel following their acclaimed collaboration on Jai Bhim. The film marks their second project together.",
+   "category": "Regional Cinema",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/government-doctor-suriya-tj-gnanavel-suriya-48-hombale-films-kayadu-lohar-sai-abhyankkar/article71882769.ece",
+   "srcTitle": "‘Government Doctor’: Suriya’s next with TJ Gnanavel gets a title",
+   "ts": 1798878045000
+  },
+  {
+   "id": "n1ja40np",
+   "headline": "Naslen leads Dapram Brocode, directorial second film announced",
+   "summary": "Dapram Brocode stars Naslen in the lead role and marks the second directorial feature for Madhu C Narayanan. The director previously helmed the acclaimed film Kumbalangi Nights in 2019.",
+   "category": "Regional Cinema",
+   "source": "The Hindu Cinema",
+   "link": "https://www.thehindu.com/entertainment/movies/dapram-brocode-naslen-madhu-c-narayanan-malayalam-movie-kumbalangi-nights-scene-tamil-movie/article71882924.ece",
+   "srcTitle": "‘Dapram Brocode’: Naslen’s film with Madhu C Narayanan get a title; first look out",
+   "ts": 1798878007000
+  },
+  {
+   "id": "n1uty7ps",
+   "headline": "UK and Ireland box office reaches £1.33 billion in 2026",
+   "summary": "The UK and Ireland box office achieved £1.33 billion in 2026, driven by releases including Spider-Man: Brand New Day, The Odyssey and Avengers: Doomsday. The year ranked as the fourth-best annual total on record.",
+   "category": "Box Office",
+   "source": "Variety",
+   "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+   "srcTitle": "'Spider-Man,' 'The Odyssey' and 'Avengers: Doomsday' Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+   "ts": 1798877288000
+  },
+  {
+   "id": "n16udkzz",
+   "headline": "Ridley Scott's HBO sci-fi epic missing from streaming for years",
+   "summary": "Ridley Scott's ambitious 18-episode science fiction series for HBO has been unavailable on streaming platforms for four years. The visually impressive but critically divisive project was quietly removed.",
+   "category": "Streaming & TV",
+   "source": "Screen Rant",
+   "link": "https://screenrant.com/raised-by-wolves-hbo-max-tv-show-removed-not-streaming/",
+   "srcTitle": "Ridley Scott’s 18-Episode HBO Space Epic Has Been Missing From Streaming For 4 Years",
+   "ts": 1798876821000
+  },
+  {
+   "id": "nk90m07",
+   "headline": "Jang Nara agrees to dinner with Park Hae Jin in Good Partner 2",
+   "summary": "In SBS's Good Partner 2, character dynamics shift as Jang Nara's star lawyer finally accepts an invitation to share a meal with Park Hae Jin. The moment marks a warming between the two leads.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1902281wpp/jang-nara-finally-agrees-to-grab-a-meal-with-park-hae-jin-in-good-partner-2",
+   "srcTitle": "Jang Nara Finally Agrees To Grab A Meal With Park Hae Jin In \"Good Partner 2\"",
+   "ts": 1798876755000
+  },
+  {
+   "id": "n1c6dn9f",
+   "headline": "Kartik Aaryan's Naagzilla postponed from February 12 release",
+   "summary": "Kartik Aaryan's Naagzilla will no longer release on February 12 as previously scheduled. The VFX-heavy film requires additional post-production time despite completing principal photography on schedule.",
+   "category": "Upcoming Films",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/scoop-kartik-aaryan-starrer-naagzilla-postponed-wont-release-on-february-12/",
+   "srcTitle": "SCOOP: Kartik Aaryan-starrer Naagzilla postponed; won’t release on February 12",
+   "ts": 1798876694000
+  },
+  {
+   "id": "n1numrwh",
+   "headline": "King becomes Shah Rukh Khan's third highest-grossing film",
+   "summary": "Shah Rukh Khan's King crossed the 15-crore mark on its second Friday at the Indian box office. The film has now become Khan's third highest-grossing release.",
+   "category": "Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/king-box-office-collection-day-9-becomes-shah-rukh-khans-3rd-highest-grossing-film-in-india/",
+   "srcTitle": "King Box Office Collection Day 9: Becomes Shah Rukh Khan’s 3rd Highest-Grossing Film In India!",
+   "ts": 1798876118000
+  },
+  {
+   "id": "n12wf32j",
+   "headline": "Kim Woo Bin coaches Cha Been through intense training in GIFT",
+   "summary": "In tvN's sports drama GIFT, Kim Woo Bin's character, a former baseball pitching coach with newfound abilities, puts Cha Been through all-night intensive training sessions. The webtoon adaptation focuses on their coaching dynamic.",
+   "category": "World Cinema",
+   "source": "Soompi",
+   "link": "https://www.soompi.com/article/1902273wpp/kim-woo-bin-spends-all-night-training-cha-been-in-gift",
+   "srcTitle": "Kim Woo Bin Spends All Night Training Cha Been In \"GIFT\"",
+   "ts": 1798874573000
+  },
+  {
+   "id": "ne1xheu",
+   "headline": "Millie Bobby Brown Netflix rom-com explores unconventional soulmates",
+   "summary": "Millie Bobby Brown stars in a new Netflix romantic comedy that challenges traditional soulmate concepts. The film examines love, destiny, and compatibility in unexpected ways.",
+   "category": "Streaming & TV",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/hollywood-news/millie-bobby-browns-new-netflix-rom-com-explores-a-fascinating-twist-on-the-soulmate-concept-love-at-first-sight-may-not-be-what-it-seems/",
+   "srcTitle": "Millie Bobby Brown’s New Netflix Rom-Com Explores A Fascinating Twist On The Soulmate Concept - Love At First Sight May Not Be What It Seems!",
+   "ts": 1798874317000
+  },
+  {
+   "id": "nwe878w",
+   "headline": "Rashmika Mandanna's Mysaa earns strong opening day collections",
+   "summary": "Rashmika Mandanna's action-oriented release Mysaa earned 200% more on its opening day compared to her film The Girlfriend. However, the film did not reach the 5-crore milestone on day one.",
+   "category": "Box Office",
+   "source": "Filmibeat Telugu",
+   "link": "https://www.filmibeat.com/telugu/news/2027/mysaa-box-office-day-1-rashmika-s-action-avatar-earns-200-more-than-the-girlfriend-but-fails-to-542957.html",
+   "srcTitle": "Mysaa Box Office Day 1: Rashmika 's Action Avatar Earns 200% More Than The Girlfriend; But Fails To Touch 5 Cr",
+   "ts": 1798874306000
+  },
+  {
+   "id": "n3u4dgh",
+   "headline": "Funke Akindele first with four consecutive ₦1 billion films",
+   "summary": "Funke Akindele has become the first Nollywood filmmaker with four consecutive ₦1 billion releases from 2023 to 2026. Her films include A Tribe Called Judah, Everybody Loves Jenifa, Behind The Scenes, and The Four: No One Fights Alone.",
+   "category": "World Cinema",
+   "source": "BellaNaija Nollywood",
+   "link": "https://www.bellanaija.com/2027/01/funke-akindele-becomes-first-nollywood-filmmaker-with-four-consecutive-%e2%82%a61-billion-films/",
+   "srcTitle": "Funke Akindele Becomes First Nollywood Filmmaker With Four Consecutive ₦1 Billion Films",
+   "ts": 1798874032000
+  },
+  {
+   "id": "n10q82ny",
+   "headline": "James Stewart's The Naked Spur arrives on HBO Max",
+   "summary": "The Naked Spur, a 1953 Western noir thriller starring James Stewart, arrives on HBO Max on January 1. The 91-minute film blends Western and noir thriller elements.",
+   "category": "Streaming & TV",
+   "source": "Collider",
+   "link": "https://collider.com/western-thriller-naked-spur-noir-streaming-hbo-max-january-2026/",
+   "srcTitle": "HBO Max's Near-Perfect 91-Minute Western Noir Thriller Is a Streaming Must-Watch",
+   "ts": 1798867338000
+  },
+  {
+   "id": "nc54237",
+   "headline": "Jumanji Open World crosses 15 crore on day two in India",
+   "summary": "Dwayne Johnson's Jumanji Open World saw a 31% jump on its second day and crossed the 15-crore mark at the Indian box office. The film benefited from the New Year holiday period.",
+   "category": "Box Office",
+   "source": "Filmibeat Bollywood",
+   "link": "https://www.filmibeat.com/bollywood/box-office/2027/jumanji-open-world-box-office-day-2-dwayne-johnsons-film-sees-31pc-hike-amid-king-wave-crosses-15cr-542951.html",
+   "srcTitle": "Jumanji Open World Box Office Day 2: Dwayne Johnson's Film Sees 31% Hike Amid King Wave; Crosses 15Cr",
+   "ts": 1798864505000
+  },
+  {
+   "id": "n4uq70n",
+   "headline": "King surpasses Chennai Express lifetime with New Year 2027 boost",
+   "summary": "Shah Rukh Khan's King received a 43% boost on New Year's Day 2027 and has now exceeded the lifetime collection of Chennai Express. The film continues to perform strongly.",
+   "category": "Box Office",
+   "source": "Filmibeat Bollywood",
+   "link": "https://www.filmibeat.com/bollywood/box-office/2027/king-box-office-day-9-srks-film-gets-43-boost-on-new-year-2027-beats-chennai-express-lifetime-number-542949.html",
+   "srcTitle": "King Box Office Day 9: SRK's Film Gets 43% Boost On New Year 2027; Beats Chennai Express Lifetime Number",
+   "ts": 1798860464000
+  },
+  {
+   "id": "n1wfeekx",
+   "headline": "The Traitors UK Season 5 premieres with new contestants",
+   "summary": "The Traitors UK Season 5 begins on BBC One with a fresh group of players competing in the Scottish Highlands for a prize of up to £120,000. Claudia Winkleman returns as host for the competition.",
+   "category": "Streaming & TV",
+   "source": "Deadline TV",
+   "link": "https://deadline.com/gallery/the-traitors-uk-season-5-cast-photos-bbc/",
+   "srcTitle": "'The Traitors UK' Season 5 Cast Photos: Meet Civilian Contestants & Episode Release Guide For BBC Competition",
+   "ts": 1798849821000
+  },
+  {
+   "id": "ne4mk0d",
+   "headline": "Def Leppard documentary Long Live Def Leppard trailer released",
+   "summary": "The trailer and release date for Long Live Def Leppard, a documentary directed by Jeff Feuerzeig, arrived on New Year's Day. The film chronicles the band's career journey.",
+   "category": "Music",
+   "source": "Billboard",
+   "link": "https://www.billboard.com/music/rock/def-leppard-documentary-trailer-release-date-long-live-1236415938/",
+   "srcTitle": "First Look at Def Leppard Documentary 'Long Live Def Leppard' Arrives",
+   "ts": 1798846126000
+  },
+  {
+   "id": "n1bgddix",
+   "headline": "2027 horror films span major studios to indie projects",
+   "summary": "The Hollywood Reporter has compiled a roundup of anticipated horror films arriving in 2027. The selection includes major studio releases, reimagined classics, and original indie projects.",
+   "category": "Upcoming Films",
+   "source": "The Hollywood Reporter",
+   "link": "https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases/",
+   "srcTitle": "The Most Anticipated Horror Movies of 2027",
+   "ts": 1798844416000
+  },
+  {
+   "id": "nrkfpup",
+   "headline": "January streaming brings Robert Pattinson double feature",
+   "summary": "HBO Max welcomes multiple new films in January including Robert Pattinson's Primetime, an A24 drama about To Catch a Predator host Chris Hansen. The film was a box office success in fall 2024.",
+   "category": "Streaming & TV",
+   "source": "Variety",
+   "link": "https://variety.com/lists/best-movies-streaming-january-2027/",
+   "srcTitle": "20 Best Movies New to Streaming in January: 'Primetime,' 'Fjord,' 'Hope,' 'Buddy,' 'Frankenstein: The Reborn Cut' and More",
+   "ts": 1798841400000
+  },
+  {
+   "id": "n1h6c2i5",
+   "headline": "Mark Rober hires Jimmy Kimmel for Netflix series Schooled",
+   "summary": "Mark Rober, the former NASA scientist and YouTube creator, has brought Jimmy Kimmel onto his new Netflix series Schooled. Rober discussed keeping his shows authentic while working with celebrity guests.",
+   "category": "Streaming & TV",
+   "source": "Variety",
+   "link": "https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/",
+   "srcTitle": "Mark Rober on Hiring Jimmy Kimmel as a 'Fart Sommelier' in New Netflix Series 'Schooled!' and Keeping His Shows Authentic: 'I'll Never Run Out of Ideas'",
+   "ts": 1798831740000
+  },
+  {
+   "id": "n32juez",
+   "headline": "Sunny Deol's Suryaa receives CBFC clearance after legal disputes",
+   "summary": "Sunny Deol's upcoming film Suryaa: Ant Se Aarambh Tak has obtained clearance from the Central Board of Film Certification. The project faced legal challenges over its promotional teaser and content concerns.",
+   "category": "Upcoming Films",
+   "source": "Bollywood Hungama",
+   "link": "https://www.bollywoodhungama.com/news/bollywood/sunny-deols-suryaa-gets-cbfc-clearance-after-legal-disputes-over-teaser-report/",
+   "srcTitle": "Sunny Deol’s Suryaa gets CBFC clearance after legal disputes over teaser: Report",
+   "ts": 1798825479000
+  },
   {
    "id": "na4jujl",
    "headline": "Lee Child Collaborates With New Co-Author For 2027 Reacher Spin-Off",
@@ -1740,266 +2000,6 @@
    "link": "https://www.thehindu.com/entertainment/movies/anna-from-mexico-movie-review-daali-dhananjaya-umashree-outdated-drama-kannada-movie/article71855884.ece",
    "srcTitle": "‘Anna From Mexico’ movie review: Dhananjaya stars in an utterly outdated drama",
    "ts": 1798188981000
-  },
-  {
-   "id": "nhfjjm",
-   "headline": "2026 SBS Gayo Daejeon Day 2: Stars gather for Christmas red carpet",
-   "summary": "The second day of the 2026 SBS Gayo Daejeon was held on Christmas Day at KINTEX in Ilsan, South Korea. Artists celebrated the event with red carpet appearances.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1900423wpp/stars-celebrate-christmas-on-the-red-carpet-at-2026-sbs-gayo-daejeon-day-2",
-   "srcTitle": "Stars Celebrate Christmas On The Red Carpet At 2026 SBS Gayo Daejeon - Day 2",
-   "ts": 1798188677000
-  },
-  {
-   "id": "nbeehj1",
-   "headline": "Dada opens with Tollywood's 7th biggest debut of 2026",
-   "summary": "Nandamuri Balakrishna's Dada had a strong opening at the Indian box office but fell short of his previous film Bhagavanth Kesari's day one performance.",
-   "category": "Box Office",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/dada-box-office-collection-day-1-misses-out-on-nandamuri-balakrishnas-top-5-openers-records-tollywoods-7th-biggest-opening-of-2026/",
-   "srcTitle": "Dada Box Office Collection Day 1: Misses Out On Nandamuri Balakrishna's Top 5 Openers, Records Tollywood's 7th Biggest Opening Of 2026!",
-   "ts": 1798188190000
-  },
-  {
-   "id": "ndlfq0y",
-   "headline": "King features Kal Ho Naa Ho actor in surprise role",
-   "summary": "Audiences have spotted a familiar actor from Kal Ho Naa Ho appearing in King. The casting has generated online interest among viewers.",
-   "category": "Bollywood",
-   "source": "Filmibeat Bollywood",
-   "link": "https://www.filmibeat.com/bollywood/news/2026/king-did-you-recognise-kal-ho-naa-hos-dj-frankie-with-suhana-khan-his-role-in-srk-s-film-will-sur-542289.html",
-   "srcTitle": "King: Did You Recognise Kal Ho Naa Ho's DJ Frankie With Suhana Khan? His Role In SRK’s Film Will Surprise You",
-   "ts": 1798186938000
-  },
-  {
-   "id": "nzt05fb",
-   "headline": "Ramayana confirmed for Japan release on January 29, 2027",
-   "summary": "Namit Malhotra's Ramayana will release in Japanese theatres on January 29, 2027. Makers have unveiled a new Japanese promotional video ahead of the release.",
-   "category": "Upcoming Films",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/namit-malhotras-ramayana-to-release-in-japan-on-january-29-2027-makers-unveil-new-japanese-promo/",
-   "srcTitle": "Namit Malhotra’s Ramayana to release in Japan on January 29, 2027; makers unveil new Japanese promo",
-   "ts": 1798186431000
-  },
-  {
-   "id": "n1w26wz",
-   "headline": "Sacred Jewel: Claudia Kim devises strategy to find Ahn Bo Hyun",
-   "summary": "In the upcoming episode of Sacred Jewel, set during the Goryeo Dynasty, Claudia Kim's character plans her next moves. The historical drama continues its narrative.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1900416wpp/claudia-kim-hatches-a-plan-to-search-for-ahn-bo-hyun-while-under-yoon-kyun-sangs-surveillance-in-sacred-jewel",
-   "srcTitle": "Claudia Kim Hatches A Plan To Search For Ahn Bo Hyun While Under Yoon Kyun Sang’s Surveillance In “Sacred Jewel”",
-   "ts": 1798186403000
-  },
-  {
-   "id": "n1soc680",
-   "headline": "Bike Ambulance Dada records weak Day 1 with significantly low occupancy",
-   "summary": "Dev's Bike Ambulance Dada had a slow opening at the box office, recording much lower occupancy than Shah Rukh Khan's King in Kolkata.",
-   "category": "Box Office",
-   "source": "Filmibeat Bollywood",
-   "link": "https://www.filmibeat.com/bollywood/box-office/2026/bike-ambulance-dada-day-1-box-office-collection-dev-lowest-opening-since-2023-gets-crushed-by-king-542283.html",
-   "srcTitle": "Bike Ambulance Dada Day 1 Collection: Dev's LOWEST Opening Since 2023? Records 71.23% Less Occupancy Than King",
-   "ts": 1798184542000
-  },
-  {
-   "id": "nf4ldsy",
-   "headline": "Irandu Vaanam: Audience responses to Vishnu Vishal's Tamil romance",
-   "summary": "Early viewer reactions to Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju, are emerging from Tamil audiences. The film is receiving audience feedback.",
-   "category": "Regional Cinema",
-   "source": "Filmibeat Tamil",
-   "link": "https://www.filmibeat.com/tamil/news/2026/irandu-vaanam-x-review-what-audiences-are-saying-about-vishnu-vishal-mamitha-baiju-film-542263.html",
-   "srcTitle": "Irandu Vaanam X Review: What Audiences Are Saying About Vishnu Vishal And Mamitha Baiju's Film",
-   "ts": 1798183865000
-  },
-  {
-   "id": "n5fwxlo",
-   "headline": "Vrushakarma now available on ZEE5 in multiple regional languages",
-   "summary": "Naga Chaitanya's Vrushakarma is now streaming on ZEE5 across Telugu, Tamil, Malayalam, Kannada and Hindi. The film has arrived on the OTT platform.",
-   "category": "Streaming & TV",
-   "source": "Filmibeat Telugu",
-   "link": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-now-streaming-on-ott-where-to-watch-naga-chaitanya-meenakshi-chaudhary-film-online-542279.html",
-   "srcTitle": "Vrushakarma Now Streaming On OTT: Where To Watch Naga Chaitanya And Meenakshi Chaudhary Film Online",
-   "ts": 1798183701000
-  },
-  {
-   "id": "n1atfu87",
-   "headline": "Sword & Silence postponed for 2026 KBS Entertainment Awards",
-   "summary": "KBS's historical drama Sword & Silence will not air on December 26 and 27 due to the broadcasting of the 2026 KBS Entertainment Awards.",
-   "category": "World Cinema",
-   "source": "Soompi",
-   "link": "https://www.soompi.com/article/1900410wpp/sword-silence-will-not-air-this-weekend-due-to-2026-kbs-entertainment-awards",
-   "srcTitle": "“Sword & Silence” Will Not Air This Weekend Due To 2026 KBS Entertainment Awards",
-   "ts": 1798183683000
-  },
-  {
-   "id": "nog48kf",
-   "headline": "Irandu Vaanam: Early verdict on Vishnu Vishal's Tamil romantic drama",
-   "summary": "Audiences are providing early responses to Irandu Vaanam, the Tamil romantic drama featuring Vishnu Vishal and Mamitha Baiju. Early box office prospects are emerging.",
-   "category": "Regional Cinema",
-   "source": "Filmibeat Tamil",
-   "link": "https://www.filmibeat.com/tamil/news/2026/irandu-vaanam-hit-or-flop-early-audience-verdict-on-vishnu-vishal-mamitha-baiju-tamil-romantic-drama-542271.html",
-   "srcTitle": "Irandu Vaanam Hit Or Flop? Early Audience Verdict On Vishnu Vishal And Mamitha Baiju's Tamil Romantic Drama",
-   "ts": 1798179081000
-  },
-  {
-   "id": "nomffhc",
-   "headline": "Once Upon a Time in Hollywood departing Netflix on December 31",
-   "summary": "Quentin Tarantino's 2019 film Once Upon a Time in Hollywood will leave Netflix on December 31. December 31 is viewers' last day to watch the film.",
-   "category": "Streaming & TV",
-   "source": "Collider",
-   "link": "https://collider.com/quentin-tarantino-once-upon-a-time-in-hollywood-leaving-netflix-january-2027/",
-   "srcTitle": "Netflix Officially Says Goodbye to Quentin Tarantino’s Very R-Rated Crime Masterpiece 'One Upon a Time in Hollywood'",
-   "ts": 1798176492000
-  },
-  {
-   "id": "nu0xfiy",
-   "headline": "King criticized for lacking depth in Shah Rukh Khan's new actioner",
-   "summary": "Shah Rukh Khan's action film King is reviewed as superficial and lacking the star's characteristic style and emotional resonance. The film is critiqued for missing substance.",
-   "category": "Bollywood",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/entertainment/movies/king-where-is-the-shah-rukh-khan-we-love-deepika-padukone-anil-kapoor-suhana-khan/article71852045.ece",
-   "srcTitle": "‘King’: Where is the Shah Rukh Khan we love?",
-   "ts": 1798175493000
-  },
-  {
-   "id": "n1ris6bo",
-   "headline": "Dada collects ₹21.75 crore worldwide on opening day",
-   "summary": "Nandamuri Balakrishna's Dada earned ₹21.75 crore worldwide on Day 1, including ₹12.50 crore from India net collections. The film opened strongly at the box office.",
-   "category": "Box Office",
-   "source": "Filmibeat Telugu",
-   "link": "https://www.filmibeat.com/telugu/news/2026/dada-box-office-collection-day-1-nandamuri-balakrishna-film-nears-22-crore-worldwide-542265.html",
-   "srcTitle": "Dada Box Office Collection Day 1: Nandamuri Balakrishna's Film Nears ₹22 Crore Worldwide",
-   "ts": 1798172692000
-  },
-  {
-   "id": "n1a2yddr",
-   "headline": "Telugu cinema 2026: Underdogs and new voices gain prominence",
-   "summary": "First-time directors and emerging actors made their mark in Telugu cinema during 2026. The year highlighted breakthrough performances beyond established patterns.",
-   "category": "Regional Cinema",
-   "source": "The Hindu Cinema",
-   "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-in-2026-the-year-the-underdog-earned-the-spotlight/article71847925.ece",
-   "srcTitle": "Telugu cinema in 2026: The year the underdog earned the spotlight",
-   "ts": 1798171324000
-  },
-  {
-   "id": "n124x6v5",
-   "headline": "Harry Potter and the Philosopher's Stone TV reboot adaptation announced",
-   "summary": "A new television adaptation of Harry Potter and the Philosopher's Stone is coming. The inaugural season will draw from the first of seven books.",
-   "category": "Upcoming Films",
-   "source": "The Hollywood Reporter",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
-   "srcTitle": "When and Where to Watch 'Harry Potter and the Philosopher's Stone' TV Reboot",
-   "ts": 1798167405000
-  },
-  {
-   "id": "n1wccyy8",
-   "headline": "Brittany Snow discusses filming intimate scenes with female co-stars",
-   "summary": "Brittany Snow shares her perspective on shooting intimate scenes with women in The Hunting Wives. She values the considerate approach female co-stars bring to such scenes.",
-   "category": "Hollywood",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/brittany-snow-prefers-filming-intimate-scenes-women-1237258460/",
-   "srcTitle": "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: \"You Feel Protected\"",
-   "ts": 1798162629000
-  },
-  {
-   "id": "nw84epw",
-   "headline": "Ike Barinholtz explains his Elon Musk portrayal in Artificial",
-   "summary": "Ike Barinholtz discusses his approach to playing Elon Musk in Luca Guadagnino's Artificial. The actor chose not to deliver a direct impression of the subject.",
-   "category": "Hollywood",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/artificial-ike-barinholtz-elon-musk-portrayal-not-impression-1237258457/",
-   "srcTitle": "'Artificial's Ike Barinholtz Explains His Elon Musk Portrayal Is Not \"A Straight Impression\"",
-   "ts": 1798160880000
-  },
-  {
-   "id": "n1gliks7",
-   "headline": "Five anime series and films to watch for in 2027",
-   "summary": "2027 is shaping up to be a strong year for anime with high-profile long-running properties and original creations from acclaimed directors. Several titles are anticipated.",
-   "category": "World Cinema",
-   "source": "Deadline",
-   "link": "https://deadline.com/2026/12/anime-movies-tv-series-to-watch-2027-1237255529/",
-   "srcTitle": "Five Anime TV Series & Movies Poised To Take Off In 2027",
-   "ts": 1798160400000
-  },
-  {
-   "id": "n1azvhyv",
-   "headline": "Russo Brothers spark debate over character fates in Avengers: Doomsday",
-   "summary": "The Russo Brothers have fueled speculation about the fates of beloved MCU characters left unresolved in Avengers: Doomsday. Directors' comments have sparked online discussion.",
-   "category": "Hollywood",
-   "source": "IGN Movies & TV",
-   "link": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
-   "srcTitle": "The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters' Fates a Mystery",
-   "ts": 1798153596000
-  },
-  {
-   "id": "n1gf7v9e",
-   "headline": "Ichinose Kana cast as lead in Otaku Vampire's Love Bite anime",
-   "summary": "Voice actor Ichinose Kana has been cast as the lead in the TV anime adaptation of Julietta Suzuki's Otaku Vampire's Love Bite. Viz Media announced the casting.",
-   "category": "World Cinema",
-   "source": "Variety",
-   "link": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/",
-   "srcTitle": "'Frieren' Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki's 'Otaku Vampire's Love Bite' (EXCLUSIVE)",
-   "ts": 1798153200000
-  },
-  {
-   "id": "n1kibryi",
-   "headline": "Artificial opens in limited release; new films arrive in cinemas",
-   "summary": "Artificial arrives in limited release Friday, with other films including Mubi's Coward and Focus Features' Werewulf also opening. A24's The Debut expands wide.",
-   "category": "Upcoming Films",
-   "source": "Deadline Film",
-   "link": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/",
-   "srcTitle": "'Artificial' Gets Real In Buzzy Limited Opening – Specialty Preview",
-   "ts": 1798153200000
-  },
-  {
-   "id": "n3niw05",
-   "headline": "Emily in Paris stars discuss surprise cameos in final season",
-   "summary": "Lily Collins and Ashley Park discuss guest appearances in Emily in Paris Season 6. The actors describe the experience as refreshing for the show's conclusion.",
-   "category": "Streaming & TV",
-   "source": "Deadline TV",
-   "link": "https://deadline.com/2026/12/emily-in-paris-season-6-cameos-wallace-shawn-ken-jeong-1237257695/",
-   "srcTitle": "‘Emily In Paris’ Stars Lily Collins & Ashley Park Discuss “Delicious” Cameos In Show’s Final Season: “It Felt Like A Breath Of Fresh Air”",
-   "ts": 1798153200000
-  },
-  {
-   "id": "n1nue8z9",
-   "headline": "Bing Crosby's White Christmas: From tie-in to holiday blockbuster",
-   "summary": "Bing Crosby's White Christmas evolved from a movie tie-in into an unprecedented holiday hit. The Irving Berlin song has dominated airwaves across generations.",
-   "category": "Music",
-   "source": "Billboard",
-   "link": "https://www.billboard.com/music/music-news/bing-crosby-white-christmas-history-1236131166/",
-   "srcTitle": "From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays",
-   "ts": 1798151618000
-  },
-  {
-   "id": "n16lp6ov",
-   "headline": "Sangram Singh to lead biopic on Indian strongman Kodi Ramamurthy Naidu",
-   "summary": "Wrestler and mixed martial artist Sangram Singh will make his Bollywood solo lead debut in a biographical film about early 20th century Indian strongman Kodi Ramamurthy Naidu. The film is planned for theatrical and OTT release.",
-   "category": "Upcoming Films",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/sangram-singh-to-play-indian-strongman-kodi-ramamurthy-naidu-in-upcoming-biopic-a-dream-debut-for-me/",
-   "srcTitle": "Sangram Singh to play Indian strongman Kodi Ramamurthy Naidu in upcoming biopic: \"A dream debut for me\"",
-   "ts": 1798112000000
-  },
-  {
-   "id": "n1dvgpyn",
-   "headline": "Dune 3 falls short of $100 million in North America box office",
-   "summary": "Dune 3 missed the $100 million milestone in North America despite posting one of the biggest opening Tuesdays. The Denis Villeneuve film continues to perform well during the holiday season.",
-   "category": "Box Office",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/dune-3-north-america-box-office-misses-the-100m-mark-despite-scoring-2026s-6th-biggest-tuesday/",
-   "srcTitle": "Dune 3 North America Box Office: Misses The $100M Mark Despite Scoring 2026’s 6th Biggest Tuesday!",
-   "ts": 1798102373000
-  },
-  {
-   "id": "n1gaal89",
-   "headline": "Shah Rukh Khan's King sets up sequel with final scene",
-   "summary": "Shah Rukh Khan's action film King concludes with a teaser for a future installment. The film's ending hints at continuation of the story.",
-   "category": "Upcoming Films",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khans-king-ends-with-the-promise-of-a-sequel/",
-   "srcTitle": "BREAKING: Shah Rukh Khan’s King ends with the promise of a sequel",
-   "ts": 1798100543000
   }
  ]
 }
